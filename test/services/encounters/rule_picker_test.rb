@@ -59,10 +59,14 @@ class Encounters::RulePickerTest < ActiveSupport::TestCase
     assert_equal 4, proposal.entries.sum { |entry| entry["quantity"] }
   end
 
-  test "creature cap is twice the party size, between 2 and 12" do
-    assert_equal 2, Encounters::RulePicker.creature_cap(1)
-    assert_equal 6, Encounters::RulePicker.creature_cap(3)
-    assert_equal 12, Encounters::RulePicker.creature_cap(10)
+  test "proposals stay within the shared creature cap" do
+    many = [ candidate("Ogre", 300), candidate("Kobold", 25), candidate("Rat", 10) ]
+
+    [ 1, 3, 10 ].each do |party_size|
+      pick(many, budget: 5_000, party_size: party_size).each do |proposal|
+        assert_operator proposal.entries.sum { |entry| entry["quantity"] }, :<=, Encounters::LineupEvaluation.creature_cap(party_size)
+      end
+    end
   end
 
   test "fallback: weak candidates for a strong party give one lineup led by the top candidate" do

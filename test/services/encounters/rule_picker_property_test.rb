@@ -24,11 +24,11 @@ class Encounters::RulePickerPropertyTest < ActiveSupport::TestCase
 
           proposals.each do |proposal|
             context = "party #{party_size}x#{level} #{difficulty} (#{budget} XP), lead #{proposal.lead_id}"
-            result = Encounters::LineupEvaluation.call(entries: proposal.entries, budget: budget)
+            result = Encounters::LineupEvaluation.call(entries: proposal.entries, budget: budget, party_size: party_size)
 
             assert result.valid?, "#{context}: #{result.problems.map(&:message).join("; ")}"
             assert_equal proposal.total_xp, result.total_xp, context
-            assert_operator proposal.entries.sum { |entry| entry["quantity"] }, :<=, Encounters::RulePicker.creature_cap(party_size), context
+            assert_operator proposal.entries.sum { |entry| entry["quantity"] }, :<=, Encounters::LineupEvaluation.creature_cap(party_size), context
             assert_equal 1, proposal.entries.count { |entry| entry["role"] == "lead" }, context
             checked += 1
           end

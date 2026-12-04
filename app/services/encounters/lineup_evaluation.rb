@@ -1,11 +1,13 @@
 module Encounters
-  # Validates a proposed monster lineup against the catalog and an XP budget.
-  # Input is treated as untrusted (for example, JSON from an LLM tool call):
-  # every problem is collected and reported, nothing is coerced.
+  # Validates a proposed monster lineup against the catalog, an XP budget, and
+  # the party's creature cap. Input is treated as untrusted (for example, JSON
+  # from an LLM tool call): every problem is collected and reported, nothing is
+  # coerced.
   #
   #   result = Encounters::LineupEvaluation.call(
   #     entries: [ { "id" => "srd-2014--giant-shark", "quantity" => 1 } ],
-  #     budget: 2250
+  #     budget: 2250,
+  #     party_size: 3
   #   )
   #   result.valid? # => true
   module LineupEvaluation
@@ -16,7 +18,7 @@ module Encounters
       def to_h = super.merge(subtotal: subtotal)
     end
 
-    Result = Data.define(:total_xp, :budget, :entries, :problems) do
+    Result = Data.define(:total_xp, :budget, :creature_count, :max_creatures, :entries, :problems) do
       def valid? = problems.empty?
       def remaining_xp = budget - total_xp
 
@@ -26,6 +28,8 @@ module Encounters
           total_xp: total_xp,
           budget: budget,
           remaining_xp: remaining_xp,
+          creature_count: creature_count,
+          max_creatures: max_creatures,
           entries: entries.map(&:to_h),
           problems: problems.map(&:to_h)
         }
@@ -34,13 +38,24 @@ module Encounters
 
     RECORD_FIELDS = %i[ name book xp eligible ineligibility_reasons ].freeze
 
+    # Creature cap: twice the party size, never fewer than MIN_CREATURES or more
+    # than MAX_CREATURES. Every picker shares this rule; validation enforces it.
+    MIN_CREATURES = 2
+    MAX_CREATURES = 12
+
     module_function
 
-    def call(entries:, budget:)
-      raise ArgumentError, "budget must be a positive integer, got #{budget.inspect}" unless budget.is_a?(Integer) && budget.positive?
+    def creature_cap(party_size)
+      (2 * party_size).clamp(MIN_CREATURES, MAX_CREATURES)
+    end
 
+    def call(entries:, budget:, party_size:)
+      raise ArgumentError, "budget must be a positive integer, got #{budget.inspect}" unless budget.is_a?(Integer) && budget.positive?
+      raise ArgumentError, "party_size must be a positive integer, got #{party_size.inspect}" unless party_size.is_a?(Integer) && party_size.positive?
+
+      max_creatures = creature_cap(party_size)
       unless entries.is_a?(Array)
-        return Result.new(total_xp: 0, budget: budget, entries: [],
+        return Result.new(total_xp: 0, budget: budget, creature_count: 0, max_creatures: max_creatures, entries: [],
           problems: [ Problem.new(code: "invalid_entry", id: nil, message: "The lineup must be a list of entries, each with an id and a quantity.") ])
       end
 
@@ -65,7 +80,10 @@ module Encounters
       total = resolved.sum(&:subtotal)
       problems << over_budget(total, budget) if total > budget
 
-      Result.new(total_xp: total, budget: budget, entries: resolved, problems: problems)
+      count = resolved.sum(&:quantity)
+      problems << too_many_creatures(count, party_size, max_creatures) if count > max_creatures
+
+      Result.new(total_xp: total, budget: budget, creature_count: count, max_creatures: max_creatures, entries: resolved, problems: problems)
     end
 
     def parse(entry)
@@ -121,6 +139,11 @@ module Encounters
     def over_budget(total, budget)
       Problem.new(code: "over_budget", id: nil,
         message: "Total #{delimited(total)} XP is #{delimited(total - budget)} XP over the #{delimited(budget)} XP budget.")
+    end
+
+    def too_many_creatures(count, party_size, max_creatures)
+      Problem.new(code: "too_many_creatures", id: nil,
+        message: "The lineup has #{count} creatures; a party of #{party_size} allows at most #{max_creatures}.")
     end
 
     def delimited(number)

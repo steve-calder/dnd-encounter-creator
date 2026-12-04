@@ -8,7 +8,7 @@ module Encounters
   # Each lineup has one lead creature (worth at least LEAD_SHARE of the budget)
   # plus up to MAX_SUPPORTS supporting creatures no stronger than the lead,
   # filled one copy at a time, in turn, while the total stays within the budget
-  # and the creature count within its cap.
+  # and the creature count within the shared cap (LineupEvaluation.creature_cap).
   #
   #   Encounters::RulePicker.call(candidates: results, budget: 2250, party_size: 3)
   #   # => [ Proposal(lead_id: "srd-2014--killer-whale", entries: [ { "id" => ..., "quantity" => 1, "role" => "lead" }, ... ]), ... ]
@@ -19,8 +19,6 @@ module Encounters
     PRIMARY_SPEND = 0.75
     ALTERNATIVE_SPEND = 0.5
     MAX_ALTERNATIVES = 2
-    MIN_CREATURES = 2
-    MAX_CREATURES = 12
 
     Proposal = Data.define(:lead_id, :entries, :total_xp, :spend) do
       def signature = entries.map { |entry| [ entry["id"], entry["quantity"] ] }.sort
@@ -33,15 +31,11 @@ module Encounters
       pool = usable(candidates, budget)
       return [] if pool.empty?
 
-      cap = creature_cap(party_size)
+      cap = LineupEvaluation.creature_cap(party_size)
       leads = pool.select { |candidate| candidate.xp >= LEAD_SHARE * budget }.first(MAX_LEADS)
       return [ build(pool.first, pool, budget, cap, fallback: true) ] if leads.empty?
 
       choose(leads.map { |lead| build(lead, pool, budget, cap, fallback: false) })
-    end
-
-    def creature_cap(party_size)
-      (2 * party_size).clamp(MIN_CREATURES, MAX_CREATURES)
     end
 
     # Drops candidates that can never fit, then keeps the highest-ranked variant

@@ -54,15 +54,15 @@ module Encounters
       candidates = @search.call(query: request.scene_text, max_xp: budget, habitats: request.terrains)
       proposals = @picker.call(candidates: candidates, budget: budget, party_size: request.party_size)
 
-      valid = proposals.filter_map { |proposal| evaluate(proposal, budget) }
+      valid = proposals.filter_map { |proposal| evaluate(proposal, budget, request.party_size) }
       records = Monster.in(_id: valid.flat_map { |proposal, _| proposal.entries.map { |entry| entry["id"] } }.uniq).index_by(&:id)
 
       Result.new(budget: budget, candidates: candidates, lineups: valid.map { |proposal, evaluation| lineup(proposal, evaluation, records) })
     end
 
     private
-      def evaluate(proposal, budget)
-        evaluation = LineupEvaluation.call(entries: proposal.entries, budget: budget)
+      def evaluate(proposal, budget, party_size)
+        evaluation = LineupEvaluation.call(entries: proposal.entries, budget: budget, party_size: party_size)
         return [ proposal, evaluation ] if evaluation.valid?
 
         @logger.warn("Encounters::Generator dropped an invalid lineup led by #{proposal.lead_id}: #{evaluation.problems.map(&:code).join(", ")}")

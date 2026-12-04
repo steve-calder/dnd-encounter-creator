@@ -64,8 +64,10 @@ when the change touches security-relevant code or dependencies.
   PCs give Low 1,500, Moderate 2,250, and High 3,300. Keep this as a test.
 - Lineup total XP = Σ(monster XP × quantity). The budget is a **ceiling**. Rails
   revalidates every final lineup (IDs exist, quantities are positive integers,
-  records are eligible, total ≤ budget). Never trust picker output (rules or
-  LLM) without this check.
+  records are eligible, total ≤ budget, creature count ≤ cap). The cap (2 × party
+  size, clamped to 2..12) lives in `LineupEvaluation.creature_cap`; pickers use it
+  rather than defining their own. Never trust picker output (rules or LLM)
+  without this check.
 - Catalog records keep a stable ID plus the original source data. Same-name variants
   stay distinct. Use at most one variant of a creature per lineup.
 - XP derived from CR must record its provenance. Records with unresolved XP or

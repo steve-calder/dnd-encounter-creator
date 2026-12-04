@@ -7,8 +7,8 @@ class Encounters::LineupEvaluationTest < ActiveSupport::TestCase
 
   setup { Catalog::Importer.new(dataset: Catalog::Dataset.load(srd_fixture_path)).call }
 
-  def evaluate(entries, budget: 2_250)
-    Encounters::LineupEvaluation.call(entries: entries, budget: budget)
+  def evaluate(entries, budget: 2_250, party_size: 5)
+    Encounters::LineupEvaluation.call(entries: entries, budget: budget, party_size: party_size)
   end
 
   def codes(result) = result.problems.map(&:code)
@@ -20,6 +20,8 @@ class Encounters::LineupEvaluationTest < ActiveSupport::TestCase
     assert_equal 2_250, result.total_xp
     assert_equal 2_250, result.budget
     assert_equal 0, result.remaining_xp
+    assert_equal 10, result.creature_count
+    assert_equal 10, result.max_creatures
     assert_empty result.problems
     assert_equal [ [ SHARK, 1_800 ], [ ACOLYTE, 450 ] ], result.entries.map { |e| [ e.id, e.subtotal ] }
   end
@@ -132,6 +134,43 @@ class Encounters::LineupEvaluationTest < ActiveSupport::TestCase
     assert result.problems.all? { |p| p.message.present? }
   end
 
+  test "more creatures than the cap is invalid, stating count and cap" do
+    result = evaluate([ { "id" => ACOLYTE, "quantity" => 9 } ], party_size: 3)
+
+    assert_equal [ "too_many_creatures" ], codes(result)
+    assert_nil result.problems.sole.id
+    assert_equal "The lineup has 9 creatures; a party of 3 allows at most 6.", result.problems.sole.message
+    assert_equal 9, result.creature_count
+    assert_equal 6, result.max_creatures
+  end
+
+  test "exactly at the cap is valid" do
+    assert evaluate([ { "id" => ACOLYTE, "quantity" => 6 } ], party_size: 3).valid?
+  end
+
+  test "unresolvable entries are not counted toward the cap" do
+    result = evaluate([ { "id" => SHARK, "quantity" => 1 }, { "id" => "srd-2014--tarrasque-jr", "quantity" => 30 } ], party_size: 3)
+
+    assert_equal [ "unknown_id" ], codes(result)
+    assert_equal 1, result.creature_count
+  end
+
+  test "count and budget problems are reported together, count last" do
+    result = evaluate([ { "id" => KNIGHT, "quantity" => 10 } ], party_size: 3)
+
+    assert_equal [ "over_budget", "too_many_creatures" ], codes(result)
+  end
+
+  test "to_h includes the creature count and cap" do
+    hash = evaluate([ { "id" => SHARK, "quantity" => 1 }, { "id" => ACOLYTE, "quantity" => 9 } ], party_size: 5).to_h
+
+    assert_equal true, hash[:valid]
+    assert_equal 2_250, hash[:total_xp]
+    assert_equal 0, hash[:remaining_xp]
+    assert_equal 10, hash[:creature_count]
+    assert_equal 10, hash[:max_creatures]
+  end
+
   test "to_h is JSON-ready" do
     hash = evaluate([ { "id" => SHARK, "quantity" => 2 } ]).to_h
 
@@ -143,9 +182,21 @@ class Encounters::LineupEvaluationTest < ActiveSupport::TestCase
     assert_nothing_raised { JSON.generate(hash) }
   end
 
+  test "creature cap is twice the party size, between 2 and 12" do
+    assert_equal 2, Encounters::LineupEvaluation.creature_cap(1)
+    assert_equal 6, Encounters::LineupEvaluation.creature_cap(3)
+    assert_equal 12, Encounters::LineupEvaluation.creature_cap(10)
+  end
+
   test "budget must be a positive integer" do
     assert_raises(ArgumentError) { evaluate([], budget: 0) }
     assert_raises(ArgumentError) { evaluate([], budget: "2250") }
     assert_raises(ArgumentError) { evaluate([], budget: nil) }
+  end
+
+  test "party size is required and must be a positive integer" do
+    assert_raises(ArgumentError) { Encounters::LineupEvaluation.call(entries: [], budget: 2_250) }
+    assert_raises(ArgumentError) { evaluate([], party_size: 0) }
+    assert_raises(ArgumentError) { evaluate([], party_size: "3") }
   end
 end

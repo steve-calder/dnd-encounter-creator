@@ -15,7 +15,8 @@ class Encounters::BoatAcceptanceTest < ActiveSupport::TestCase
   test "a sea-creature lineup within the budget is valid" do
     result = Encounters::LineupEvaluation.call(
       entries: [ { "id" => "srd-2014--giant-shark", "quantity" => 1 }, { "id" => "srd-2014--reef-shark", "quantity" => 4 } ],
-      budget: @budget
+      budget: @budget,
+      party_size: 3
     )
 
     assert result.valid?, result.problems.map(&:message).join("; ")
@@ -24,7 +25,7 @@ class Encounters::BoatAcceptanceTest < ActiveSupport::TestCase
   end
 
   test "two Giant Sharks exceed the budget" do
-    result = Encounters::LineupEvaluation.call(entries: [ { "id" => "srd-2014--giant-shark", "quantity" => 2 } ], budget: @budget)
+    result = Encounters::LineupEvaluation.call(entries: [ { "id" => "srd-2014--giant-shark", "quantity" => 2 } ], budget: @budget, party_size: 3)
 
     assert_not result.valid?
     assert_equal 3_600, result.total_xp
