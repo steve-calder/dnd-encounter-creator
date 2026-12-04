@@ -55,6 +55,48 @@ class Catalog::MonsterSearchTest < ActiveSupport::TestCase
     assert_not_includes ids(results), SHARK
   end
 
+  def insert_searchable(id, habitats:, position:)
+    Monster.collection.insert_one(_id: id, name: id.delete_prefix("test--").titleize, eligible: true, xp: 100,
+      habitats: habitats, embedding: one_hot(position), embedding_model: SearchIndexHelper::CONFIG.model)
+  end
+
+  test "habitat filter excludes off-terrain records, even the closest match" do
+    insert_searchable("test--roper", habitats: [ "underdark" ], position: 740)
+    client = SearchIndexHelper::StubQueryClient.new("tentacles" => one_hot(740))
+    search = ->(**options) { Catalog::MonsterSearch.vector(query: "tentacles", config: SearchIndexHelper::CONFIG, client: client, **options) }
+
+    eventually(message: "Roper never became searchable") { ids(search.call).first == "test--roper" }
+    results = search.call(habitats: [ "underwater", "coastal" ])
+
+    assert_not_includes ids(results), "test--roper"
+    assert_includes ids(results), SHARK
+    assert results.all? { |r| (Monster.find(r.id).habitats & [ "underwater", "coastal", "any" ]).any? }
+  end
+
+  test "records tagged any qualify under any habitat filter" do
+    insert_searchable("test--zombie", habitats: [ "any" ], position: 741)
+    client = SearchIndexHelper::StubQueryClient.new("zombie" => one_hot(741))
+
+    results = eventually(message: "any-habitat record not returned") do
+      Catalog::MonsterSearch.vector(query: "zombie", config: SearchIndexHelper::CONFIG, client: client, habitats: [ "underwater" ])
+        .then { |r| r if r.first&.id == "test--zombie" }
+    end
+    assert_equal "test--zombie", results.first.id
+  end
+
+  test "no habitats, or an empty list, applies no habitat filter" do
+    insert_searchable("test--roper", habitats: [ "underdark" ], position: 740)
+    client = SearchIndexHelper::StubQueryClient.new("tentacles" => one_hot(740))
+
+    [ nil, [] ].each do |habitats|
+      results = eventually(message: "Roper not returned with habitats #{habitats.inspect}") do
+        Catalog::MonsterSearch.vector(query: "tentacles", config: SearchIndexHelper::CONFIG, client: client, habitats: habitats)
+          .then { |r| r if r.first&.id == "test--roper" }
+      end
+      assert_equal "test--roper", results.first.id
+    end
+  end
+
   test "limit is clamped to 25" do
     30.times do |i|
       Monster.collection.insert_one(_id: "test--filler-#{i}", name: "Filler #{i}", eligible: true, xp: 10,

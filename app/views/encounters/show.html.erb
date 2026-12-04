@@ -1,0 +1,60 @@
+<% content_for :title, "Encounter generator" %>
+
+<header class="page-header">
+  <h1>Encounter generator</h1>
+  <p class="muted">Enter your party's levels, describe the scene, and pick a difficulty. Lineups come from the SRD catalog and always stay within the XP budget.</p>
+</header>
+
+<%= form_with url: encounter_path, method: :get, class: "encounter-form" do |form| %>
+  <div class="field <%= "field-invalid" if @generation.errors[:levels].any? %>">
+    <%= form.label :levels, "Character levels" %>
+    <%= form.text_field :levels, value: @generation.levels, placeholder: "5, 5, 5", autocomplete: "off",
+          aria: { describedby: "levels-hint" }, inputmode: "numeric" %>
+    <p class="hint" id="levels-hint">One level per character, e.g. 5, 5, 5 (up to <%= Encounters::Request::MAX_CHARACTERS %> characters).</p>
+    <%= render "encounters/field_errors", messages: @generation.errors[:levels] %>
+  </div>
+
+  <div class="field <%= "field-invalid" if @generation.errors[:scene].any? %>">
+    <%= form.label :scene, "Scene" %>
+    <%= form.textarea :scene, value: @generation.scene, rows: 5, maxlength: Encounters::Request::MAX_SCENE_LENGTH,
+          placeholder: "Sea creatures attack the party's boat in rough seas.", aria: { describedby: "scene-hint" } %>
+    <p class="hint" id="scene-hint">Where the party is and what they face. Only the scene is used to find monsters.</p>
+    <%= render "encounters/field_errors", messages: @generation.errors[:scene] %>
+  </div>
+
+  <fieldset class="field terrains <%= "field-invalid" if @generation.errors[:terrains].any? %>" aria-describedby="terrains-hint">
+    <legend>Terrain <span class="optional">(optional)</span></legend>
+    <p class="hint" id="terrains-hint">Check the terrains that fit the scene. Leave all unchecked to search every terrain. Creatures found anywhere always qualify.</p>
+    <div class="terrain-options">
+      <% Encounters::Request::TERRAINS.each do |terrain| %>
+        <label>
+          <%= check_box_tag "terrains[]", terrain, @generation.terrains.include?(terrain), id: "terrain_#{terrain}" %>
+          <%= terrain.capitalize %>
+        </label>
+      <% end %>
+    </div>
+    <%= render "encounters/field_errors", messages: @generation.errors[:terrains] %>
+  </fieldset>
+
+  <fieldset class="field difficulty <%= "field-invalid" if @generation.errors[:difficulty].any? %>">
+    <legend>Difficulty</legend>
+    <% Encounters::XpBudget::DIFFICULTIES.each do |difficulty| %>
+      <label>
+        <%= form.radio_button :difficulty, difficulty, checked: @generation.difficulty.to_s.strip.casecmp?(difficulty.to_s) %>
+        <%= difficulty.to_s.capitalize %>
+      </label>
+    <% end %>
+    <%= render "encounters/field_errors", messages: @generation.errors[:difficulty] %>
+  </fieldset>
+
+  <%= form.submit "Generate encounter", name: nil %>
+<% end %>
+
+<% if @error %>
+  <div class="notice-error" role="alert">
+    <p><strong>Generation failed.</strong> <%= @error %></p>
+    <p>Your input is kept above, so you can try again.</p>
+  </div>
+<% elsif @result %>
+  <%= render "encounters/results", result: @result, generation: @generation %>
+<% end %>

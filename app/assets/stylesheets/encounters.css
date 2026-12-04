@@ -1,0 +1,43 @@
+/* Encounter generator: form, lineups, and messages. Colors come from catalog.css variables. */
+
+.encounter-form { display: grid; gap: 16px; max-width: 640px; margin-bottom: 24px; }
+.encounter-form .field { display: grid; gap: 4px; margin: 0; }
+.encounter-form label, .encounter-form legend { font-weight: 600; }
+.encounter-form input[type="text"], .encounter-form textarea {
+  font: inherit; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px;
+  background: var(--surface); color: var(--text);
+}
+.encounter-form textarea { resize: vertical; }
+.encounter-form .hint { margin: 0; color: var(--muted); font-size: 0.85rem; }
+.encounter-form fieldset.difficulty { border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.encounter-form fieldset.difficulty legend { padding: 0 4px; }
+.encounter-form fieldset.terrains { border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; }
+.encounter-form fieldset.terrains legend { padding: 0 4px; }
+.encounter-form fieldset.terrains .optional { font-weight: 400; color: var(--muted); }
+.terrain-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 4px 12px; margin-top: 6px; }
+.terrain-options label { font-weight: 400; display: inline-flex; gap: 6px; align-items: center; }
+.encounter-form fieldset.difficulty label { font-weight: 400; display: inline-flex; gap: 6px; align-items: center; }
+.encounter-form input[type="submit"] {
+  justify-self: start; font: inherit; font-weight: 600; padding: 8px 16px; border: 0; border-radius: 6px;
+  background: var(--accent); color: var(--surface); cursor: pointer;
+}
+
+.field-invalid input, .field-invalid textarea, fieldset.field-invalid { border-color: var(--no-text) !important; }
+.field-error { margin: 0; color: var(--no-text); font-size: 0.9rem; }
+
+.notice-error, .notice-empty { border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+.notice-error { background: var(--no-bg); color: var(--no-text); }
+.notice-empty { background: var(--surface); border: 1px solid var(--border); }
+.notice-error p, .notice-empty p { margin: 4px 0; }
+
+.encounter-results .budget { margin: 0 0 16px; }
+.lineup { border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; margin: 0 0 20px; background: var(--surface); }
+.lineup-recommended { border-color: var(--accent); }
+.lineup h3 { margin: 4px 0 12px; }
+.lineup-total { margin: 12px 0 4px; font-variant-numeric: tabular-nums; }
+.shortfall { margin: 0 0 8px; color: var(--muted); }
+.badge-lead { background: var(--accent); color: var(--surface); margin-left: 6px; }
+
+.lineup-stat-blocks summary, .candidates summary { cursor: pointer; font-weight: 600; margin: 8px 0; }
+.lineup-stat-blocks .stat-block { margin: 12px 0; }
+.candidates ol { margin: 8px 0; padding-left: 24px; }

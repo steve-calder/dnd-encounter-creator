@@ -1,12 +1,12 @@
 # CLAUDE.md
 
-D&D Encounter Creator: a DM describes a party and scene in plain English, picks a
-difficulty (Low / Moderate / High), and gets a validated, thematic monster lineup
-with stat blocks. Built to learn vector search, RAG, and MCP, and it runs entirely on
-the local machine.
+D&D Encounter Creator: a DM enters the party's levels, describes a scene in plain
+English, picks a difficulty (Low / Moderate / High), and gets a validated, thematic
+monster lineup with stat blocks. Built to learn vector search and RAG, and it runs
+entirely on the local machine.
 
 **Read [DND_ENCOUNTER_CREATOR_DESIGN.md](DND_ENCOUNTER_CREATOR_DESIGN.md) before any
-feature work.** It is the source of truth for scope, the generation flow, the MCP
+feature work.** It is the source of truth for scope, the generation flow, the model
 tools, and the build order. If a change conflicts with it, point out the conflict
 and don't quietly diverge from it.
 
@@ -19,8 +19,9 @@ and don't quietly diverge from it.
   `ApplicationRecord` models. Models `include Mongoid::Document`.
 - MongoDB runs in Docker (`mongodb/mongodb-atlas-local`), which includes `mongot`,
   so `$vectorSearch` and search indexes work locally.
-- Ollama runs locally. Embeddings use `embeddinggemma` (768 dimensions). Planned:
-  Ollama for generation, and an MCP stdio server that calls shared Rails services.
+- Ollama runs locally. Embeddings use `embeddinggemma` (768 dimensions). Lineups
+  are picked by deterministic rules (v1); a local Ollama generation model replaces
+  the picker in v2.
 
 ## Commands
 
@@ -38,6 +39,7 @@ bin/rails catalog:import            # load the committed SRD catalog (idempotent
 bin/rails catalog:search_indexes    # create/update vector + text search indexes
 bin/rails catalog:embed             # embed new/changed records (needs Ollama)
 bin/rails catalog:compare_search    # vector vs. keyword rankings for sample scenes
+bin/rails encounters:generate LEVELS="5 5 5" DIFFICULTY=moderate SCENE="..."  # CLI generation
 ```
 
 Before calling a task done, run `bin/rubocop` and `bin/rails test`. Prefer `bin/ci`
@@ -46,10 +48,10 @@ when the change touches security-relevant code or dependencies.
 ## Where things go
 
 - `app/models/`: Mongoid documents (for example `Monster`). Keep them thin.
-- `app/services/`: domain logic that both Rails and the MCP server call, such as
-  the XP budget calculator, lineup evaluation, monster search, catalog import, and
-  the Ollama client. **Both the MCP tools and the controllers must use the same
-  services.** Don't duplicate rules in either place.
+- `app/services/`: domain logic such as the XP budget calculator, lineup
+  evaluation, monster search, lineup pickers, catalog import, and the Ollama client.
+  **Controllers, rake tasks, and the v2 model tools must all use the same
+  services.** Don't duplicate rules in any of them.
 - `lib/tasks/`: rake tasks for catalog import and embedding (re)generation.
 - `docker/mongo/init/`: scripts that run once, only on an empty data volume.
   Don't create search indexes there; `Catalog::SearchIndexes` owns them.
@@ -62,7 +64,8 @@ when the change touches security-relevant code or dependencies.
   PCs give Low 1,500, Moderate 2,250, and High 3,300. Keep this as a test.
 - Lineup total XP = Σ(monster XP × quantity). The budget is a **ceiling**. Rails
   revalidates every final lineup (IDs exist, quantities are positive integers,
-  records are eligible, total ≤ budget). Never trust LLM output without this check.
+  records are eligible, total ≤ budget). Never trust picker output (rules or
+  LLM) without this check.
 - Catalog records keep a stable ID plus the original source data. Same-name variants
   stay distinct. Use at most one variant of a creature per lineup.
 - XP derived from CR must record its provenance. Records with unresolved XP or

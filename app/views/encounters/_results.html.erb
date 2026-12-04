@@ -1,0 +1,37 @@
+<section class="encounter-results" aria-labelledby="results-heading">
+  <h2 id="results-heading">Lineups</h2>
+  <p class="budget">
+    Budget: <strong><%= number_with_delimiter(result.budget) %> XP</strong>
+    (<%= generation.difficulty_key.to_s.capitalize %>, <%= pluralize(generation.party_size, "character") %>
+    at level<%= "s" if generation.party_size > 1 %> <%= generation.party_levels.join(", ") %>)
+    <% if generation.terrains.any? %>
+      <br>Terrain: <%= generation.terrains.map(&:capitalize).join(", ") %> <span class="muted">(plus creatures found anywhere)</span>
+    <% end %>
+  </p>
+
+  <% if result.lineups.empty? %>
+    <div class="notice-empty" role="status">
+      <p>No lineup fits this scene within <%= number_with_delimiter(result.budget) %> XP.</p>
+      <p>Try a broader scene description or a higher difficulty<%= ", or check more terrains (or none)" if generation.terrains.any? %>.</p>
+    </div>
+  <% else %>
+    <% result.lineups.each_with_index do |lineup, index| %>
+      <%= render "encounters/lineup", lineup: lineup, index: index %>
+    <% end %>
+  <% end %>
+
+  <% if result.candidates.any? %>
+    <details class="candidates">
+      <summary>Matching creatures (<%= result.candidates.size %>)</summary>
+      <p class="muted">The search results the lineups were picked from, best match first.</p>
+      <ol>
+        <% result.candidates.each do |candidate| %>
+          <li>
+            <%= link_to candidate.name, monster_path(candidate.id) %>
+            <span class="muted">— <%= number_with_delimiter(candidate.xp) %> XP<%= format(", score %.3f", candidate.score) if candidate.respond_to?(:score) && candidate.score %></span>
+          </li>
+        <% end %>
+      </ol>
+    </details>
+  <% end %>
+</section>

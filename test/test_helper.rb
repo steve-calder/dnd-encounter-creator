@@ -3,6 +3,7 @@ require_relative "../config/environment"
 require "rails/test_help"
 require_relative "test_helpers/srd_fixture"
 require_relative "test_helpers/search_index_helper"
+require_relative "test_helpers/generator_helper"
 
 module ActiveSupport
   class TestCase
@@ -19,6 +20,7 @@ module ActiveSupport
     end
 
     include SrdFixture
+    include GeneratorHelper
 
     # Clear documents, never drop collections (dropping would also drop search indexes).
     setup { Monster.delete_all }

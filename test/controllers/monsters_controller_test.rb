@@ -5,8 +5,8 @@ class MonstersControllerTest < ActionDispatch::IntegrationTest
 
   setup { Catalog::Importer.new(dataset: Catalog::Dataset.load(srd_fixture_path)).call }
 
-  test "root shows the catalog" do
-    get root_path
+  test "catalog page lists the monsters" do
+    get monsters_path
 
     assert_response :success
     assert_select "h1", "Monster catalog"

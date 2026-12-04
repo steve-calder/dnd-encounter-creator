@@ -15,7 +15,7 @@ module Catalog
       name: 1, book: 1, size: 1, creature_type: 1, challenge_rating_display: 1, xp: 1, speed: 1, habitats: 1, "traits.name": 1
     }.freeze
 
-    def self.vector(query:, **options) = new(**options.slice(:collection, :config, :client)).vector(query: query, **options.slice(:max_xp, :limit))
+    def self.vector(query:, **options) = new(**options.slice(:collection, :config, :client)).vector(query: query, **options.slice(:max_xp, :limit, :habitats))
     def self.keyword(query:, **options) = new(**options.slice(:collection, :config)).keyword(query: query, **options.slice(:max_xp, :limit))
 
     def initialize(collection: Monster.collection, config: EmbeddingConfig.current, client: nil)
@@ -24,7 +24,9 @@ module Catalog
       @client = client
     end
 
-    def vector(query:, max_xp: nil, limit: DEFAULT_LIMIT)
+    # habitats: optional terrain tags; when non-empty, only records with at least
+    # one of them, or the "any" tag, are returned.
+    def vector(query:, max_xp: nil, limit: DEFAULT_LIMIT, habitats: nil)
       limit = clamp(limit)
       require_index!(SearchIndexes::VECTOR_INDEX)
       unless collection.find(embedding_model: config.model).limit(1).first
@@ -33,6 +35,7 @@ module Catalog
 
       filter = { eligible: true, embedding_model: config.model }
       filter[:xp] = { "$lte" => max_xp } if max_xp
+      filter[:habitats] = { "$in" => (Array(habitats) + [ "any" ]).uniq } if Array(habitats).any?
 
       run([
         { "$vectorSearch" => {
