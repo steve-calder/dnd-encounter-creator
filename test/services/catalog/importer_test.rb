@@ -1,8 +1,8 @@
 require "test_helper"
 
 class Catalog::ImporterTest < ActiveSupport::TestCase
-  def import(dataset = Catalog::Dataset.load(srd_fixture_path))
-    Catalog::Importer.new(dataset: dataset).call
+  def import(dataset = Catalog::Dataset.load(srd_fixture_path), descriptions: descriptions_fixture)
+    Catalog::Importer.new(dataset: dataset, descriptions: descriptions).call
   end
 
   test "first import creates every record with provenance and eligibility" do
@@ -59,6 +59,39 @@ class Catalog::ImporterTest < ActiveSupport::TestCase
     import
 
     assert_match "Giant Shark. Huge beast", Monster.find("srd-2014--giant-shark").search_document
+  end
+
+  test "curated descriptions are merged by name into every variant" do
+    report = import
+
+    shark = Monster.find("srd-2014--giant-shark")
+    assert_match "open-ocean predator", shark.description
+    assert_equal [ "underwater", "coastal" ], shark.habitats
+    assert_match "Habitats: Underwater, Coastal.", shark.search_document
+    assert_equal [ "forest" ], Monster.where(name: "Ape").pluck(:habitats).uniq.flatten
+
+    frog = Monster.find("srd-2014--frog")
+    assert_nil frog.description
+    assert_equal [], frog.habitats
+    assert_equal [ "Frog" ], report.undescribed
+    assert_equal [], report.unused_descriptions
+  end
+
+  test "an edited description updates only that record" do
+    import
+    creatures = JSON.parse(File.read(descriptions_fixture_path))["creatures"]
+    creatures["Giant Shark"] = { "description" => "A ship-sinking terror of the deep.", "habitats" => [ "underwater" ] }
+    report = import(descriptions: Catalog::Descriptions.new(creatures))
+
+    assert_equal 1, report.updated
+    assert_equal "A ship-sinking terror of the deep.", Monster.find("srd-2014--giant-shark").description
+  end
+
+  test "descriptions matching no creature are reported" do
+    creatures = JSON.parse(File.read(descriptions_fixture_path))["creatures"]
+    creatures["Kraken"] = { "description" => "A colossal sea monster.", "habitats" => [ "underwater" ] }
+
+    assert_equal [ "Kraken" ], import(descriptions: Catalog::Descriptions.new(creatures)).unused_descriptions
   end
 
   EMBEDDING_FIELDS = {

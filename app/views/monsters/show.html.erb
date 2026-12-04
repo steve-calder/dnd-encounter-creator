@@ -28,9 +28,17 @@
   <% end %>
 </section>
 
-<% if @monster.lore.present? %>
+<% if @monster.description.present? || @monster.lore.present? %>
   <section class="lore">
     <h2>Description</h2>
-    <p class="prose"><%= @monster.lore %></p>
+    <% if @monster.description.present? %>
+      <p class="prose"><%= @monster.description %></p>
+    <% end %>
+    <% if @monster.habitats.any? %>
+      <p class="habitats"><strong>Habitats:</strong> <%= @monster.habitats.map(&:capitalize).to_sentence %></p>
+    <% end %>
+    <% if @monster.lore.present? %>
+      <p class="prose"><%= @monster.lore %></p>
+    <% end %>
   </section>
 <% end %>

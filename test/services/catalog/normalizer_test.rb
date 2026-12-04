@@ -104,11 +104,16 @@ class Catalog::NormalizerTest < ActiveSupport::TestCase
     assert_nil Catalog::Normalizer.call(raw_monster("Adult Black Dragon"))[:lore]
   end
 
-  test "content hash is stable and changes with the source" do
+  test "content hash is stable and changes with the source or curated description" do
     raw = raw_monster("Giant Shark")
     changed = raw.deep_dup.tap { |r| r["properties"]["HP"] = "127 (11d12+56)" }
 
     assert_equal Catalog::Normalizer.call(raw)[:content_hash], Catalog::Normalizer.call(raw.deep_dup)[:content_hash]
     assert_not_equal Catalog::Normalizer.call(raw)[:content_hash], Catalog::Normalizer.call(changed)[:content_hash]
+
+    described = Catalog::Normalizer.call(raw, description: descriptions_fixture.for("Giant Shark"))
+    assert_not_equal Catalog::Normalizer.call(raw)[:content_hash], described[:content_hash]
+    assert_equal [ "underwater", "coastal" ], described[:habitats]
+    assert_equal [], Catalog::Normalizer.call(raw)[:habitats]
   end
 end

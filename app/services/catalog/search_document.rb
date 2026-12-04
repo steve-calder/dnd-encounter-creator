@@ -3,11 +3,16 @@ module Catalog
   # vector search and indexed for keyword search. Pure and deterministic.
   #
   #   Giant Shark. Huge beast, Unaligned.
+  #   An enormous open-ocean predator that ... (curated description)
+  #   Habitats: Underwater, Coastal.
   #   Movement: Swim 50 ft.
   #   Senses: Blindsight 60 Ft.
   #   Traits: Blood Frenzy: The shark has advantage on... Water Breathing: ...
   #   Actions: Bite.
-  #   A giant shark is 30 feet long and normally found in deep oceans...
+  #   A giant shark is 30 feet long and normally found in deep oceans... (source lore)
+  #
+  # The curated description and habitats come right after the header: they carry
+  # most of the thematic signal, so they are never the part that gets cut.
   module SearchDocument
     MAX_LENGTH = 2_000
     ENTRY_DESCRIPTION_LENGTH = 160
@@ -21,6 +26,8 @@ module Catalog
     def call(attrs)
       head = [
         header(attrs),
+        sentence(attrs[:description]),
+        line("Habitats", Array(attrs[:habitats]).map(&:capitalize).join(", ")),
         line("Movement", attrs[:speed]),
         line("Senses", attrs[:senses]),
         line("Traits", entries(attrs[:traits], describe_all: true)),
@@ -39,6 +46,11 @@ module Catalog
       kind = [ attrs[:size], attrs[:creature_type] ].compact_blank.join(" ")
       description = [ kind, attrs[:alignment] ].compact_blank.join(", ")
       [ "#{clean(attrs[:name])}.", description.presence && "#{clean(description)}." ].compact.join(" ")
+    end
+
+    def sentence(text)
+      text = clean(text)
+      text.presence && (text.end_with?(".", "!", "?") ? text : "#{text}.")
     end
 
     def line(label, value)

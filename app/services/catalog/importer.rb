@@ -2,12 +2,14 @@ module Catalog
   # Imports every record in the committed dataset into the Monster collection.
   # Idempotent: upserts by stable ID and skips records whose content is unchanged.
   # Upserts use $set (replace: false) so fields the import does not own, such as
-  # embeddings written by Catalog::Embedder, survive a re-import.
+  # embeddings written by Catalog::Embedder, survive a re-import. Curated
+  # descriptions (Catalog::Descriptions) are merged in by creature name.
   class Importer
     class DuplicateId < StandardError; end
 
-    def initialize(dataset: Dataset.load)
+    def initialize(dataset: Dataset.load, descriptions: Descriptions.load)
       @dataset = dataset
+      @descriptions = descriptions
     end
 
     def call
@@ -28,7 +30,7 @@ module Catalog
     end
 
     private
-      attr_reader :dataset
+      attr_reader :dataset, :descriptions
 
       # Normalizes everything before writing, so a bad record aborts the run with
       # nothing written.
@@ -37,7 +39,7 @@ module Catalog
           id = RecordId.for(book: raw["book"], name: raw["name"])
           raise DuplicateId, "two dataset records map to ID #{id}" if documents.key?(id)
 
-          attrs = Normalizer.call(raw)
+          attrs = Normalizer.call(raw, description: descriptions.for(raw["name"]))
           reasons = Eligibility.reasons(attrs)
           documents[id] = attrs.merge(
             _id: id,
@@ -61,7 +63,9 @@ module Catalog
           eligible: documents.size - ineligible.size,
           ineligible: ineligible.size,
           ineligible_reasons: ineligible.flat_map { |attrs| attrs[:ineligibility_reasons] }.tally,
-          stale_ids: Monster.nin(_id: documents.keys).pluck(:_id).sort
+          stale_ids: Monster.nin(_id: documents.keys).pluck(:_id).sort,
+          undescribed: documents.values.reject { |attrs| attrs[:description] }.map { |attrs| attrs[:name] }.uniq.sort,
+          unused_descriptions: (descriptions.names - documents.values.map { |attrs| attrs[:name] }).sort
         )
       end
   end

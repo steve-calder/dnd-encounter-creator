@@ -9,10 +9,10 @@ module Catalog
     DEFAULT_LIMIT = 10
     MAX_LIMIT = 25
 
-    Candidate = Data.define(:id, :name, :book, :size_type, :challenge_rating, :xp, :movement, :traits, :score)
+    Candidate = Data.define(:id, :name, :book, :size_type, :challenge_rating, :xp, :movement, :habitats, :traits, :score)
 
     PROJECTION = {
-      name: 1, book: 1, size: 1, creature_type: 1, challenge_rating_display: 1, xp: 1, speed: 1, "traits.name": 1
+      name: 1, book: 1, size: 1, creature_type: 1, challenge_rating_display: 1, xp: 1, speed: 1, habitats: 1, "traits.name": 1
     }.freeze
 
     def self.vector(query:, **options) = new(**options.slice(:collection, :config, :client)).vector(query: query, **options.slice(:max_xp, :limit))
@@ -100,6 +100,7 @@ module Catalog
             challenge_rating: doc["challenge_rating_display"],
             xp: doc["xp"],
             movement: doc["speed"],
+            habitats: Array(doc["habitats"]),
             traits: Array(doc["traits"]).filter_map { |trait| trait["name"] },
             score: doc["score"].to_f.round(4)
           )

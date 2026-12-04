@@ -1,0 +1,2328 @@
+{
+  "creatures": {
+    "Aboleth": {
+      "description": "An ancient, eel-like aberration with a ring of tentacles and three glaring eyes, lurking in flooded caverns, sunken ruins, and deep underground lakes. It bends minds with telepathy, turning captured humanoids into devoted thralls who guard its lair and run errands on the surface. Its slimy mucus makes victims unable to breathe air. Use it as the hidden mastermind behind a cult, a drowned temple, or a subterranean lake encounter.",
+      "habitats": [
+        "underdark",
+        "underwater"
+      ]
+    },
+    "Acolyte": {
+      "description": "A junior member of a religious order who tends shrines, assists senior priests, and handles the daily rites of a temple. Acolytes carry simple weapons and a handful of minor divine prayers for healing and protection. They turn up in temples, monasteries, pilgrim caravans, and city chapels, often in groups serving a priest, and can be devout allies or zealots guarding a sinister cult's sanctum.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Adult Black Dragon": {
+      "description": "A cruel, acid-breathing dragon that claims fetid swamps, flooded ruins, and rotting jungle marshes as its domain. It hides beneath murky water to ambush prey, spews corrosive acid, and delights in the slow decay of anything it rules. Lizardfolk, kobolds, and other swamp dwellers often serve it out of fear. Ideal as the tyrant of a drowned kingdom, a bog-shrouded lair, or a marsh where travelers vanish.",
+      "habitats": [
+        "swamp"
+      ]
+    },
+    "Adult Blue Dragon": {
+      "description": "A vain, territorial dragon of the deserts and arid coasts, crackling with lightning and capable of burrowing beneath the sand. It lairs in buried ruins or desert canyons, waits under dunes to burst out on caravans, and demands tribute from nearby settlements and nomads. Kobolds and desert raiders may serve it. Use it for desert crossings, caravan raids, sandstorm ambushes, or a lightning-scarred oasis.",
+      "habitats": [
+        "desert",
+        "coastal"
+      ]
+    },
+    "Adult Brass Dragon": {
+      "description": "A talkative, curious metallic dragon that basks in hot deserts and scrubland, eager to trade gossip with any traveler it can corner. It burrows into sand to rest and breathes either searing fire or a sleep-inducing gas. Brass dragons are generally good-natured but can grow testy if conversation is refused. Use one as a desert guardian, a chatty obstacle on a caravan route, or an ally hoarding lore.",
+      "habitats": [
+        "desert",
+        "grassland"
+      ]
+    },
+    "Adult Bronze Dragon": {
+      "description": "A noble metallic dragon that lairs in sea caves and coastal cliffs and loves the ocean, shipwrecks, and naval battles. It swims easily, breathes lightning or a repelling gas, and can take the shape of a humanoid or animal to watch over sailors. Bronze dragons oppose pirates and tyrants. Use one at sea, near lighthouses and harbors, during storms, or as a guardian of a coastline.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Adult Copper Dragon": {
+      "description": "A mischievous, joke-loving metallic dragon that dwells in rocky hills and canyon country, climbing cliffs like a lizard. It breathes acid or a slowing gas and prefers riddles, pranks, and verbal sparring over bloodshed, though it fights fiercely when threatened. Use one in highland passes, red-rock mesas, or mountain trails where a trickster guardian tests travelers.",
+      "habitats": [
+        "hill",
+        "mountain"
+      ]
+    },
+    "Adult Gold Dragon": {
+      "description": "The most regal of the metallic dragons, a wise and just guardian that lairs in hidden castles, lakes, and remote grasslands. It breathes fire or a weakening gas, swims well, and often travels disguised as a humanoid or animal to observe the world. Gold dragons oppose great evils and reward virtue. Use one as a powerful patron, an ancient judge, or a final guardian of a sacred place.",
+      "habitats": [
+        "grassland",
+        "forest",
+        "mountain"
+      ]
+    },
+    "Adult Green Dragon": {
+      "description": "A cunning, manipulative dragon that rules ancient forests, spewing clouds of poison gas. It prefers deception, flattery, and intimidation, using elves, goblins, and other woodland creatures as spies and servants. It lairs in overgrown ruins or near forest waterfalls and can swim. Use it as the hidden power behind a corrupted woodland, a forest road where caravans disappear, or a fey-tainted thicket.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Adult Red Dragon": {
+      "description": "The most arrogant and destructive of chromatic dragons, a fire-breathing tyrant that lairs in volcanic mountains and high peaks atop huge hoards of gold. It dives from the sky to burn villages, demands tribute, and keeps kobolds, orcs, or giants as servants. Use it for scorched mountain lairs, burning towns, volcanic caverns, or as the climactic villain of a campaign.",
+      "habitats": [
+        "mountain",
+        "hill"
+      ]
+    },
+    "Adult Silver Dragon": {
+      "description": "A kind, sociable metallic dragon that lairs on cloud-wrapped mountain peaks and often lives among humanoids in disguise. It breathes freezing cold or a paralyzing gas and is a devoted protector of the innocent. Silver dragons form friendships with mortals and fight tyrants. Use one on snowy summits, in a city as a secret ally, or as a guardian of a mountain monastery.",
+      "habitats": [
+        "mountain",
+        "arctic",
+        "urban"
+      ]
+    },
+    "Adult White Dragon": {
+      "description": "A savage, bestial dragon of frozen wastes, glaciers, and icy seas that breathes blasts of freezing cold. It walks easily on ice, burrows into snow, and swims beneath frozen water to ambush prey. Driven by hunger and instinct more than cunning, it hoards ice-encased trophies. Use it in arctic tundra, snowbound mountain passes, ice caves, or frozen coastlines.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Air Elemental": {
+      "description": "A living whirlwind of howling air, summoned from the Elemental Plane of Air or found where that plane bleeds into the world. It swoops at enormous speed, slips through tiny gaps, and forms tornado-like whirlwinds that hurl foes aside. Air elementals serve spellcasters who bind them or roam stormy peaks and open skies. Use one during a storm, on a mountaintop, aboard a ship, or guarding a wizard's tower.",
+      "habitats": [
+        "planar",
+        "mountain"
+      ]
+    },
+    "Ancient Black Dragon": {
+      "description": "An immensely old black dragon whose presence has turned the surrounding land into a festering, acid-soaked swamp. It rules from a sunken ruin, commands legions of swamp creatures, and ambushes enemies from deep murky pools before unleashing a torrent of acid. Use it as the ultimate swamp tyrant, the ruler of a drowned empire, or the end-game threat of a marsh-themed campaign.",
+      "habitats": [
+        "swamp"
+      ]
+    },
+    "Ancient Blue Dragon": {
+      "description": "A colossal, ancient blue dragon whose desert domain crackles with storms and lightning. It tunnels through the sand to ambush caravans, commands desert tribes and kobolds, and guards a hoard of gems in buried ruins. Its lightning breath can wipe out an entire war party. Use it as the overlord of a desert region, a sandstorm-shrouded lair, or the threat behind attacks on trade routes.",
+      "habitats": [
+        "desert",
+        "coastal"
+      ]
+    },
+    "Ancient Brass Dragon": {
+      "description": "A vast, ancient brass dragon of the deep desert that craves conversation and collects stories as eagerly as treasure. It burrows beneath dunes, breathes fire or sleeping gas, and can take humanoid form to visit desert towns and travelers. Generally benevolent, it is still dangerous when insulted or crossed. Use it as a desert sage, a guardian of lost lore, or a powerful ally against evil.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Ancient Bronze Dragon": {
+      "description": "A massive, ancient bronze dragon dedicated to justice, ruling coastal seas from a grand sea cave. It swims powerfully, breathes lightning or repulsion gas, and often assumes humanoid or animal shape to watch over ships and port towns. It opposes pirates, sea monsters, and invading armies. Use it in naval campaigns, storm-tossed coastlines, or as a guardian of an island realm.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Ancient Copper Dragon": {
+      "description": "A huge, ancient copper dragon dwelling in hills and canyons, famous for wit, pranks, and a love of jokes and riddles. It climbs sheer stone walls, breathes acid or a slowing gas, and can disguise itself as a humanoid or animal. Though good-hearted, it is fearsome when provoked. Use it as a trickster guardian of a mountain pass or a riddle-loving power in rugged highlands.",
+      "habitats": [
+        "hill",
+        "mountain"
+      ]
+    },
+    "Ancient Gold Dragon": {
+      "description": "One of the most powerful dragons in existence, an ancient gold dragon that acts as a wise, secretive guardian against great evil. It lairs in hidden palaces, deep lakes, or remote highlands, often roaming in disguise. It breathes fire or a weakening gas and commands immense respect. Use it as a patron of heroes, a final judge, or a guardian of a world-shaping relic.",
+      "habitats": [
+        "grassland",
+        "forest",
+        "mountain"
+      ]
+    },
+    "Ancient Green Dragon": {
+      "description": "A vast, ancient green dragon that rules a primeval forest as a scheming lord of lies, breathing clouds of poison gas. It runs networks of spies, controls fey and humanoid servants, and plays political games with nearby kingdoms. Its lair is often a ruined forest palace or ancient grove. Use it as the deceitful mastermind of a woodland realm or a forest that has turned against travelers.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Ancient Red Dragon": {
+      "description": "A colossal, ancient red dragon, the epitome of draconic greed and fury, lairing in the heart of a volcano or a mountain fortress. Its fire breath can level towns, and it commands kobolds, giants, and cultists who worship it. It sees all other creatures as beneath it. Use it as a campaign's final villain, the ruler of a burning mountain range, or a legendary terror over a kingdom.",
+      "habitats": [
+        "mountain"
+      ]
+    },
+    "Ancient Silver Dragon": {
+      "description": "An immense, ancient silver dragon that lives on snow-capped peaks or among mortals in disguise, often for centuries. It breathes freezing cold or paralyzing gas and is a fierce champion of good and a loyal friend to humanoids. Use it as a hidden ruler or counselor in a city, a mountaintop guardian, or a powerful ally against chromatic dragons and tyrants.",
+      "habitats": [
+        "mountain",
+        "arctic",
+        "urban"
+      ]
+    },
+    "Ancient White Dragon": {
+      "description": "A gigantic, ancient white dragon ruling the frozen ends of the world: glaciers, polar seas, and ice-choked peaks. It burrows through snow, swims under ice, and blasts foes with freezing breath. Though less cunning than other dragons, it is a terrifying predator with a vast territory and frozen trophy hoard. Use it in arctic campaigns, glacial lairs, or an eternal blizzard.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Androsphinx": {
+      "description": "A majestic lion-bodied guardian with a man's head and great feathered wings, placed by the gods to protect sacred places, ancient secrets, and holy relics. It tests worthy visitors with challenges and riddles, uses divine magic, and unleashes a terrifying roar. Androsphinxes are found in temples, tombs, desert ruins, and planar crossroads. Use one as the final guardian of a sacred site or a judge of heroes.",
+      "habitats": [
+        "desert",
+        "planar"
+      ]
+    },
+    "Animated Armor": {
+      "description": "An empty suit of plate armor brought to life by magic to guard a castle, tomb, or wizard's tower. It stands motionless like a decoration until intruders approach, then attacks relentlessly, following its creator's commands. It does not tire or reason. Use it in haunted castles, abandoned keeps, armories, museum halls, or as a sentry in a dungeon.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Animated Object (Huge)": {
+      "description": "A massive object such as a statue, wagon, or ship's figurehead brought to life by the Animate Objects spell. It obeys the spellcaster who animated it, lumbering forward to batter enemies with its bulk. It lasts only as long as the spell holds. Use it as a caster's temporary guardian, a battlefield surprise in a sculpture garden, or a hazard in a wizard's workshop.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Animated Object (Large)": {
+      "description": "A large object, such as a cart, wardrobe, or statue, brought to life by the Animate Objects spell to fight for its caster. It moves under the caster's direction, slamming into foes until the spell ends. Use it when a spellcaster defends a library, warehouse, or manor, or as part of a whimsical or eerie haunted-house fight.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Animated Object (Small or Medium)": {
+      "description": "A chair, chest, broom, suit of clothes, or other everyday object brought to life by the Animate Objects spell. It obeys its caster's commands, scuttling and slamming into enemies for as long as the spell lasts. Several often animate together. Use them in a wizard's home, an enchanted shop, a haunted house, or any battle where a caster turns the room against intruders.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Animated Object (Tiny)": {
+      "description": "A tiny item such as a book, cup, candlestick, or dagger brought to life by the Animate Objects spell. It darts around under its caster's control, pestering and striking enemies until the magic fades. Swarms of tiny animated objects are common. Use them in libraries, kitchens, wizard studies, or a haunted manor where small things suddenly attack.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Ankheg": {
+      "description": "A huge, insect-like burrower with a chitinous shell and powerful mandibles, tunneling beneath farmland, forests, and grassland. It waits underground and erupts to seize prey, spraying acid on those who resist. Ankhegs can ravage crops and livestock, terrorizing farming communities. Use one for a farmstead under siege, a field where livestock vanish, or a forest edge ambush.",
+      "habitats": [
+        "grassland",
+        "forest"
+      ]
+    },
+    "Ape": {
+      "description": "A powerful, intelligent primate that lives in troops in tropical forests and jungle mountains. Apes climb skillfully, defend their territory fiercely, and hurl rocks at intruders. They are generally not aggressive unless threatened. Use them in jungle expeditions, forest ruins, or as trained guards or beasts of a jungle tribe.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Archmage": {
+      "description": "A master spellcaster who has devoted a lifetime to the study of arcane magic, commanding devastating spells and protective wards. Archmages live in isolated towers, magical academies, or royal courts, often surrounded by apprentices, guardians, and summoned servants. They may be wise mentors, scheming villains, or court advisors. Use one as a final boss of a wizard tower or a powerful city figure.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Assassin": {
+      "description": "A trained killer who strikes from the shadows with poisoned blades and crossbows. Assassins work for guilds, noble houses, or cults and specialize in surprise, eliminating targets before they can react. They turn up in city streets, royal courts, taverns, and on the road shadowing a target. Use one for an ambush in an alley, a political murder plot, or a hired killer pursuing the party.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Awakened Shrub": {
+      "description": "An ordinary bush given mind and movement by druidic magic. It looks like any other plant until it moves, scratching at foes with its branches. Awakened shrubs serve druids or protect sacred groves and gardens. Use them in enchanted forests, druid circles, fey gardens, or as harmless-looking hedge guardians.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Awakened Tree": {
+      "description": "A tree granted awareness and mobility by druidic magic, able to walk slowly and crush enemies with heavy limbs. It hides among ordinary trees until it acts, often guarding a druid's grove or a sacred forest. Use it in enchanted woodlands, along a forest road, or as a protector of a druid circle or fey realm.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Axe Beak": {
+      "description": "A tall, flightless bird with a heavy, axe-shaped beak, roaming grasslands and plains in flocks. Axe beaks are aggressive, territorial, and fast runners, sometimes tamed as mounts or beasts of burden. Use them on open plains, savannas, farmlands, or as mounts for raiders and nomads.",
+      "habitats": [
+        "grassland"
+      ]
+    },
+    "Azer": {
+      "description": "A dwarflike being of living flame and bronze, native to the Elemental Plane of Fire where it forges metal and serves efreet. Azers are proud craftsmen with blazing hair and heated weapons, often enslaved or working as smiths. Use them in fire planes, volcanic forges, a city of brass, or a summoned workshop guard.",
+      "habitats": [
+        "planar",
+        "mountain"
+      ]
+    },
+    "Baboon": {
+      "description": "A loud, quarrelsome primate that lives in large troops on savannas, rocky hills, and forest edges. Baboons scavenge, steal food from camps and farms, and mob larger threats together, shrieking and biting while the troop surrounds an intruder. Alone they are cowardly, but a whole troop is a real nuisance. Use them as camp raiders, a hazard on a jungle or canyon trail, or pets of a wild tribe.",
+      "habitats": [
+        "grassland",
+        "hill",
+        "forest"
+      ]
+    },
+    "Badger": {
+      "description": "A small, stocky burrowing mammal with strong claws and a keen nose, digging dens in woodland, meadows, and hillsides. Badgers forage at night for grubs and roots and usually avoid trouble, but a cornered badger fights with startling ferocity. Use one as a woodland nuisance that bursts from its sett when disturbed, a druid's animal companion, or ordinary wildlife on a rural road at dusk.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Balor": {
+      "description": "A colossal demon of flame and shadow wielding a lightning sword and a fiery whip, among the mightiest generals of the Abyss. It leads demonic hordes, wreaks destruction for its own sake, and explodes when slain. Balors appear when cults summon them or when abyssal portals open. Use one as the climax of a demonic invasion, a hellish fortress, or a corrupted temple.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Bandit": {
+      "description": "An outlaw who robs travelers and caravans, typically operating in a gang led by a captain. Bandits lurk along roads, forest trails, and mountain passes, setting ambushes or demanding tolls. They are rarely professional fighters and may flee when the odds turn. Use them for a highway robbery, a forest camp, or a desperate gang of deserters.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill",
+        "urban"
+      ]
+    },
+    "Bandit Captain": {
+      "description": "The leader of an outlaw gang, a ruthless and cunning fighter who commands bandits, pirates, or smugglers. Bandit captains plan ambushes, demand loyalty through fear or charisma, and fight with blade and daggers. Use one as the head of a highway gang, a pirate crew, a smuggling ring, or a forest hideout.",
+      "habitats": [
+        "forest",
+        "hill",
+        "coastal",
+        "urban"
+      ]
+    },
+    "Barbed Devil": {
+      "description": "A spiny devil covered in sharp barbs, serving as a guard and enforcer in the Nine Hells. It is vigilant and greedy, hurling flame at foes and grappling them against its barbed hide. Barbed devils guard infernal treasures and serve as sentinels for devil lords or summoners. Use one in a hellish prison, a cult's summoning chamber, or an infernal vault.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Basilisk": {
+      "description": "A multi-legged reptile whose gaze turns creatures to stone, lurking in caves, ruins, and rocky wilderness. It moves slowly and often lairs among statues of its petrified victims. Use one in a dungeon, an abandoned mine, desert ruins, or a cave littered with eerie stone figures.",
+      "habitats": [
+        "mountain",
+        "underdark",
+        "desert"
+      ]
+    },
+    "Bat": {
+      "description": "A tiny nocturnal flier that roosts by the hundreds in caves, mine shafts, bell towers, and ruined attics, finding its way in darkness by echolocation. Bats burst out in swirling clouds at dusk and rarely attack unless disturbed. Use them as atmosphere in caves and haunted buildings, a startled swarm in a dark tunnel, or the familiar or spy of a vampire or witch.",
+      "habitats": [
+        "underdark",
+        "forest"
+      ]
+    },
+    "Bearded Devil": {
+      "description": "A devil soldier with a writhing, snake-like beard and a cruel glaive, serving as shock troops in the armies of the Nine Hells. It fights fearlessly and inflicts festering wounds. Bearded devils serve infernal lords and warlocks and appear through summonings and portals. Use them as hellish infantry, temple guards for a devil cult, or invaders from the Nine Hells.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Behir": {
+      "description": "A huge, many-legged serpentine monster that breathes lightning and crushes or swallows prey whole. Behirs climb cavern walls and cliffs and lair in caves and mountain heights. They hate dragons and often serve powerful masters as guardians. Use one in mountain caves, deep caverns, or a lightning-scarred ravine.",
+      "habitats": [
+        "mountain",
+        "underdark"
+      ]
+    },
+    "Berserker": {
+      "description": "A savage warrior who fights in a battle frenzy, hurling himself at foes with no regard for safety. Berserkers come from barbarian tribes, raiding parties, and warbands in harsh frontiers. Use them in a raid on a village, among northern reavers, or as tribal champions.",
+      "habitats": [
+        "hill",
+        "arctic",
+        "forest",
+        "mountain"
+      ]
+    },
+    "Black Bear": {
+      "description": "A forest bear that roams woodlands and wooded mountains, foraging for berries, grubs, honey, and carrion and climbing trees with ease. It usually avoids people, but hunger draws it to campsites and food stores, and a mother defending cubs attacks without hesitation. Use one for a night raid on the party's camp, a surprise on a forest trail, or a threat to an isolated homestead.",
+      "habitats": [
+        "forest",
+        "mountain"
+      ]
+    },
+    "Black Dragon Wyrmling": {
+      "description": "A young, small black dragon already showing its kind's cruelty, spitting acid and lurking in murky water. It lairs in swamps and often works with kobolds or lizardfolk. Use one as a minor dragon threat in a marsh, a bog ruin, or a sunken shrine.",
+      "habitats": [
+        "swamp"
+      ]
+    },
+    "Black Pudding": {
+      "description": "A heaving mass of black, corrosive ooze that creeps across dungeon floors, walls, and ceilings, dissolving flesh, wood, and metal weapons alike. It has no mind beyond hunger, and slashing it apart only splits it into smaller, still-hungry puddings. It hides in shadowy corners until prey comes close. Use one in sewers, flooded dungeon corridors, ancient tombs, or deep caves.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Blink Dog": {
+      "description": "A fey canine that teleports in and out of combat, living in packs in fey forests and enchanted glades. Blink dogs are intelligent and good-natured, often hostile to displacer beasts. Use them in fey-touched woods, as allies to druids, or as guardians of a feywild crossing.",
+      "habitats": [
+        "forest",
+        "planar"
+      ]
+    },
+    "Blood Hawk": {
+      "description": "A crimson-feathered raptor with a taste for blood that hunts in screeching flocks, diving together to overwhelm prey much larger than itself. Blood hawks nest on sea cliffs, mountain crags, and rocky hillsides and fearlessly attack travelers who wander near their roosts. Use a flock to harry climbers on a cliff path, sailors near a rocky shore, or a party crossing a high mountain pass.",
+      "habitats": [
+        "mountain",
+        "coastal",
+        "hill"
+      ]
+    },
+    "Blue Dragon Wyrmling": {
+      "description": "A young blue dragon, small by draconic standards but already arrogant, territorial, and crackling with lightning. It burrows beneath desert sand to ambush caravans, camels, and lone travelers, and it may command a few kobolds who flatter it. Use one as an early dragon threat in desert ruins, an oasis lair, a dune ambush, or a canyon where storms flash on the horizon.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Boar": {
+      "description": "A wild pig with razor tusks, bristling hide, and a short temper, rooting through forests, thickets, and scrubland in small groups. A boar charges anything that threatens it and keeps fighting even after wounds that would drop other beasts. Use boars for a noble's hunting party gone wrong, a forest trail encounter, farmland where crops are being torn up, or mounts for orc or goblin riders.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Bone Devil": {
+      "description": "A tall, skeletal devil with a stinging scorpion tail, enforcing order and discipline in the Nine Hells. It tortures, punishes, and leads lesser devils with cruelty. Bone devils appear through summonings and infernal pacts. Use one in infernal prisons, devil-cult temples, or a hellish incursion.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Brass Dragon Wyrmling": {
+      "description": "A young brass dragon, curious and chatty, that burrows into warm desert sand and eagerly corners travelers for conversation and news. It breathes fire or a sleep-inducing gas and would rather talk than fight, though it sulks and lashes out when ignored. Use one as a desert encounter that can turn into a friendship, a youngster guarding a small hoard, or a talkative guide.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Bronze Dragon Wyrmling": {
+      "description": "A young bronze dragon that loves the sea, swimming in coastal shallows and exploring shipwrecks and sea caves. It breathes lightning or a repelling gas and is fascinated by ships, sailors, and naval tales. It has a strong sense of justice even when young. Use one near beaches, tidal caves, or harbors, as a young protector of a fishing village, or a curious visitor to a ship.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Brown Bear": {
+      "description": "A massive bear of forests, river valleys, and mountain slopes that fishes for salmon, digs for roots, and hunts when hungry. It is fiercely protective of its territory and cubs and can maul a person with powerful claws and jaws. Use one at a riverbank or mountain trail, a camp raided for food, a cave lair, or as a druid's or ranger's companion.",
+      "habitats": [
+        "forest",
+        "mountain",
+        "hill"
+      ]
+    },
+    "Bugbear": {
+      "description": "A large, hairy goblinoid built for stealth despite its size, preferring to strike from hiding with crushing blows. Bugbears often bully or lead goblin bands, take bribes, and raid settlements, travelers, and caravans. They lair in forest caves, ruined forts, and underground warrens. Use them as goblin war chiefs, ambushers on a forest road, or brutes guarding a cave lair.",
+      "habitats": [
+        "forest",
+        "underdark",
+        "hill"
+      ]
+    },
+    "Bulette": {
+      "description": "A massive armored predator nicknamed the landshark, swimming through soil and erupting beneath its prey to devour it. Bulettes roam hills, plains, and farmland, eating horses, cattle, and anyone foolish enough to stand above them, and they leap high into the air to crush targets. Use one for a farming village under siege, a rocky plain with strange tremors, or a road through the hills.",
+      "habitats": [
+        "grassland",
+        "hill"
+      ]
+    },
+    "Camel": {
+      "description": "A hardy, long-legged beast of burden that carries riders and goods across deserts and dry steppes for days without water. Camels are stubborn, foul-tempered animals that spit and bite when annoyed. Use them in desert caravans, nomad camps, trade routes between oasis towns, or as mounts for desert raiders and merchants.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Cat": {
+      "description": "A small domestic or feral feline that hunts rodents in towns, farms, ships, and warehouses. Cats are curious, agile, and independent, and they are popular familiars for wizards and witches. Use one as a pet, a city or tavern stray, a ship's mouser, a witch's spy, or a harmless creature that startles the party in a dark house.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Centaur": {
+      "description": "A creature with a humanoid torso atop a horse's body, roaming open plains, steppes, and forest borders in nomadic tribes. Centaurs are skilled archers and fierce lancers who defend their lands from intruders and usually avoid cities. They can be wary allies, guides, or hostile hunters. Use them on grasslands, forest edges, or as a war party patrolling sacred territory.",
+      "habitats": [
+        "grassland",
+        "forest"
+      ]
+    },
+    "Chain Devil": {
+      "description": "A devil wrapped in rusted, hooked chains that serves as torturer and jailer in the Nine Hells. It can animate any chains nearby, turning a dungeon's shackles into weapons that lash and entangle victims. Chain devils obey infernal masters and summoners who need prisoners kept or punished. Use one in infernal dungeons, a cult's torture chamber, or a hellish prison.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Chimera": {
+      "description": "A monstrous fusion of lion, goat, and dragon, with three heads, leathery wings, and fiery breath. Chimeras are cruel, ill-tempered predators that roam hills, mountains, and wild highlands, raiding livestock and attacking travelers from the sky. Some serve evil dragons. Use one in a mountain lair, rugged hill country, a ruined castle, or as a terror preying on a remote village.",
+      "habitats": [
+        "hill",
+        "mountain",
+        "grassland"
+      ]
+    },
+    "Chuul": {
+      "description": "A lobster-like aberration with crushing pincers and paralyzing tentacles around its mouth, lurking in underground lakes, swamps, and flooded ruins. Chuuls were made as servants of aboleths and still guard ancient treasures and sites long after their masters vanished. They sense magic and hoard magic items. Use one in sunken ruins, underdark waters, or swamp shrines.",
+      "habitats": [
+        "underdark",
+        "swamp",
+        "underwater"
+      ]
+    },
+    "Clay Golem": {
+      "description": "A hulking construct sculpted from clay and animated to guard temples, sacred vaults, and wizards' sanctums. It obeys its creator without question, smashing intruders and absorbing acid to heal, but when badly damaged it may go berserk and attack anything nearby. It cannot be reasoned with. Use one in temple vaults, wizard towers, or ancient shrines as a tireless sentinel.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Cloaker": {
+      "description": "A ray-like aberration that resembles a dark leather cloak when still, lurking on cave ceilings and in underdark tunnels. It ambushes prey by wrapping around it, biting and lashing with its tail, conjures confusing illusory duplicates, and emits an unnerving moan that sows terror. Cloakers avoid bright light. Use one in dark caverns, ruins, or underdark passages.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Cloud Giant": {
+      "description": "A towering giant that lives in castles on mountain peaks or atop floating clouds, wielding innate magic over fog and wind. Cloud giants are proud, wealthy, and capricious, and they gamble, trade, and scheme like aristocrats. They keep servants and beasts as guards. Use one in a sky castle, on a mountain summit, or as a powerful noble whose favor the party needs.",
+      "habitats": [
+        "mountain"
+      ]
+    },
+    "Cockatrice": {
+      "description": "A small, ugly creature with a rooster's head and bat wings whose bite turns flesh slowly to stone. Cockatrices roam grasslands, farmland, ruins, and forest clearings, attacking anything that disturbs them with mindless aggression. Use one in ruins, a farmyard, or forest glades where the party finds stone-frozen animals.",
+      "habitats": [
+        "grassland",
+        "forest"
+      ]
+    },
+    "Commoner": {
+      "description": "An ordinary person such as a farmer, laborer, shopkeeper, servant, or fisher, with no training in combat. Commoners populate villages, towns, and cities and turn up in markets, taverns, and fields. Use them as bystanders caught in a fight, an angry mob, villagers needing rescue, or townsfolk under a villain's control.",
+      "habitats": [
+        "urban",
+        "grassland"
+      ]
+    },
+    "Constrictor Snake": {
+      "description": "A large snake that wraps around prey and slowly crushes it before swallowing it whole. Constrictors live in jungles, swamps, and riverbanks, lurking in trees or still water. They often hang from branches or lie hidden in reeds. Use one in jungle ruins, swamps, riverbanks, or as a guardian pet in a temple or cult lair.",
+      "habitats": [
+        "forest",
+        "swamp"
+      ]
+    },
+    "Copper Dragon Wyrmling": {
+      "description": "A young copper dragon fond of pranks, riddles, and jokes, climbing rocky hills and canyon walls like a lizard. It breathes acid or a slowing gas and enjoys tricking travelers more than hurting them, though it bites when angry. Use one as a playful encounter in hill country, rocky canyons, or a mountain pass.",
+      "habitats": [
+        "hill",
+        "mountain"
+      ]
+    },
+    "Couatl": {
+      "description": "A feathered serpent with rainbow wings, a celestial guardian sent by good deities to protect innocents and holy sites. Couatls can take other shapes and use divine magic, and they work quietly against evil cults. Use one as a guardian of jungle temples, a divine messenger, or an ally against fiends.",
+      "habitats": [
+        "forest",
+        "planar"
+      ]
+    },
+    "Crab": {
+      "description": "A small crustacean scuttling along beaches, tidal pools, and rocky shores, pinching intruders with its claws. Crabs live in colonies near water and scavenge whatever washes ashore. Use them on beaches, in coastal caves, among shipwrecks, or as harmless wildlife at the water's edge. Giant swarms sometimes gather after storms.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Crocodile": {
+      "description": "A large, armored reptile that lurks motionless in rivers, swamps, and lagoons, ambushing animals and people at the water's edge and dragging them under. Crocodiles bask on banks and gather in numbers where prey is plentiful. Use one in swamps, river crossings, jungle waterways, or as a pet of lizardfolk or cultists.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Cult Fanatic": {
+      "description": "A zealous leader of a cult devoted to dark gods, demons, or forbidden powers, wielding divine spells and ritual daggers. Cult fanatics lead rituals, recruit followers, and command groups of cultists. Use one in hidden temples, sewers, ruined churches, or secret city lairs as the leader of a cult.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Cultist": {
+      "description": "A devoted follower of a sinister cult, serving dark gods, demons, fiends, or alien powers. Cultists gather in hidden temples, cellars, sewers, and ruins, performing rituals and guarding their leaders. Use them in groups led by a fanatic, as guards for a summoning ceremony, or as secret enemies in a town.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Darkmantle": {
+      "description": "A small cave predator that hangs from cavern ceilings looking like a stalactite, then drops onto prey to smother it. It can fill an area with magical darkness to confuse foes. Darkmantles hunt in groups in caves and underdark tunnels. Use them in caverns, mines, or underground ruins.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Death Dog": {
+      "description": "A two-headed hound with a disease-carrying bite, roaming deserts, badlands, and ruins in packs. Death dogs hunt relentlessly and are sometimes kept as guards by bandits or cultists. Use them in deserts, ruins, as guard dogs, or as a pack stalking a desert camp. Their howls carry far across the night.",
+      "habitats": [
+        "desert",
+        "underdark"
+      ]
+    },
+    "Deep Gnome (Svirfneblin)": {
+      "description": "A stealthy gnome of the underdark who blends into stone and uses innate magic to hide. Deep gnomes mine gems, avoid conflict, and are wary of surface dwellers and drow. Use them in underdark tunnels, mines, as scouts, guides, or cautious allies. They live in hidden, well-defended cavern cities.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Deer": {
+      "description": "A graceful animal that grazes in meadows and forests, skittish and quick to flee danger. Deer travel in herds and are hunted by predators and people. Use them in forest or hunting scenes, as prey, or as a sign of a healthy woodland. A white stag may hint at fey magic nearby.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Deva": {
+      "description": "A radiant angel with silvery or golden skin and broad feathered wings, sent from the upper planes as a messenger or warrior of a good deity. Devas walk among mortals in disguise, heal the faithful with a touch, and fight evil with blessed maces when diplomacy fails. They usually act alone or alongside holy champions. Use one at a ruined temple, on a divine quest, as a celestial judge, or as a guardian confronting fiends at a planar breach.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Dire Wolf": {
+      "description": "A massive, shaggy wolf the size of a horse that roams old forests, cold hills, and snowy wilderness. Dire wolves hunt in coordinated packs, circling prey, flanking it, and dragging it down with crushing bites. Goblins and orcs sometimes tame them as mounts or war beasts. Ideal for winter road ambushes, howling night attacks on a camp, or as the steeds of a goblin raiding party.",
+      "habitats": [
+        "forest",
+        "hill",
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Diseased Giant Rat": {
+      "description": "A mangy, dog-sized rat whose bite carries a wasting sickness. These vermin swarm through sewers, garbage pits, plague-struck slums, and damp cellars, overwhelming intruders in squeaking packs. They often serve wererats or necromancers or simply infest abandoned ruins. Good for a sewer crawl, a quarantined city district, a rotting granary, or a warehouse where something has gone very wrong.",
+      "habitats": [
+        "urban",
+        "underdark",
+        "swamp"
+      ]
+    },
+    "Djinni": {
+      "description": "A towering genie of elemental air with blue skin and a lower body that trails off into a swirling wind. Djinn hail from the Elemental Plane of Air and wander deserts and open skies, proud, whimsical, and fond of luxury. They fight with great scimitars and whirlwinds, and some are bound into lamps or rings to grant wishes. Use one at a desert oasis, a sky palace, a sorcerer's prison bottle, or a bargaining scene.",
+      "habitats": [
+        "planar",
+        "desert"
+      ]
+    },
+    "Doppelganger": {
+      "description": "A gray, featureless shapeshifter that can perfectly mimic any humanoid and skim the surface thoughts of those nearby. Doppelgangers infiltrate towns, guilds, noble houses, and caravans, replacing people and feeding on secrets, wealth, and trust. They work alone or in small cells and strike from hiding when their cover is threatened. Perfect for murder mysteries, paranoid court intrigue, an impostor among travel companions, or a city where nobody is who they seem.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Draconic Spirit": {
+      "description": "A dragon-shaped spirit called up by the Summon Draconic Spirit spell, taking the form of a chromatic, metallic, or gem dragon. It fights loyally beside its summoner, rending foes with claws and breathing a cone of elemental energy, and it can swim and fly. It vanishes when the spell ends. It appears wherever a spellcaster calls it, typically as an ally conjured by an enemy dragon cultist, sorcerer, or wizard.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Draft Horse": {
+      "description": "A heavy, muscular workhorse bred to pull wagons, plows, and carts. Draft horses are calm and patient, found on farms, along trade roads, in city stables, and harnessed to merchant caravans. They kick only when panicked or cornered. Useful as caravan livestock, a spooked team on a runaway wagon, farm animals in a village raid, or mounts the party buys for an overland journey.",
+      "habitats": [
+        "grassland",
+        "urban",
+        "hill"
+      ]
+    },
+    "Dragon Turtle": {
+      "description": "A gargantuan sea dragon with a jagged, coral-crusted shell, a draconic head, and powerful flippers. Dragon turtles prowl deep oceans and coastal waters, sometimes demanding tribute from ships and ports in exchange for safe passage. They capsize vessels with their bulk and scald crews with clouds of boiling steam. Use one for a terrifying sea voyage, a pirate captain's monstrous ally, a sunken treasure hoard, or a storm-wracked naval battle.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Dretch": {
+      "description": "A small, pot-bellied demon with spindly limbs and a stench of rot, among the lowliest wretches of the Abyss. Dretches gather in mobs as cannon fodder for greater demons, clawing and biting clumsily and releasing a nauseating gas cloud. They spill out of Abyssal portals, demonic cult rituals, and corrupted Underdark depths. Good for a summoning gone wrong, a demonic incursion, or hordes guarding a cult's inner sanctum.",
+      "habitats": [
+        "planar",
+        "underdark"
+      ]
+    },
+    "Drider": {
+      "description": "A twisted creature with the upper body of a drow elf grafted onto the body of a giant spider, created as punishment by the spider goddess Lolth. Driders haunt Underdark tunnels and web-choked caverns, often in bitter exile, and fight with swords, bows, poisonous bites, and dark magic. They lurk alone or command spiders. Use one in a spider-infested cave, near a drow outpost, or as a tragic outcast guarding forgotten tunnels.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Drow": {
+      "description": "A dark-skinned elf of the Underdark, raised in cruel, matriarchal cities devoted to Lolth. Drow scouts and soldiers move in patrols, ambushing with poisoned hand crossbows, shortswords, and innate magical darkness, and they avoid sunlight. They raid the surface for slaves and treasure. Use them for Underdark patrols, slaver raids, night attacks on surface villages, or as elite guards of a drow outpost.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Druid": {
+      "description": "A nature priest who guards wild places, sacred groves, and the balance between civilization and the wilderness. Druids cast spells drawn from the land, calling on thorns, beasts, and storms, and fight with a magically hardened staff. They may live as hermits, serve a circle, or lead woodland tribes. Use one as a protector of a holy grove, a rival to loggers, an elder of a forest village, or a fanatic defending the wilds.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "swamp",
+        "hill"
+      ]
+    },
+    "Dryad": {
+      "description": "A fey spirit bound to a single ancient tree, appearing as a graceful woman with bark-like skin and leaves for hair. Dryads guard deep, enchanted forests, charming trespassers, speaking with animals and plants, and stepping between trees to vanish. They avoid violence but defend their grove fiercely, often with beast allies. Use one in a sacred grove, a fey-touched woodland, or a conflict over logging, hunting, or a cursed forest.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Duergar": {
+      "description": "A gray-skinned, grim dwarf of the Underdark, hardened by ages of enslavement to mind flayers. Duergar are dour, militaristic miners and slavers who march in disciplined squads and can magically swell to giant size or turn invisible. They hold fortress-mines, forges, and trade routes deep underground. Use them for mine expeditions, slaver caravans, Underdark fortress raids, or rivals in a fight over a rich ore vein.",
+      "habitats": [
+        "underdark",
+        "mountain"
+      ]
+    },
+    "Dust Mephit": {
+      "description": "A small, gangly elemental imp made of dust and grit, with a morbid, gloomy temperament. Dust mephits drift through deserts, dry tombs, and crumbling ruins, blinding enemies with clouds of grit and bursting into dust when slain. They gather in small mischievous groups or serve spellcasters. Use them in a sandstorm, a dusty crypt, a wizard's elemental workshop, or a desert ruin.",
+      "habitats": [
+        "desert",
+        "planar"
+      ]
+    },
+    "Eagle": {
+      "description": "A keen-eyed bird of prey that nests on cliffs and tall trees and soars over mountains, open plains, and coastlines. Eagles hunt small animals and fish, diving with sharp talons, and avoid people unless defending their nest. They can serve as a druid's or ranger's companion, a scout, or an omen. Use them in mountain passes, high cliffs, or as a minor wildlife encounter.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "coastal",
+        "grassland"
+      ]
+    },
+    "Earth Elemental": {
+      "description": "A hulking, vaguely humanoid mass of rock and soil with gemstone eyes, drawn from the Elemental Plane of Earth. Earth elementals glide through stone and soil as easily as fish through water and batter foes and fortifications with stony fists. They are summoned by spellcasters as guardians or siege engines, or appear near elemental rifts. Use one in caverns, quarries, collapsing mines, mountain shrines, or breaching a castle wall.",
+      "habitats": [
+        "mountain",
+        "underdark",
+        "planar"
+      ]
+    },
+    "Efreeti": {
+      "description": "A towering genie of elemental fire with crimson skin, a smoking body, and a cruel, arrogant temper. Efreet come from the City of Brass on the Elemental Plane of Fire and despise servitude, though some are bound by mortal sorcerers. They fight with flaming scimitars and hurled fire, often backed by fire elementals or slaves. Use one in a volcanic desert, a sultan's bound servant, a fiery planar palace, or a wish-bargain gone sour.",
+      "habitats": [
+        "planar",
+        "desert"
+      ]
+    },
+    "Elephant": {
+      "description": "A huge, intelligent beast with great tusks, a trunk, and thick gray hide. Elephants roam savannas and tropical forests in matriarchal herds and are generally peaceful, but they charge and trample when threatened or enraged. Some kingdoms train them as war mounts or beasts of burden. Use them on savanna journeys, as war elephants in a battle, stampedes, or as the treasured beasts of a distant empire.",
+      "habitats": [
+        "grassland",
+        "forest"
+      ]
+    },
+    "Elk": {
+      "description": "A tall, antlered deer that grazes forests, meadows, and mountain foothills in herds. Elk are wary and quick, but bulls charge and kick fiercely when cornered, during rutting season, or when guarding the herd. Hunters prize them for meat and hide. Use them as wilderness wildlife, a hunting scene, a stampede, or as beasts that a druid or ranger protects.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill",
+        "mountain"
+      ]
+    },
+    "Erinyes": {
+      "description": "A fallen angel turned devil, beautiful and terrifying, with dark feathered wings and gleaming armor. Erinyes are elite warriors and hunters of the Nine Hells, sent to track down oath-breakers and fugitives, and they fight with poisoned longswords and longbows and lassos. They serve archdevils and lead lesser devils. Use one as an infernal bounty hunter, a guardian of a hellish contract, or the vanguard of a diabolic invasion.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Ettercap": {
+      "description": "A hunched, spider-like humanoid with chitinous skin, venomous fangs, and spinnerets that produce sticky webs. Ettercaps lurk in dark, overgrown forests, stringing webs between trees, setting snares for travelers, and keeping giant spiders as pets. They are cunning and cruel but rarely gather in groups larger than a few. Use them for forest road ambushes, a webbed glade, missing woodcutters, or a spider-infested woodland.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Ettin": {
+      "description": "A filthy, two-headed giant whose heads constantly bicker yet together never sleep at once. Ettins live alone or with a few beasts in caves, ruins, and remote hills, raiding farms and travelers for food. They fight with a weapon in each hand, often a battleaxe and morningstar. Use one as a brutish lair boss, a cave-dwelling bandit-eater, or the muscle employed by orcs or goblins.",
+      "habitats": [
+        "hill",
+        "mountain",
+        "forest"
+      ]
+    },
+    "Fire Elemental": {
+      "description": "A roaring, vaguely humanoid column of living flame from the Elemental Plane of Fire. Fire elementals race across the battlefield, igniting everything they touch and shedding bright light, but they weaken in water. Spellcasters summon them as destructive servants, and they can escape from volcanic rifts or elemental portals. Use one in a volcano, a burning city, a forge temple, or a wizard's elemental prison.",
+      "habitats": [
+        "planar",
+        "mountain",
+        "desert"
+      ]
+    },
+    "Fire Giant": {
+      "description": "A massive giant with coal-black skin and flaming hair, renowned as a master smith and soldier. Fire giants live in fortresses built in volcanoes and deep mountain halls, forging weapons and organizing militaristically under a king. They fight with huge greatswords and hurl rocks. Use them in volcanic strongholds, giant war campaigns, raids on dwarven holds, or as commanders of hell hounds and salamanders.",
+      "habitats": [
+        "mountain",
+        "underdark"
+      ]
+    },
+    "Flesh Golem": {
+      "description": "A crude, hulking construct stitched together from corpses and animated by elemental lightning. Flesh golems obey their creators, usually mad wizards or necromancers, guarding laboratories, crypts, and towers. They can fly into a berserk rage, fear fire, and are reinvigorated by lightning. Use one in a mad scientist's tower, a stormy castle, a graveyard workshop, or a monster-on-the-loose plot.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Flying Snake": {
+      "description": "A small, brightly colored winged serpent that glides through jungles and warm forests. Flying snakes dart down to bite and dart away, and some wizards and temple priests use them as messengers or familiar-like pets. They are mostly a nuisance but can be dangerous in swarms. Use them in jungle ruins, desert temples, an exotic menagerie, or as messengers carrying notes.",
+      "habitats": [
+        "forest",
+        "swamp",
+        "desert"
+      ]
+    },
+    "Flying Sword": {
+      "description": "An animated longsword that floats and fights on its own, enchanted by a wizard or priest. Flying swords often hang on walls or lie on display, posing as ordinary decorations until intruders arrive, then attack in small groups. Antimagic can shut them down. Use them in a wizard's tower, a haunted armory, a noble's trophy hall, or a dungeon vault.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Frog": {
+      "description": "A small amphibian found in ponds, marshes, and damp forests, croaking at night and leaping away from danger. Frogs are harmless, eating insects and hiding among reeds. They mostly appear as scenery, spell components, or polymorphed victims. Use them as wildlife in a swamp, a witch's familiar, or the shape of an unlucky cursed noble.",
+      "habitats": [
+        "swamp",
+        "forest",
+        "grassland"
+      ]
+    },
+    "Frost Giant": {
+      "description": "A huge giant with icy blue-white skin, frosted hair and beard, and a fierce raider's spirit. Frost giants live in glacial fortresses and icy mountain halls, prizing strength and battle and organizing into clans that raid lowland settlements. They fight with greataxes and hurl boulders, often with winter wolves or yetis in tow. Use them for blizzard raids, frozen peaks, longship attacks, or giant war campaigns.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Gargoyle": {
+      "description": "A winged, horned creature of living stone that looks like a carved statue. Gargoyles perch motionless on cathedrals, castle walls, ruins, and cliffs, then burst to life to ambush passersby with claws and bites. They are cruel, patient, and often serve as guardians for wizards or evil masters. Use them on rooftops in a city chase, crumbling towers, temple battlements, or mountain monasteries.",
+      "habitats": [
+        "urban",
+        "mountain"
+      ]
+    },
+    "Gelatinous Cube": {
+      "description": "A transparent, cube-shaped ooze that fills dungeon corridors and slowly sweeps them clean. Gelatinous cubes are nearly invisible and engulf anything they pass over, dissolving organic matter while carrying undigested coins, weapons, and bones inside. They are mindless scavengers. Use one in a dungeon hallway, a sewer passage, an abandoned mine, or a classic dungeon crawl.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Ghast": {
+      "description": "A ghoul-like undead with a horrid stench that sickens the living, cunning and hungry for flesh. Ghasts lead packs of ghouls, lurking in graveyards, crypts, battlefields, and charnel houses. Their claws paralyze victims, and they resist turning. Use them in a desecrated cemetery, a plague-struck town, a necromancer's lair, or a crypt where the dead feast.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Ghost": {
+      "description": "The restless spirit of a dead person bound to a place, object, or unfinished business. Ghosts haunt old houses, castles, battlefields, and shipwrecks, drifting through walls, terrifying the living with their horrifying appearance, and possessing those who wander too close. Most are solitary and tied to a tragedy. Use one in a haunted manor, a ghost ship, a mystery about an unsolved death, or a cursed ruin.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Ghoul": {
+      "description": "A gaunt, flesh-eating undead with long claws and a paralyzing touch. Ghouls hunt in hungry packs through graveyards, crypts, sewers, and battlefields, digging up corpses and ambushing the living. They often serve ghasts or necromancers. Use them for a cemetery at night, a desecrated tomb, a plague village, or an ambush in catacombs.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Giant Ape": {
+      "description": "A towering primate of jungle and mountain, powerful enough to uproot trees. Giant apes are usually territorial rather than predatory, pounding enemies with huge fists and hurling rocks from cliffs. Some are worshipped by local tribes. Use one in a lost jungle island, a mountain valley, a ruined temple, or as a captive beast in a menagerie.",
+      "habitats": [
+        "forest",
+        "mountain"
+      ]
+    },
+    "Giant Badger": {
+      "description": "A large, burrowing badger with thick fur and powerful claws. Giant badgers dig dens in hills, forests, and grasslands and are fiercely territorial, attacking anything that intrudes on their burrows. Gnomes and druids sometimes befriend them. Use them as wildlife in the woods, guardians of a hillside burrow, or allies of forest gnomes.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Giant Bat": {
+      "description": "A large, leathery-winged bat that roosts in caves and ruins and hunts by echolocation. Giant bats fly out at dusk to hunt, swooping in swarms on intruders who disturb their roosts. Some are used as mounts by goblins or drow. Use them in caves, dark ruins, night forest trails, or vampire-haunted castles.",
+      "habitats": [
+        "underdark",
+        "forest",
+        "mountain"
+      ]
+    },
+    "Giant Boar": {
+      "description": "A massive, bristly wild boar with curved tusks and a short temper. Giant boars root through forests and brush and charge relentlessly when threatened, fighting even when badly wounded. Orcs and hunters sometimes take them as trophies or mounts. Use one as a hunting quarry, a forest road obstacle, or the war mount of an orc chief.",
+      "habitats": [
+        "forest",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Giant Centipede": {
+      "description": "A long, many-legged arthropod the size of a large dog, with venomous mandibles that can leave victims stiff and helpless. Giant centipedes skitter through caves, dungeons, damp ruins, and rotting jungle undergrowth, crawling across walls and ceilings to drop on prey. They usually hunt alone or in small, loose clusters. Use them in a dark cellar, a collapsed mine, an overgrown temple, or a sewer tunnel.",
+      "habitats": [
+        "underdark",
+        "forest",
+        "swamp"
+      ]
+    },
+    "Giant Constrictor Snake": {
+      "description": "A huge snake that wraps around prey and crushes it. Giant constrictors lurk in jungles, swamps, and rivers, often dropping from trees or rising from murky water. They are patient ambush predators. Use one in a jungle temple, a swamp crossing, a riverboat journey, or as a yuan-ti pet.",
+      "habitats": [
+        "forest",
+        "swamp",
+        "underwater"
+      ]
+    },
+    "Giant Crab": {
+      "description": "A large crab with a hard shell and pinching claws. Giant crabs scuttle across beaches, tidal pools, and shallow coastal waters, often in groups, attacking anything they see as food or a threat. They are common nuisances for shipwrecked sailors and beachcombers. Use them on a beach landing, a shipwreck, sea caves, or a coastal village.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Giant Crocodile": {
+      "description": "A huge reptile that lurks in rivers, swamps, and estuaries, waiting submerged until prey comes close. Giant crocodiles grab victims with crushing jaws and drag them underwater, lashing with powerful tails. They are solitary apex predators. Use one in a jungle river crossing, a swamp ambush, a lizardfolk shrine, or a riverboat journey.",
+      "habitats": [
+        "swamp",
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Giant Eagle": {
+      "description": "A huge, noble bird of prey with keen eyes and enough strength to carry a person. Giant eagles nest on lofty peaks and can speak, often allying with good folk against evil. They fight with beak and talons and serve as mounts or messengers. Use them in mountain passes, aerial rescues, or as allies against goblins and orcs.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Giant Elk": {
+      "description": "A majestic elk of enormous size whose antlers span wider than a man is tall. Giant elk roam remote forests, tundra, and plains, often revered by hunters and druids as sacred. They charge with great force when threatened. Use one as a legendary hunting quarry, a sacred beast, or a mount in cold northern lands.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Giant Fire Beetle": {
+      "description": "A dog-sized beetle with glowing glands that shed a reddish light. Giant fire beetles crawl through caves, mines, and dark forests, and are prized by miners and adventurers for their luminous glands. They are mostly harmless unless disturbed. Use them in mines, caves, or as an Underdark light source.",
+      "habitats": [
+        "underdark",
+        "forest"
+      ]
+    },
+    "Giant Frog": {
+      "description": "A large, slimy frog that can swallow small creatures whole. Giant frogs lurk in swamps, marshes, and jungle ponds, leaping out to snatch prey with their sticky tongues. They often appear in groups near water. Use them in swamp crossings, bullywug territory, a flooded ruin, or a jungle river.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Giant Goat": {
+      "description": "A large mountain goat with curved horns and sure feet. Giant goats live on cliffs and rocky slopes, charging and ramming threats. Dwarves and mountain folk sometimes ride or herd them. Use them on mountain passes, as dwarven mounts, or as obstacles on narrow cliff paths.",
+      "habitats": [
+        "mountain",
+        "hill"
+      ]
+    },
+    "Giant Hyena": {
+      "description": "An oversized, cackling hyena with bone-crushing jaws and a scavenger's appetite. Giant hyenas roam savannas, scrublands, and dry hills in packs, harrying wounded prey and surging forward to finish off anything that falls. Gnolls revere and run with them, and they flock to battlefields after the fighting ends. Use them with a gnoll war band, on a savanna hunt, around a caravan's campfire at night, or picking over a ruined camp.",
+      "habitats": [
+        "grassland",
+        "desert",
+        "hill"
+      ]
+    },
+    "Giant Insect": {
+      "description": "A huge insect summoned by the Giant Insect spell, taking the form of a centipede, spider, or wasp. It fights for its summoner with poisonous stings and bites, climbs walls, and in spider form shoots webs, while the wasp form flies. It vanishes when the spell ends. Use it as a summoned ally of a druid or ranger, or a hostile caster's conjured guardian.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Giant Lizard": {
+      "description": "A large lizard found in deserts, swamps, jungles, and caves. Giant lizards are cold-blooded hunters that climb walls and ambush prey, and some are domesticated as mounts or pack animals by lizardfolk or Underdark dwellers. Use them as desert mounts, cave wildlife, or a lizardfolk tribe's beasts.",
+      "habitats": [
+        "desert",
+        "underdark",
+        "forest",
+        "swamp"
+      ]
+    },
+    "Giant Octopus": {
+      "description": "A large octopus with long tentacles that lurks in reefs, sea caves, and shipwrecks. Giant octopuses blend with their surroundings, grab prey with tentacles, and spray ink to escape. They can briefly leave the water. Use one in a sunken ship, a coastal cave, a reef dive, or an attack on a small boat.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Giant Owl": {
+      "description": "A large, intelligent owl that silently hunts by night in old forests. Giant owls are often friends of elves and fey, serving as mounts or scouts, and they swoop on prey with sharp talons. Use them in enchanted forests, as allies to forest elves, or as night watchers over a sacred grove.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Giant Poisonous Snake": {
+      "description": "A large venomous snake that lurks in jungles, swamps, deserts, and ruins. Giant poisonous snakes strike quickly from cover and can swim. They often guard temples or serve as pets of yuan-ti and dark priests. Use them in jungle ruins, desert tombs, or a swamp path.",
+      "habitats": [
+        "forest",
+        "swamp",
+        "desert"
+      ]
+    },
+    "Giant Rat": {
+      "description": "A dog-sized rat that infests sewers, cellars, warehouses, ruins, and shallow dungeons. Giant rats hunt in squeaking packs, mobbing lone foes and darting into cracks when outmatched. Wererats and cultists sometimes command them, but most are simply vermin that have grown too bold. Use them in a sewer crawl, a rat-infested tavern basement, an abandoned granary, or the first chamber of a beginner dungeon.",
+      "habitats": [
+        "urban",
+        "underdark"
+      ]
+    },
+    "Giant Scorpion": {
+      "description": "A horse-sized scorpion with crushing pincers and a long tail tipped by a venomous stinger. Giant scorpions lurk in deserts, dry canyons, and dusty caves, burrowing into sand or hiding among rocks to ambush travelers and pack animals. They are solitary and territorial. Use one in a desert crossing, a sand-buried tomb, a canyon pass, or as the guardian of a desert ruin.",
+      "habitats": [
+        "desert",
+        "underdark"
+      ]
+    },
+    "Giant Sea Horse": {
+      "description": "A large, graceful seahorse that drifts through warm reefs, kelp forests, and coastal shallows. Merfolk, tritons, and sea elves train them as mounts, and wild ones travel in small schools. They are shy but will charge headfirst to ram anything threatening them or their riders. Use them in undersea adventures, merfolk patrols, a reef dive, or as mounts for an underwater chase.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Giant Seahorse": {
+      "description": "A large seahorse of reefs, kelp forests, and coastal shallows, often ridden by merfolk, tritons, and sea elves as a patient mount. Wild giant seahorses swim in small groups and avoid trouble, but they ram intruders who threaten their young or their riders. Use them as mounts for an undersea patrol, wildlife on a reef dive, or companions in an aquatic kingdom.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Giant Shark": {
+      "description": "An enormous shark that cruises open oceans and deep coastal waters, large enough to bite a rowboat in half. Giant sharks sense blood from far away and grow frenzied when prey is wounded, circling shipwrecks and overboard sailors. They hunt alone. Use one during a storm at sea, after a naval battle, around a sinking ship, or as the terror in an underwater chase.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Giant Spider": {
+      "description": "A horse-sized spider that strings thick webs across dark forests, caves, and ruins. Giant spiders sense vibrations in their webs, snare prey with sticky strands, and finish it with a venomous bite. They hunt alone or in small nests, and drow and ettercaps often keep them as guards. Use them on a shadowy forest road, in a web-choked cave, at a drow outpost, or in a cursed woodland.",
+      "habitats": [
+        "forest",
+        "underdark"
+      ]
+    },
+    "Giant Toad": {
+      "description": "A bloated, warty toad as large as a pony that lurks in swamps, marshes, and flooded caves. Giant toads lie half-submerged and lunge to seize prey with their jaws, swallowing small creatures whole. Bullywugs and swamp hags sometimes keep them. Use them at a swamp crossing, in a flooded dungeon, near a bullywug village, or along a muddy riverbank.",
+      "habitats": [
+        "swamp",
+        "underdark",
+        "forest"
+      ]
+    },
+    "Giant Vulture": {
+      "description": "A huge, cunning vulture with a cruel streak and more intelligence than any normal bird. Giant vultures circle over deserts, battlefields, and mountain crags, waiting for travelers to weaken and then attacking together. Gnolls and evil humanoids sometimes bargain with them. Use them over a desert trek, a battlefield aftermath, a mountain pass, or a lost caravan.",
+      "habitats": [
+        "desert",
+        "grassland",
+        "mountain"
+      ]
+    },
+    "Giant Wasp": {
+      "description": "A wasp the size of a dog with a venomous stinger and droning wings. Giant wasps build papery nests in forests, meadows, and abandoned buildings and defend them aggressively, attacking intruders in angry groups. Some druids call them as allies. Use them in a forest clearing, an overgrown orchard, an abandoned watchtower, or as a hazard when someone disturbs a nest.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Giant Weasel": {
+      "description": "A sleek, long-bodied weasel the size of a large dog, quick, stealthy, and always hungry. Giant weasels hunt small animals through forests, meadows, and rocky hills, slipping into burrows and striking from tall grass. Goblins and kobolds sometimes keep them as hunting pets. Use them as forest wildlife, raiders of a farm's chicken coop, or companions of a goblin band.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Giant Wolf Spider": {
+      "description": "A large hunting spider that runs down prey rather than waiting in a web. Giant wolf spiders lurk in burrows in tall grass, scrubland, forest floors, and caves, scrambling out and up walls to pounce with venomous bites. They hunt alone or in small groups. Use them in tall grass along a road, an overgrown ruin, a cave mouth, or a forest trail at dusk.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "underdark"
+      ]
+    },
+    "Gibbering Mouther": {
+      "description": "A horrid mass of flesh covered in eyes and mouths that babbles nonsense. Gibbering mouthers ooze through caves and dungeons, turning the ground into a sticky mire and maddening those who hear them. Use one in deep caves, aberrant lairs, or a horrific dungeon chamber.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Glabrezu": {
+      "description": "A towering demon with pincers and a dog-like head, a tempter who grants wishes to corrupt mortals. Glabrezu prowl the Abyss and appear when summoned by mortals, offering power in exchange for souls. Use one at a cult summoning, a temptation scene, or a demonic incursion.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Gladiator": {
+      "description": "A professional arena fighter, scarred and brave, trained to fight with spear and shield for a roaring crowd. Gladiators turn up in city arenas, underground fighting pits, and the households of wealthy patrons, and some become bodyguards, mercenaries, or rebel leaders after winning freedom. They fight with showy confidence. Use one in an arena bout, a pit fight, a slave revolt, or as a hired champion.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Gnoll": {
+      "description": "A tall, hyena-headed humanoid driven by endless hunger and devotion to a demon lord of slaughter. Gnolls roam savannas, badlands, and frontier hills in rampaging war bands, often with hyenas, raiding villages and caravans and leaving little behind. They fight with spears and bows and grow more savage when they make a kill. Use them for village raids, frontier ambushes, or a burned caravan.",
+      "habitats": [
+        "grassland",
+        "desert",
+        "hill"
+      ]
+    },
+    "Goat": {
+      "description": "An ordinary goat that grazes hillsides, mountain slopes, and farmsteads. Goats are sure-footed climbers, stubborn and curious, and will butt anyone who annoys them, especially when cornered. They live in herds tended by shepherds or roam wild on rocky terrain. Use them as farm animals in a village, livestock on a mountain path, a herd blocking the road, or comic relief.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Goblin": {
+      "description": "A small, cunning goblinoid that lurks in caves, ruins, and forests. Goblins attack in packs, ambushing travelers on roads and darting in and out of cover. They often serve hobgoblins or bugbears or ride wolves. Use them in forest road ambushes, cave lairs, or raids on farms.",
+      "habitats": [
+        "forest",
+        "hill",
+        "underdark"
+      ]
+    },
+    "Gold Dragon Wyrmling": {
+      "description": "A young gold dragon, wise and noble even in youth. Gold dragon wyrmlings live near lakes, rivers, and hidden valleys, breathing fire or weakening gas. They are generally good but defend their lairs fiercely. Use one as a potential ally, a guardian of a hidden lair, or a rescued hatchling.",
+      "habitats": [
+        "coastal",
+        "forest",
+        "grassland"
+      ]
+    },
+    "Gorgon": {
+      "description": "A bull-like monster covered in overlapping iron plates, whose breath is a green vapor that turns living things to stone. Gorgons roam plains, rocky hills, and ruined lands, aggressively charging and trampling anything that enters their territory. Petrified statues of animals and adventurers often mark their range. Use one in a field of eerie statues, a ruin crossing, or as a beast guarding a wizard's estate.",
+      "habitats": [
+        "grassland",
+        "hill"
+      ]
+    },
+    "Gray Ooze": {
+      "description": "A slick, gray, amorphous blob that looks like a puddle of wet stone. Gray oozes creep through caves, sewers, dungeons, and damp ruins, slipping through cracks and waiting motionless for prey to come near, and their touch corrodes metal weapons and armor. They are mindless scavengers. Use them in a flooded dungeon, a sewer tunnel, a dripping cave, or a stone corridor where gear rusts away.",
+      "habitats": [
+        "underdark",
+        "swamp"
+      ]
+    },
+    "Green Dragon Wyrmling": {
+      "description": "A young green dragon, already scheming and cruel, that lairs in dense forests and misty swamps. Green dragon wyrmlings breathe clouds of poison gas, swim and fly well, and love to manipulate and frighten weaker creatures. They may command kobolds or forest goblins. Use one in a deep forest lair, a poisoned woodland, an ambush in the trees, or a deceptive bargain with a talking dragon.",
+      "habitats": [
+        "forest",
+        "swamp"
+      ]
+    },
+    "Green Hag": {
+      "description": "A wicked fey crone with green skin and tangled hair who lurks in swamps and dark forests. Green hags use illusions, invisibility, and perfect voice mimicry to lure victims, and they relish ruining lives with cruel bargains. They often join covens with other hags. Use one in a swamp hut, a cursed village, a missing-children mystery, or a deal with a disguised old woman.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Grick": {
+      "description": "A rubbery, worm-like creature with a snapping beak ringed by four tentacles. Gricks blend into stone, lurking on cave walls, ceilings, and ledges in caves, mines, and dungeons, then ambushing passing creatures. They hunt alone or in small groups, sometimes with a larger alpha. Use them in a mountain cave, a mine tunnel, a rocky gorge, or a dungeon chamber.",
+      "habitats": [
+        "underdark",
+        "mountain"
+      ]
+    },
+    "Griffon": {
+      "description": "A fierce beast with the body of a lion and the head and wings of an eagle. Griffons nest on high cliffs and hunt horses especially, and they can be trained as mounts if raised from eggs. Use them in mountain passes, aerial battles, or as cavalry mounts.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Grimlock": {
+      "description": "A blind, gray-skinned humanoid that dwells in the deepest caves and hunts by sound and smell. Grimlocks move in savage packs, blending into rocky surroundings and attacking with spiked bone clubs. They often serve mind flayers or other aberrations, and they raid surface settlements near cave mouths. Use them in Underdark tunnels, a mind flayer lair, a cave mouth ambush, or a dark mine.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Guard": {
+      "description": "An ordinary armed watchman paid to protect city gates, castle walls, noble estates, temples, and caravans. Guards patrol streets, check papers at gates, escort prisoners, and respond to alarms in small groups led by a sergeant. They are often bored, sometimes corrupt, and rarely heroic. Use them at a city gate, a jailbreak, a noble's manor, a heist, or a riot.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Guardian Naga": {
+      "description": "A serpentine creature with a human face, a wise and lawful guardian of sacred places. Guardian nagas protect temples, holy relics, and ancient sites, using spells and poison spit, and they return from death if their task remains. Use one as a temple guardian, a riddle-giver, or a protector of a sacred relic.",
+      "habitats": [
+        "forest",
+        "desert",
+        "underdark"
+      ]
+    },
+    "Gynosphinx": {
+      "description": "A sphinx with a lion's body, eagle's wings, and a woman's head, a keeper of secrets and ancient lore. Gynosphinxes guard desert ruins, libraries, tombs, and sacred sites, testing travelers with riddles and spells and attacking those who fail or disrespect them. They usually act alone, sometimes in service to a god. Use one as a riddle-keeper, an oracle, or the guardian of a desert vault.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Half-Red Dragon Veteran": {
+      "description": "A hardened warrior with red dragon ancestry, marked by ruddy scales and a burst of fire breath. Half-red dragon veterans serve as elite soldiers, captains, and enforcers for dragon cults, warlords, or a red dragon itself, fighting with sword and crossbow. They often lead lesser troops. Use one as a dragon cult enforcer, a warlord's champion, a mercenary captain, or a guard at a volcanic lair.",
+      "habitats": [
+        "mountain",
+        "urban"
+      ]
+    },
+    "Harpy": {
+      "description": "Harpies are cruel bird-women with vulture wings and taloned feet who roost in flocks on sea cliffs, crags, and ruined towers. They sing a haunting, irresistible song that draws sailors toward rocks and travelers toward cliff edges, then tear into the dazed victims with claws and crude clubs. They hoard shiny trinkets and squabble constantly. Use them on a ship passing a rocky coast, a mountain pass, or a lonely clifftop ruin.",
+      "habitats": [
+        "coastal",
+        "mountain",
+        "hill"
+      ]
+    },
+    "Hawk": {
+      "description": "A small, sharp-eyed raptor that circles high over open fields, forest edges, and cliffs before stooping on mice, songbirds, and lizards. Hawks are usually solitary, though falconers train them to hunt and some spellcasters keep them as familiars or scouts. In an encounter a hawk is more often a lookout, messenger, or nuisance than a real threat, raking at faces with its talons before climbing back out of reach.",
+      "habitats": [
+        "grassland",
+        "forest",
+        "mountain",
+        "hill"
+      ]
+    },
+    "Hell Hound": {
+      "description": "Hell hounds are black, smoldering dogs from the lower planes whose eyes glow like coals and whose breath is a gout of flame. They hunt in packs, flanking and harrying prey, and they serve as guard beasts and trackers for devils, evil priests, and fire giants. On the Material Plane they turn up guarding volcanic lairs, infernal temples, or a cultist's stronghold, and they are a natural choice for a nighttime chase through burning ruins.",
+      "habitats": [
+        "planar",
+        "mountain",
+        "underdark"
+      ]
+    },
+    "Hezrou": {
+      "description": "A hezrou is a hulking, toadlike demon with a spiny back and a wide, fanged mouth, surrounded by a stench so foul that nearby creatures retch and stagger. These Abyssal brutes serve as shock troops in demon hordes, wading forward in mobs to crush and bite whatever is in front of them. Mortal cultists sometimes summon them as guardians. They fit Abyssal battlefields, fetid swamp shrines to demon lords, and breached planar rifts.",
+      "habitats": [
+        "planar",
+        "swamp"
+      ]
+    },
+    "Hill Giant": {
+      "description": "Hill giants are huge, dim-witted, and endlessly hungry, lumbering through rolling hills and valleys in search of livestock, crops, and anything else they can eat. They live in crude steadings or caves, often in small family groups, and bully ogres and goblins into serving them. In a fight they swing tree-trunk clubs and hurl boulders. They are good raiders for a farming village, a sheep pasture, or a mountain foothill road.",
+      "habitats": [
+        "hill",
+        "grassland",
+        "mountain"
+      ]
+    },
+    "Hippogriff": {
+      "description": "Part eagle and part horse, the hippogriff nests on high cliffs and crags and swoops down over meadows and plains to hunt or graze. They live in mated pairs or small flocks and are fiercely protective of their nests. Raised from the egg, they can be trained as flying mounts, so they turn up as steeds for scouts, knights, or bandits. Wild ones may attack travelers who wander too close to their roost.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Hobgoblin": {
+      "description": "Hobgoblins are disciplined goblinoid soldiers who live for war, organizing into regimented legions with ranks, banners, and fortified camps. They fight in tight formation, coordinating to strike exposed foes, and favor longswords and longbows. Their warbands often rule over goblins and bugbears. Use them for a military patrol on a frontier road, a raid on a border town, an occupied fort, or a well-drilled ambush in hills and forests.",
+      "habitats": [
+        "hill",
+        "forest",
+        "grassland",
+        "mountain"
+      ]
+    },
+    "Homunculus": {
+      "description": "A homunculus is a tiny, winged, leathery construct made by a wizard or alchemist from clay, ash, and the creator's own blood. It shares a mental link with its maker, acting as a spy, messenger, and lab assistant, and its bite carries a sleep-inducing poison. It rarely fights on its own. Players might find one guarding a wizard's tower, scurrying through a laboratory, or spying on them for a hidden spellcaster.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Horned Devil": {
+      "description": "Horned devils are towering, bat-winged fiends with thick hides, curved horns, and barbed tails that leave festering wounds. They are the elite flying shock troops of the Nine Hells, rarely willing to take orders from anyone below them and contemptuous of lesser devils. They fight with heavy forks and hurled balls of hellfire. They suit infernal war camps, sieges in the Hells, or a devil summoning gone badly wrong.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Hunter Shark": {
+      "description": "A hunter shark is a large predatory fish that patrols open ocean and deep coastal waters alone, following the scent of blood from far away. It attacks in fast, ripping strikes and becomes frenzied when its prey is already wounded. Use it for a shipwreck, a man-overboard moment in rough seas, divers recovering sunken cargo, or anyone foolish enough to swim near a bloody fishing boat.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Hydra": {
+      "description": "The hydra is a massive reptilian monster with many snakelike heads, each able to bite independently. Cutting off a head only causes two more to grow unless the stump is burned. It lairs in marshes, flooded ruins, lakes, and coastal caves, rarely sleeping and devouring anything it can catch. A hydra makes a memorable lone boss monster in a fetid swamp, a sunken temple, or a lake that villagers no longer dare to fish.",
+      "habitats": [
+        "swamp",
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Hyena": {
+      "description": "Hyenas are rangy scavengers of savannas, scrublands, and desert edges whose cackling calls carry far at night. They roam in packs, pick at carcasses, and gang up on weak or wounded animals, and they sometimes follow gnolls, who see them as kin. Use them to harass a caravan camp, circle an injured party on dry plains, or fight alongside a gnoll war band.",
+      "habitats": [
+        "grassland",
+        "desert"
+      ]
+    },
+    "Ice Devil": {
+      "description": "Ice devils are tall, insectlike fiends with pale chitin, mandibled heads, and long spiked tails, radiating bitter cold. They command legions in the frozen layers of the Nine Hells, coldly calculating and ruthless with underlings. In battle they lash out with claws, bite, and tail, and they can raise walls of ice to divide and trap foes. They fit a frozen hellscape, a wintry fortress of a devil-bound tyrant, or an infernal army's command tent.",
+      "habitats": [
+        "planar",
+        "arctic"
+      ]
+    },
+    "Ice Mephit": {
+      "description": "Ice mephits are small, spiteful elemental imps made of jagged ice, with frosty wings and a cold, sneering humor. They drift in from the planes of air and water and gather in snowy wastes, glacier caves, and frozen ruins, where they mimic icicles or ice formations until they strike. They breathe shards of frost and shatter into sharp ice when slain. Use them as pests in arctic caves or servants of a winter mage.",
+      "habitats": [
+        "arctic",
+        "mountain",
+        "planar"
+      ]
+    },
+    "Imp": {
+      "description": "An imp is a tiny red devil with bat wings and a venomous stinging tail, able to turn invisible or take the shape of a rat, raven, or spider. Imps serve evil spellcasters as familiars and spies, and they act as tempters and messengers for greater devils. They avoid open fights, preferring to sting and vanish. Use one to eavesdrop in a city, sabotage a wizard's study, or carry a devil's offer to a desperate mortal.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Incubus": {
+      "description": "An incubus is a shapeshifting fiend that takes on a beautiful mortal guise to seduce and corrupt, feeding on desire and draining life with a kiss. It works through charm and manipulation, enthralling victims who will defend it, and slips into the Ethereal Plane when threatened. Its true form has bat wings and horns. It fits court intrigue, a decadent noble's household, a haunted manor, or a town where people mysteriously waste away.",
+      "habitats": [
+        "urban",
+        "planar"
+      ]
+    },
+    "Invisible Stalker": {
+      "description": "An invisible stalker is an air elemental bound by a spellcaster to complete a single task, usually hunting down a target or guarding something. Unseen except as a stir of wind, it tracks its quarry relentlessly across any distance and resents its bondage, sometimes twisting its orders. It pummels foes with gusting blows. Use it as a mysterious killer stalking the party, an assassin sent by a rival mage, or a guardian in a sealed vault.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Iron Golem": {
+      "description": "An iron golem is a towering metal construct forged in the shape of an armored giant, built by powerful wizards to guard their most important treasures. It obeys its creator's commands without fail, swings massive fists and a blade, and can exhale a cloud of poison gas. Most magic barely affects it, and fire only makes it stronger. It is a classic final guardian for a vault, a wizard's sanctum, or an ancient forge-temple.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Jackal": {
+      "description": "Jackals are small, wiry wild dogs of deserts, scrub, and grasslands. They hunt and scavenge in packs, yipping at night, and pick off stragglers and small animals rather than taking on anything that fights back hard. Lycanthropes and evil cults sometimes keep them as servants. Use a pack to harass a desert caravan, raid a camp's food stores, or lurk near a tomb at dusk.",
+      "habitats": [
+        "desert",
+        "grassland"
+      ]
+    },
+    "Killer Whale": {
+      "description": "Killer whales are large, black-and-white ocean predators that hunt in family pods across cold and temperate seas. They are intelligent and coordinated, using echolocation to find prey, and will harass seals, sharks, and even small boats. Use them in an ocean voyage, an icy coastline, or an underwater adventure, either as a hostile threat or as powerful creatures that a druid or sea folk might befriend.",
+      "habitats": [
+        "underwater",
+        "coastal",
+        "arctic"
+      ]
+    },
+    "Knight": {
+      "description": "A knight is a heavily armored warrior sworn to a lord, order, or cause, trained in mounted and foot combat with greatsword and crossbow. Knights lead men-at-arms, inspiring nearby allies to fight harder, and are usually accompanied by squires, guards, or soldiers. They turn up at castles, tournaments, noble courts, border forts, and battlefields, as champions for a ruler, honorable rivals, or questing heroes the party meets on the road.",
+      "habitats": [
+        "urban",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Kobold": {
+      "description": "Kobolds are small, scaly, reptilian humanoids who live in large tribes in tunnels, mines, and caves, often worshiping or serving a dragon. Individually weak and hurt by sunlight, they rely on numbers, ambushes, and devious traps, swarming foes together with daggers and slings. Use them in a trap-filled warren, an abandoned mine, a dragon's lair, or as raiders stealing livestock from a hill village.",
+      "habitats": [
+        "underdark",
+        "mountain",
+        "hill",
+        "forest"
+      ]
+    },
+    "Kraken": {
+      "description": "The kraken is a colossal, ancient squid-like titan that dwells in the deepest ocean trenches, scheming and nursing a vast intelligence. When it rises, it crushes ships in giant tentacles, drags sailors into the depths, and calls down lightning storms. Cults and sea creatures worship and serve it. It is an apocalyptic boss for a doomed sea voyage, a drowned city, or a coastal town threatened by a gathering storm.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Lamia": {
+      "description": "A lamia has the upper body of an alluring humanoid and the lower body of a great lion, and lairs in desert ruins and forgotten cities. It uses illusion and enchantment magic to lure travelers, then saps their minds with an intoxicating touch, keeping them as charmed servants. Lamias often command jackalweres or other minions. Use one for an oasis that seems too good to be true or a ruined desert palace.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Lemure": {
+      "description": "Lemures are the lowest of devils, shapeless blobs of melting flesh with vague faces, formed from the damned souls of the wicked. Mindless and slow, they ooze forward in vast mobs as fodder for infernal armies and only stay destroyed if killed with holy power. They fit hellish landscapes, devil summoning circles, and infernal portals, where they flood the battlefield in large numbers.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Lich": {
+      "description": "A lich is a powerful wizard who has cheated death through necromancy, becoming a skeletal undead sorcerer bound to a hidden phylactery that lets it return after destruction. Brilliant, patient, and arrogant, it schemes over centuries from a fortified tomb, tower, or dungeon, surrounded by undead servants and deadly magic. It fights with devastating spells and a paralyzing touch. A lich is a campaign-ending villain for a high-level dungeon or ruined citadel.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Lion": {
+      "description": "Lions are big, tawny cats of savannas, grasslands, and scrubby hills that live and hunt in prides. They stalk close through tall grass, then charge and pounce to knock prey down, often working together to bring down large animals. Use them on open plains, near a watering hole, or around a nomad camp, or as beasts kept by a noble or arena.",
+      "habitats": [
+        "grassland",
+        "desert",
+        "hill"
+      ]
+    },
+    "Lizard": {
+      "description": "An ordinary small lizard that suns itself on warm rocks, scurries along walls, and hides in crevices in deserts, ruins, swamps, and forests. It eats insects and bites only when cornered. Lizards are mostly scenery, familiars, or the target of a polymorph or druid's beast form, rather than real threats.",
+      "habitats": [
+        "desert",
+        "swamp",
+        "forest"
+      ]
+    },
+    "Lizardfolk": {
+      "description": "Lizardfolk are cold-blooded reptilian humanoids who live in tribes in swamps, marshes, and coastal wetlands. Pragmatic and unsentimental, they see everything in terms of food and survival, and they hunt with spears, clubs, javelins, and their sharp bite, often ambushing from the water. They might be hostile raiders, wary neutral neighbors, or reluctant allies. Use them in a swamp village, a mangrove river crossing, or a sunken temple.",
+      "habitats": [
+        "swamp",
+        "coastal"
+      ]
+    },
+    "Mage": {
+      "description": "A mage is a seasoned arcane spellcaster who has spent years mastering spells, capable of blasting foes with fire, flinging magic missiles, and shielding themselves with wards. Mages work as court wizards, academy scholars, cult leaders, hired spellswords, or reclusive tower dwellers, and are usually guarded by apprentices, soldiers, or constructs. They fit city intrigue, a wizard's tower, a cultist's lair, or a mercenary company.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Magma Mephit": {
+      "description": "Magma mephits are small, sluggish elemental imps formed of molten rock, with crude wings and a dull, lazy temperament. They lurk near volcanoes, lava tubes, and hot springs, sometimes posing as cooling lava until disturbed. They breathe fire, claw with searing hands, and burst into molten slag when killed. Use them as pests in a volcano, a fire temple, or a smithy built over magma, or as servants of fire elementals.",
+      "habitats": [
+        "mountain",
+        "underdark",
+        "planar"
+      ]
+    },
+    "Magmin": {
+      "description": "A magmin is a small, mischievous fire elemental with a body of cracked, molten rock that sheds light and sets things ablaze. Magmins love fire and want to watch things burn, so they cause havoc when bound by spellcasters or let loose near flammable buildings. They explode in flames when destroyed. They fit volcanic caves, fire temples, forges, and a town fire started by a careless summoner.",
+      "habitats": [
+        "mountain",
+        "planar",
+        "underdark"
+      ]
+    },
+    "Mammoth": {
+      "description": "A mammoth is a huge, shaggy elephant relative with long curved tusks, adapted to cold steppes, tundra, and frozen valleys. Mammoths travel in herds, grazing and fiercely defending their young, and a charging mammoth can gore and trample anything in its path. Frost giants and barbarian tribes sometimes ride or herd them. Use them for an arctic hunt, a stampede, or a tribal war beast.",
+      "habitats": [
+        "arctic",
+        "grassland"
+      ]
+    },
+    "Manticore": {
+      "description": "A manticore has a lion's body, a humanlike face full of fangs, bat wings, and a tail bristling with spikes that it can fling at prey. It hunts from the air over hills, mountains, and badlands, harrying travelers with tail volleys before swooping in. Cruel and greedy for human flesh, it may bargain with or serve stronger evil creatures. Use it to stalk a mountain pass, a canyon trail, or a caravan route.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "desert"
+      ]
+    },
+    "Marilith": {
+      "description": "A marilith is a fearsome demon general with a woman's upper body, six arms each wielding a blade, and a massive serpentine tail. Tactically brilliant and in love with slaughter, she commands demon armies in the Abyss and weaves through combat, striking with multiple swords and crushing foes with her tail. She can teleport across a battlefield. Use her as a demonic warlord leading a horde, guarding an Abyssal fortress, or answering a cult's summons.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Mastiff": {
+      "description": "Mastiffs are large, powerful dogs bred for guarding, hunting, and war. They patrol estates, farms, and fortresses, guard warehouses and camps, and accompany hunters and soldiers, using keen noses and ears to track intruders. They can knock down a fleeing foe. Use them as guard dogs at a manor or bandit camp, as hounds that track the party, or as loyal companions.",
+      "habitats": [
+        "urban",
+        "grassland",
+        "forest"
+      ]
+    },
+    "Medusa": {
+      "description": "A medusa is a cursed humanoid with a mass of living, venomous snakes for hair, whose gaze can turn creatures to stone. Bitter and solitary, she dwells in a crumbling ruin or overgrown garden littered with petrified statues of past victims, shooting arrows from hiding and striking with snake bites up close. A medusa makes a memorable lone villain in a ruined temple, an island lair, or an abandoned estate.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Merfolk": {
+      "description": "Merfolk have a human upper body and a fish tail, living in tribes or settlements in shallow seas, reefs, and coastal waters. They fish, herd sea creatures, and defend their territory with spears, and they may trade with or warn surface sailors. They are wary of outsiders but rarely malicious. Use them as guardians of a reef, guides in an underwater quest, or a patrol confronting a ship that entered their waters.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Merrow": {
+      "description": "Merrows are hulking, savage sea brutes, merfolk twisted by demonic corruption into green-scaled monsters with fangs and claws. They lurk in kelp beds, sea caves, and shipwrecks, hunting in small bands, hurling barbed harpoons to drag swimmers and sailors into the water. They raid coastal villages and harass ships. Use them for a storm-tossed boat, a smuggler's cove, or a fishing village under attack.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Mimic": {
+      "description": "A mimic is a shapeshifting predator that disguises itself as an ordinary object, most famously a treasure chest, door, or piece of furniture. When prey touches it, the creature's sticky surface traps them and it bites with a hidden maw. Mimics live alone in dungeons, ruins, and abandoned buildings, sometimes paying for food with information. They are a classic surprise in a treasure room, tavern cellar, or wizard's storeroom.",
+      "habitats": [
+        "underdark",
+        "urban"
+      ]
+    },
+    "Minotaur": {
+      "description": "A minotaur is a towering bull-headed humanoid with a savage temper, known for haunting labyrinths and twisting caverns. It never gets lost in a maze and loves hunting intruders through corridors, charging to gore them with its horns before swinging a greataxe. Some serve demonic cults. Use one in a labyrinth, a dungeon, a cave complex, or a ruined temple, either alone or leading a band of raiders.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Minotaur Skeleton": {
+      "description": "A minotaur skeleton is the animated bones of a bull-headed brute, raised by necromancy and still capable of a deadly horned charge and greataxe swing. Mindless and obedient, it guards tombs, catacombs, and maze-like crypts, following its master's commands without fear. Use it as a heavy guardian in a necromancer's lair, an undead labyrinth, or a ruined temple's crypt.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Mule": {
+      "description": "A mule is a sturdy, stubborn cross between horse and donkey, valued for carrying heavy loads over rough terrain. Mules haul supplies for merchants, miners, armies, and adventurers on mountain trails and long roads. They kick if mistreated but are rarely foes. Use them as caravan pack animals, as part of a scene's set dressing, or as beasts that need protection during an ambush.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Mummy": {
+      "description": "A mummy is a preserved corpse wrapped in ancient bandages and animated by dark rituals to guard a tomb forever. It shambles forward, inflicting a rotting curse with its touch, and its dreadful glare freezes the living with fear. Mummies are usually found in desert tombs, pyramids, and sealed crypts, often serving a mummy lord or protecting a buried ruler and their treasure from grave robbers.",
+      "habitats": [
+        "desert",
+        "underdark"
+      ]
+    },
+    "Mummy Lord": {
+      "description": "A mummy lord is an ancient ruler or high priest preserved and raised as a powerful undead, bound to its tomb and devoted to the dark gods that sustain it. It casts divine spells, curses victims with rotting touch, and commands lesser mummies and undead servants. Destroying it requires burning its preserved heart. Use it as the master of a desert pyramid, a royal necropolis, or a sealed temple.",
+      "habitats": [
+        "desert",
+        "underdark"
+      ]
+    },
+    "Nalfeshnee": {
+      "description": "A nalfeshnee is a bloated, boar-headed demon with tiny wings that somehow carry its massive body. It acts as a judge and overseer in the Abyss, sorting captured souls and commanding lesser demons. In combat it bites and claws, emits a nimbus of horror that sends enemies fleeing, and teleports around the battlefield. Use it as the brains behind a demonic invasion or the master of an Abyssal fortress.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Night Hag": {
+      "description": "A night hag is a wicked fiend with the guise of a withered crone, who trades in souls and nightmares. She haunts the dreams of sleeping victims, slowly corrupting them so she can claim their souls, and can change shape or slip into the Ethereal Plane. Night hags often form covens. Use one to plague a town with nightmares, bargain in a planar market, or lurk behind a cursed noble family.",
+      "habitats": [
+        "planar",
+        "urban",
+        "swamp"
+      ]
+    },
+    "Nightmare": {
+      "description": "A nightmare is a fiendish black horse with a flaming mane and hooves, which can gallop through the air and the Ethereal Plane. Nightmares serve as mounts for devils, demons, hags, and evil knights, carrying riders across planes and through the sky. They trample foes with burning hooves. Use one as the steed of a death knight, a dark rider, or a fiend crossing into the mortal world.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Noble": {
+      "description": "A noble is a member of the aristocracy, wealthy and well-connected, who usually relies on bodyguards rather than personal skill at arms, though they carry a rapier for show and dueling. Nobles appear in courts, manors, city palaces, and social events, as patrons, rivals, schemers, or targets of intrigue. Use them for diplomacy scenes, a masquerade ball, a corrupt lord, or a kidnapping plot.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Ochre Jelly": {
+      "description": "An ochre jelly is a yellow, amoeba-like ooze that slithers along floors, walls, and ceilings of caves and dungeons, squeezing under doors and through cracks. It dissolves organic matter with its acidic touch and splits into smaller jellies when cut by slashing weapons or lightning. Use it in a damp dungeon corridor, a sewer, or an abandoned cellar, where it can ambush adventurers from above.",
+      "habitats": [
+        "underdark",
+        "urban"
+      ]
+    },
+    "Octopus": {
+      "description": "An octopus is a small, clever sea creature that hides among rocks, reefs, and tide pools, blending into its surroundings. It grabs small prey with its tentacles and escapes danger with a cloud of ink. Octopuses are rarely aggressive toward people. Use them as underwater scenery, a druid's beast shape, or a sneaky ally in a coastal or reef adventure.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Ogre": {
+      "description": "Ogres are huge, brutish giants with enormous appetites and short tempers, living in caves, ruins, and rough camps in hills, forests, and mountains. They raid farms and caravans for food and loot, often alone or in small groups, and sometimes serve hill giants or other stronger masters. They fight with greatclubs and javelins. Use one to block a bridge, raid a village, or lead a band of goblins.",
+      "habitats": [
+        "hill",
+        "forest",
+        "mountain"
+      ]
+    },
+    "Ogre Zombie": {
+      "description": "An ogre zombie is the reanimated corpse of an ogre, a hulking, rotting brute raised by necromancy that swings a heavy morningstar with mindless strength. It is hard to put down permanently and obeys its creator's commands without fear. Use it as a heavy guardian in a necromancer's lair, a haunted ruin, or a graveyard, supporting lesser zombies and skeletons.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Oni": {
+      "description": "An oni is a cunning, ogre-like giant with blue or green skin and horns, who uses magic to disguise itself as a harmless traveler or villager. It preys on humans, especially children, flying by night and regenerating from wounds. In battle it wields a glaive and casts spells like darkness and sleep. Use it to terrorize a village, infiltrate a city, or rule a band of ogres from a mountain fortress.",
+      "habitats": [
+        "mountain",
+        "forest",
+        "urban"
+      ]
+    },
+    "Orc": {
+      "description": "Orcs are fierce, tribal humanoids who live in war bands, raiding settlements and fighting rival tribes. They are aggressive and reckless, charging into battle with greataxes and javelins. Orc tribes often roam hills, mountains, and forests, sometimes allied with ogres or evil cults. Use them as raiders attacking a village, a war band blocking a mountain pass, or mercenaries in a dark lord's army.",
+      "habitats": [
+        "hill",
+        "mountain",
+        "forest",
+        "grassland"
+      ]
+    },
+    "Otherworldly Steed": {
+      "description": "An otherworldly steed is a spirit mount summoned by the Find Steed spell, taking the form of a celestial, fey, or fiendish horse loyal to its summoner. It fights alongside its rider, striking with radiant, psychic, or necrotic force, and at higher levels can fly. Its life is linked to the caster, and it vanishes when dismissed or slain. Use it as a paladin's mount or a summoned ally in any setting.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Otyugh": {
+      "description": "An otyugh is a bloated, three-legged scavenger with tentacles and a gaping maw, living in sewers, garbage pits, dungeon refuse heaps, and swamps. It devours filth and carrion and attacks anything that disturbs its meal, grabbing with tentacles and biting with diseased teeth. It can communicate telepathically with simple thoughts. Use it in a city sewer, a dungeon's garbage dump, or a swamp's rotting heart.",
+      "habitats": [
+        "urban",
+        "underdark",
+        "swamp"
+      ]
+    },
+    "Owl": {
+      "description": "An owl is a small nocturnal bird of prey with keen eyes and ears, gliding silently through forests and farmlands at night to snatch mice and small animals. Owls rarely threaten people but are popular familiars and scouts for wizards and druids. Use them as watchers in a moonlit forest, a wizard's messenger, or eerie scenery in a haunted wood.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Owlbear": {
+      "description": "An owlbear is a ferocious beast with the body of a bear and the head of an owl, created long ago by magical experiment. Territorial and always hungry, it attacks almost anything that strays into its forest territory, ripping with claws and a heavy beak. Owlbears live in dense forests and caves, alone or in mated pairs. Use one to ambush travelers on a forest road or guard a cave.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Panther": {
+      "description": "A panther is a sleek black big cat that stalks prey through forests and jungles, climbing trees and pouncing from ambush. It hunts alone, mostly at night, and avoids people unless cornered or hungry. Use it as a predator in a jungle, a forest at dusk, or as an animal companion or beast shape for a druid.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Pegasus": {
+      "description": "A pegasus is a winged white horse of celestial origin, proud and free-spirited, nesting on high cliffs and mountain peaks. It rarely allows itself to be ridden except by good-hearted riders who earn its trust, and it fights with hooves when threatened. Use one as a noble mount, a creature to rescue from hunters, or a guardian of a celestial shrine.",
+      "habitats": [
+        "mountain",
+        "planar"
+      ]
+    },
+    "Phase Spider": {
+      "description": "A phase spider is a large, predatory arachnid that can shift between the Material Plane and the Ethereal Plane, appearing suddenly to bite with venomous fangs before vanishing again. It lives in dark forests, caves, and ruins, sometimes spinning webs. Use it to ambush adventurers in a dungeon, haunt an abandoned tower, or appear from nowhere in a misty forest.",
+      "habitats": [
+        "forest",
+        "underdark",
+        "planar"
+      ]
+    },
+    "Pit Fiend": {
+      "description": "A pit fiend is a massive, red-scaled devil with bat wings, a fanged maw, and a terrifying aura of fear, one of the mightiest generals of the Nine Hells. It commands legions of lesser devils, plots grand schemes, and casts devastating spells like fireball. In melee it rends with claws, bite, mace, and tail. Use it as an infernal warlord, the villain behind a cult, or the climax of a planar war.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Planetar": {
+      "description": "A planetar is a towering, emerald-skinned angel with feathered wings, serving as a warrior and messenger of the gods. It wields a radiant greatsword, heals allies with a touch, and senses lies and evil. Planetars lead celestial armies or protect holy sites. Use one as a divine ally, a guardian of a sacred place, or an opponent for evil-aligned characters.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Plesiosaurus": {
+      "description": "A plesiosaurus is a large prehistoric marine reptile with a long neck, small head, and flippers, hunting fish in warm seas and lakes. It can snatch a swimmer or sailor from a small boat with its sharp-toothed jaws. Use it in a lost world adventure, a jungle lake, or a voyage across an uncharted sea.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Poisonous Snake": {
+      "description": "A poisonous snake is a small, venomous reptile that lurks in grass, rocks, swamps, and ruins, striking with a toxic bite when disturbed. Snakes are found in deserts, jungles, and forests, often hiding in crevices or under leaves. Use them as hazards in a ruined temple, a desert oasis, or a swamp, or as servants of a snake cult.",
+      "habitats": [
+        "swamp",
+        "desert",
+        "forest",
+        "grassland"
+      ]
+    },
+    "Polar Bear": {
+      "description": "A polar bear is a massive white bear that hunts seals and fish along icy coasts and frozen seas. It is a strong swimmer and a powerful predator, attacking with crushing bites and claws. Polar bears roam alone or with cubs. Use one as a threat on an arctic expedition, an icy shore, or as an animal companion for a northern druid or ranger.",
+      "habitats": [
+        "arctic",
+        "coastal"
+      ]
+    },
+    "Pony": {
+      "description": "A pony is a small, sturdy horse used for riding, pulling carts, and carrying loads, especially by halflings, dwarves, and children. Ponies are gentle and reliable but kick when frightened. Use them as mounts, pack animals in a caravan, or farm animals in a village scene.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Priest": {
+      "description": "A priest is a devout cleric who leads worship, heals the sick, and wields divine magic in the name of a god. Priests are found in temples, shrines, monasteries, and villages, as spiritual leaders, healers, or cult figures. They can be allies providing aid or enemies leading fanatical worshipers. Use them for a temple scene, a religious procession, or a cult ritual.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Pseudodragon": {
+      "description": "A pseudodragon is a tiny, cat-sized dragon with red-brown scales, a curious nature, and a venomous sting that can put foes to sleep. It lives in forests and caves, and sometimes befriends and bonds with good-hearted spellcasters as a familiar. It communicates through simple telepathy. Use it as a charming companion, a forest encounter, or a familiar for a wizard ally.",
+      "habitats": [
+        "forest",
+        "hill"
+      ]
+    },
+    "Purple Worm": {
+      "description": "A purple worm is a gigantic, burrowing worm with a cavernous maw that can swallow creatures whole and a poisonous tail stinger. It tunnels through rock and earth in the Underdark and beneath deserts, bursting out to devour prey. Use it as a sudden, terrifying hazard in an Underdark tunnel, a desert crossing, or a mine collapse.",
+      "habitats": [
+        "underdark",
+        "desert"
+      ]
+    },
+    "Quasit": {
+      "description": "A quasit is a tiny, spiteful demon that serves chaotic spellcasters as a familiar or spy. It can shapeshift into a bat, centipede, or toad, turn invisible, and frighten foes with a magical scare. It enjoys mischief and cruelty. Use one to spy on adventurers, sow chaos in a town, or aid a demon-worshiping cult.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Quipper": {
+      "description": "A quipper is a small carnivorous fish with razor-sharp teeth, swimming in large schools in rivers, lakes, and flooded ruins. It becomes frenzied at the scent of blood, swarming wounded creatures. Use quippers as a hazard when fording a river, swimming in a jungle lagoon, or exploring a submerged dungeon.",
+      "habitats": [
+        "underwater",
+        "swamp"
+      ]
+    },
+    "Rakshasa": {
+      "description": "A rakshasa is a fiend with a tiger's head and backward-facing hands, a master of illusion and deception who disguises itself as a noble or merchant. It schemes to corrupt and control mortal societies, and is immune to most magic. Rakshasas often live in luxury in cities or palaces. Use one as a hidden villain manipulating a court or a cult.",
+      "habitats": [
+        "urban",
+        "planar"
+      ]
+    },
+    "Rat": {
+      "description": "A rat is a small rodent that scavenges in cities, sewers, ships, and ruins, gnawing on food and spreading disease. Rats live in large groups and avoid open fights, but a hungry or cornered rat will bite. Use them as vermin in a dungeon, a cellar, or a sewer, or as familiars or spies for a wererat or necromancer.",
+      "habitats": [
+        "urban",
+        "underdark"
+      ]
+    },
+    "Raven": {
+      "description": "A raven is a clever black bird that mimics sounds and voices, often found near graveyards, battlefields, and forests. Ravens are omens of death in many cultures, and they serve as familiars or messengers for wizards and witches. They peck at foes with sharp beaks. Use them as eerie scenery, a hag's spies, or a druid's beast form.",
+      "habitats": [
+        "forest",
+        "urban",
+        "hill"
+      ]
+    },
+    "Red Dragon Wyrmling": {
+      "description": "A red dragon wyrmling is a young red dragon, already arrogant and greedy, that lairs in volcanic caves or mountain peaks and hoards treasure. It breathes fire and bites fiercely, and it may be guarded by kobolds or other minions. Use it as a challenging foe for low-level characters in a mountain cave, a volcano, or a ruined keep.",
+      "habitats": [
+        "mountain",
+        "hill"
+      ]
+    },
+    "Reef Shark": {
+      "description": "A reef shark is a medium-sized shark that hunts in warm, shallow waters around coral reefs and coastlines, often in small groups. It is less dangerous than larger sharks but can attack swimmers who intrude on its territory. Use reef sharks in a tropical diving scene, around a shipwreck, or near a coastal village.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Remorhaz": {
+      "description": "A remorhaz is a huge, insectlike burrowing predator of arctic wastes, with a body that radiates intense heat and can melt snow and ice. It bursts from beneath the ice to attack, biting and swallowing prey whole. Use it as a threat for an arctic expedition, a frozen mountain pass, or a glacier crossing.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Rhinoceros": {
+      "description": "A rhinoceros is a massive, thick-skinned herbivore with a horned snout, grazing on savannas and grasslands. It is short-tempered and charges at threats, goring with its horn. Use one as a dangerous animal in a grassland journey, a stampede, or a beast in a gladiator arena.",
+      "habitats": [
+        "grassland"
+      ]
+    },
+    "Riding Horse": {
+      "description": "A riding horse is a common horse used for travel, messengers, and patrols. It is fast and reliable but not trained for battle, and it kicks when frightened. Use riding horses as mounts for travelers, bandits, or guards, or as part of a caravan scene.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Roc": {
+      "description": "A roc is a colossal bird of prey that nests on mountaintops and remote islands, soaring over land and sea. It snatches elephants, whales, and even small ships, carrying them off to devour. Use one as an awe-inspiring threat on a sea voyage, a mountain climb, or an expedition to a lost island.",
+      "habitats": [
+        "mountain",
+        "coastal"
+      ]
+    },
+    "Roper": {
+      "description": "A roper is a predatory creature that resembles a stalagmite or stalactite, lurking in caves and the Underdark. It lashes out with sticky tendrils to grab and reel in prey, then bites with its maw. Ropers are patient and solitary. Use one to ambush adventurers in a cavern or a dark tunnel.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Rug of Smothering": {
+      "description": "An animated carpet laid out as a trap in a wizard's study, a noble's parlor, or a dungeon hallway, where it looks exactly like an ordinary rug until someone steps onto it. It then rolls up around its victim, wrapping and suffocating them while blows aimed at it partly land on the trapped person instead. It serves its maker as a silent household guardian and suits scenes of creeping through a mansion, tower, or treasure vault.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Rust Monster": {
+      "description": "An insect-like burrowing beast with a long tail and feathery antennae that wanders caves, mines, and dungeon tunnels sniffing out iron. It is not especially vicious, but a touch of its antennae corrodes armor, swords, and metal tools into flaking rust, which it then eats. Usually met alone or in pairs, it is a menace to well-armored adventurers and a natural fit for mines, dwarven ruins, and forgotten armories.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Saber-Toothed Tiger": {
+      "description": "A massive prehistoric cat with dagger-like upper fangs, found in frozen tundra, ice-age valleys, and lost worlds where ancient beasts still roam. It stalks large prey such as mammoths and elk, then bursts from cover to pounce and knock its target down before biting. Usually solitary or in a mated pair, it suits snowy mountain passes, primeval wilderness, and expeditions into forgotten lands.",
+      "habitats": [
+        "arctic",
+        "mountain",
+        "grassland"
+      ]
+    },
+    "Sahuagin": {
+      "description": "Fish-like humanoids sometimes called sea devils, with scaly green skin, webbed claws, and shark-toothed mouths, living in coral and stone strongholds on the ocean floor. They raid coastal villages, ships, and fishing fleets in organized war bands, often accompanied by sharks they command telepathically, and they grow frenzied at the smell of blood. Ideal for night raids on harbor towns, boarding attacks at sea, and undersea adventures.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Salamander": {
+      "description": "A serpentine fire elemental with a humanoid upper body and a long snake-like tail, its body so hot that touching it or being struck by its glowing spear burns. Native to the Elemental Plane of Fire, salamanders often serve efreet or fire giants as soldiers and slavers. A DM can use them in volcanic lairs, forge-temples, fire-planar portals, and fire giant strongholds, usually in small, aggressive patrols.",
+      "habitats": [
+        "planar",
+        "mountain"
+      ]
+    },
+    "Satyr": {
+      "description": "A goat-legged fey reveler with curling horns who roams enchanted woodlands and the Feywild in search of wine, music, and mischief. Satyrs are more pranksters than killers, butting intruders with their horns, shooting arrows from the trees, and shrugging off magic with ease. They gather in rowdy groups around woodland feasts and suit encounters in fey glades, forest festivals, or as tricky but negotiable guardians of a sacred grove.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Scorpion": {
+      "description": "A small venomous arachnid that hides under rocks, in sand, and inside boots in deserts, dry badlands, and dusty ruins. It strikes with its curved tail stinger when disturbed rather than hunting large prey. Scorpions are mostly a hazard or a swarm of nuisances, useful for desert camps, tomb entrances, and trap-laden corridors where a careless hand reaches into the dark.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Scout": {
+      "description": "A skilled ranger, tracker, or lookout who travels light and relies on sharp eyes and ears, often employed by armies, border forts, caravans, and bandit gangs. Scouts shadow travelers from a distance, pick off targets with a longbow, and retreat to warn their allies rather than fight to the end. They turn up on wilderness roads, forest edges, hilltop watchposts, and as outriders for larger forces.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Sea Hag": {
+      "description": "A wretched, seaweed-tangled fey crone who lurks in kelp beds, sea caves, and drowned ruins along lonely coasts. Her true appearance is so hideous it can terrify onlookers, and her glare can stop a frightened heart, yet she often wears an illusion to lure sailors and fishermen. Sea hags sometimes gather in covens and command lesser sea creatures, fitting shipwreck coasts, haunted lighthouses, and cursed fishing villages.",
+      "habitats": [
+        "coastal",
+        "underwater",
+        "swamp"
+      ]
+    },
+    "Sea Horse": {
+      "description": "A tiny, harmless fish with a horse-shaped head and curling tail that drifts among seagrass, kelp, and coral reefs in warm shallow waters. It poses no real threat, but it adds life to undersea scenes and can serve as a familiar, a shapechange form, or a curiosity for druids and merfolk. Useful mainly as scenery in underwater exploration.",
+      "habitats": [
+        "underwater",
+        "coastal"
+      ]
+    },
+    "Shadow": {
+      "description": "An undead silhouette of darkness that slips through cracks and hides in gloomy places such as crypts, ruined temples, catacombs, and abandoned houses. Its chilling touch saps strength from the living, and anyone it kills rises as a new shadow, so they often appear in growing groups. Weakened by sunlight, shadows suit haunted ruins, night scenes in cursed towns, and dark dungeon halls.",
+      "habitats": [
+        "underdark",
+        "urban"
+      ]
+    },
+    "Shambling Mound": {
+      "description": "A heaving mass of rotting vegetation, vines, and muck that lurches through bogs, marshes, and dense jungle. It batters prey with its heavy limbs and then engulfs them in its slimy body to suffocate, and lightning only makes it stronger. Usually encountered alone, it can lie still like a heap of compost, making it perfect for swamp crossings, overgrown ruins, and stormy wetland scenes.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Shield Guardian": {
+      "description": "A hulking construct of stone, metal, and wood created to protect a specific master who wears its bound amulet. It follows its controller everywhere, absorbs harm meant for them, can hold a stored spell to unleash on command, and slowly repairs itself. A natural bodyguard for a wizard, noble, or cult leader, it fits tower sanctums, vaults, and any scene where the party must get past a powerful spellcaster's protector.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Shrieker": {
+      "description": "A large mushroom found in caves, Underdark caverns, and damp dungeons that looks like an ordinary fungus. It cannot move or attack, but when light or movement comes near it lets out a piercing scream that alerts nearby predators and guards. Shriekers act as natural alarms in fungal forests and cave lairs, and are often placed deliberately by monsters who want warning of intruders.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Silver Dragon Wyrmling": {
+      "description": "A newly hatched metallic dragon with gleaming silver scales, born in nests on high, snowy mountain peaks and cloud-wreathed cliffs. Curious and friendly toward good folk, it fights only when threatened, exhaling either freezing cold or a paralyzing gas. A wyrmling may be guarded by its parent, hunted by poachers, or need rescue, making it suited to mountain lairs, egg-theft plots, and alpine journeys.",
+      "habitats": [
+        "mountain",
+        "arctic"
+      ]
+    },
+    "Skeleton": {
+      "description": "The animated bones of a dead person, raised by necromancers or dark magic to serve as mindless soldiers and guards. Skeletons follow simple orders, fighting with old swords and bows without fear or fatigue, and are usually found in groups. They turn up in crypts, tombs, ruined fortresses, battlefields, and necromancer lairs, and they suit almost any haunted or undead-themed encounter.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Solar": {
+      "description": "The mightiest of angels, a towering winged being of radiant beauty who serves the greatest good deities directly. It wields a greatsword that can fight on its own and a bow whose arrows can kill outright, heals allies with a touch, and sees through any deception. Solars appear only in world-shaking events: divine battles, the Upper Planes, or as a climactic ally or foe in epic campaigns.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Specter": {
+      "description": "The restless, incorporeal ghost of a person who died in despair or violence, bound to the place of its death and hating the living. It drifts through walls and floors, draining life with a chilling touch, and avoids sunlight. Specters haunt ruined keeps, graveyards, abandoned mines, and cursed houses, often in small groups created by a more powerful undead such as a wraith.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Spider": {
+      "description": "An ordinary small spider that spins webs in corners of houses, caves, forests, and dungeons and feels vibrations through its silk. Its venomous bite is a nuisance rather than a real danger to adventurers. It is mainly scenery, a druid's wildshape or familiar form, or a hint that larger spiders lurk nearby.",
+      "habitats": [
+        "forest",
+        "underdark"
+      ]
+    },
+    "Spirit Naga": {
+      "description": "A malevolent serpent with a human-like face that lairs in ruins, sunken temples, and dark caverns, scheming to dominate those around it. It casts spells to charm and destroy enemies and gathers thralls and lesser monsters as servants. Even if slain, it returns to life after a time unless its remains are dealt with. Ideal as the master of a ruined shrine or underground cult.",
+      "habitats": [
+        "underdark",
+        "swamp"
+      ]
+    },
+    "Sprite": {
+      "description": "A tiny winged fey warrior who guards enchanted groves, flower meadows, and Feywild crossings. Sprites turn invisible, sense the emotions and intentions of strangers with a touch, and fire sleep-poisoned arrows at those they judge wicked. They live in small clans and suit forest-glade encounters where the party must prove good intentions or face a hidden barrage.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Spy": {
+      "description": "A trained agent who gathers secrets for a noble house, guild, rival nation, or criminal syndicate. Spies blend into crowds, slip away from danger, and strike hard from hiding with a blade or small crossbow, preferring escape over a fair fight. They appear in city streets, royal courts, taverns, embassies, and anywhere intrigue is afoot, often alone or as part of a larger network.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Steam Mephit": {
+      "description": "A small, impish elemental of fire and water, its body hissing with scalding vapor, found near hot springs, geysers, volcanic vents, and steamy bathhouses. Mephits are spiteful and annoying, blasting enemies with steam and bursting into a scalding cloud when destroyed. They come in small mischievous groups, often as servants of a spellcaster or residents of elemental planar borders.",
+      "habitats": [
+        "planar",
+        "coastal",
+        "swamp"
+      ]
+    },
+    "Stirge": {
+      "description": "A bat-winged, mosquito-like pest with a long piercing proboscis that drinks the blood of large creatures. Stirges nest in caves, ruined towers, and dark forests and swarm out in flocks, latching onto victims until they are full. They are common low-level threats in dungeons, marsh trails, and cave entrances, especially at dusk.",
+      "habitats": [
+        "swamp",
+        "forest",
+        "underdark"
+      ]
+    },
+    "Stone Giant": {
+      "description": "A reclusive, gray-skinned giant who dwells in deep mountain caves and carves elaborate stone art. Stone giants keep to themselves and blend into rock, but they hurl boulders with great accuracy at intruders or anyone who disturbs their solitude. Usually found in small family groups, they fit mountain passes, quarries, cliffside caverns, and landslide ambushes.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "underdark"
+      ]
+    },
+    "Stone Golem": {
+      "description": "A towering animated statue carved from solid stone and bound by powerful magic to guard a tomb, temple, or vault. It follows its creator's orders without fail, shrugs off most magic, and can slow enemies to a crawl. Stone golems suit ancient temples, wizard towers, royal crypts, and any treasure chamber where a silent guardian waits to awaken.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Storm Giant": {
+      "description": "The greatest of giants, a solitary sage with sea-tinted skin who lives in undersea castles, island citadels, and cloud-wrapped mountain peaks. Storm giants are mostly reclusive seers and keep away from smaller races, but when angered they call lightning and hurl rocks with devastating force. Fitting for stormy seas, oracle quests, and epic encounters at the edge of the world.",
+      "habitats": [
+        "coastal",
+        "underwater",
+        "mountain"
+      ]
+    },
+    "Succubus": {
+      "description": "A shapechanging fiend that seduces mortals to corrupt them, appearing as an alluring humanoid while hiding bat-like wings and a demonic form. It charms victims, drains their life with a kiss, and can slip into the Ethereal Plane to escape or spy. Succubi infiltrate noble courts, temples, and cities, making them perfect for intrigue, corruption plots, and dream-haunting horror.",
+      "habitats": [
+        "planar",
+        "urban"
+      ]
+    },
+    "Succubus (Incubus)": {
+      "description": "The male-presenting counterpart of the succubus, a shapechanging fiend that seduces and manipulates mortals to drag their souls toward evil. It uses charm, a life-draining kiss, and ethereal escape, and hides its winged fiendish form behind a handsome disguise. It suits court intrigue, corruption of heroes or priests, and haunting dreams in a city or noble household.",
+      "habitats": [
+        "planar",
+        "urban"
+      ]
+    },
+    "Swarm of Bats": {
+      "description": "A fluttering cloud of small bats that roosts in caves, belfries, ruins, and abandoned mines. Startled or driven by a vampire master, the swarm surges around intruders, biting and disorienting them while navigating by echolocation. Suits cave entrances at dusk, haunted towers, and vampire-themed encounters.",
+      "habitats": [
+        "underdark",
+        "forest",
+        "urban"
+      ]
+    },
+    "Swarm of Beetles": {
+      "description": "A churning mass of beetles that boils out of the ground, rotting logs, or tomb walls. They crawl over victims and bite with tiny mandibles, burrowing through sand and loose soil. Common in desert tombs, crypts, and decaying forests, they make an unsettling hazard while exploring ancient burial chambers.",
+      "habitats": [
+        "desert",
+        "underdark",
+        "forest"
+      ]
+    },
+    "Swarm of Centipedes": {
+      "description": "A writhing carpet of venomous centipedes that pours out of cracks, rotting logs, and damp cave walls. Their bites can numb and paralyze, making them dangerous to the unwary. They fit damp caves, sewers, jungle floors, and decaying dungeon rooms where something skitters in the dark.",
+      "habitats": [
+        "underdark",
+        "forest",
+        "swamp"
+      ]
+    },
+    "Swarm of Insects": {
+      "description": "A buzzing, crawling cloud of insects such as locusts, flies, or biting ants that rises from swamps, fields, or rotting places. The swarm engulfs victims with countless stings and bites, and is hard to fight with weapons. Useful for plague scenes, swamp travel, jungle camps, and cursed lands under a druidic or divine punishment.",
+      "habitats": [
+        "swamp",
+        "forest",
+        "desert"
+      ]
+    },
+    "Swarm of Poisonous Snakes": {
+      "description": "A tangled, hissing mass of venomous snakes that nests in pits, ruins, jungle undergrowth, and marshes. They bite in a frenzy when disturbed and can slither through water. Classic for snake pits in temples, swamp crossings, overgrown ruins, and traps set by yuan-ti or cultists.",
+      "habitats": [
+        "swamp",
+        "forest",
+        "desert"
+      ]
+    },
+    "Swarm of Quippers": {
+      "description": "A school of small, ravenous, piranha-like fish that lurk in rivers, flooded ruins, and jungle waters. Blood in the water drives them into a frenzy, and they strip flesh from anything that falls in. Perfect for river crossings, sunken temples, and characters going overboard in a tropical stream.",
+      "habitats": [
+        "underwater",
+        "swamp"
+      ]
+    },
+    "Swarm of Rats": {
+      "description": "A squeaking horde of filthy rats that infests sewers, cellars, granaries, docks, and dungeon storerooms. The swarm floods over intruders, biting from every side and spreading disease, and it is often driven or commanded by a wererat or a plague cult. Common in city sewers, ruined buildings, besieged towns, ship holds, and dirty riverside warehouses where food is stored.",
+      "habitats": [
+        "urban",
+        "underdark"
+      ]
+    },
+    "Swarm of Ravens": {
+      "description": "A noisy, flapping flock of ravens or crows that roosts on battlefields, gallows, and dark forest edges. They dive at faces with sharp beaks and claws, often driven by a witch, druid, or ominous curse. Suits gloomy moors, gibbets along a road, graveyards, and foreboding omens.",
+      "habitats": [
+        "forest",
+        "hill",
+        "urban"
+      ]
+    },
+    "Swarm of Spiders": {
+      "description": "A crawling mass of small spiders that spills from webbed corners of caves, abandoned houses, and dark forest hollows. They scuttle easily across walls, ceilings, and webs, sense intruders through vibrations in their silk, and swarm over them with countless tiny bites. Common near giant spider or drow lairs, derelict cottages, web-choked tunnels, and creepy attics.",
+      "habitats": [
+        "forest",
+        "underdark"
+      ]
+    },
+    "Swarm of Wasps": {
+      "description": "An angry cloud of stinging wasps or hornets erupting from a disturbed nest in a tree, cliff, or old building. They chase and sting anyone nearby, making them a hazard rather than a hunter. Useful on forest trails, meadows, orchards, and when a careless adventurer knocks a hive loose.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Tarrasque": {
+      "description": "A legendary titanic monstrosity, a scaled, horned, reptilian beast as large as a castle, that slumbers deep underground for ages and wakes to devour everything in its path. It shrugs off most magic, reflects some spells back at casters, smashes fortifications, and can swallow foes whole. Usually the climactic threat of an entire campaign, ravaging kingdoms and cities.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Thug": {
+      "description": "A brutal enforcer who works for crime bosses, gangs, corrupt nobles, or loan sharks, using intimidation and violence. Thugs work in groups, ganging up on targets with clubs and heavy crossbows. They turn up in back alleys, taverns, docks, gambling dens, and slums, collecting debts or making threats.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Tiger": {
+      "description": "A large striped cat that stalks jungles, forests, and tall grasslands, relying on stealth and power to ambush prey. It pounces to knock its victim down before biting and clawing. Usually solitary, a tiger suits jungle expeditions, wilderness travel, and as a noble's exotic pet or guardian beast.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "swamp"
+      ]
+    },
+    "Treant": {
+      "description": "An ancient tree that has awakened into a slow, wise, and powerful guardian of the forest. It looks like an ordinary great oak until it moves, can awaken other trees to fight beside it, and smashes buildings and invaders alike. Treants protect old-growth woods from loggers and evil, making them great allies, forest judges, or furious foes for those who harm nature.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Tribal Warrior": {
+      "description": "A member of a nomadic or tribal community who hunts, guards, and fights for their people using spears and teamwork. Tribal warriors usually move in hunting parties or war bands, defending territory against outsiders. They appear in wild lands, jungle villages, steppes, deserts, and frontier borderlands.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill",
+        "desert"
+      ]
+    },
+    "Triceratops": {
+      "description": "A massive three-horned dinosaur with a bony frill that grazes in jungles, plains, and lost valleys. It is a herbivore but fiercely defensive, charging threats to gore and trample them. Herds roam lost worlds and dinosaur islands, making them good for jungle expeditions, stampede scenes, or as mounts for lizardfolk.",
+      "habitats": [
+        "grassland",
+        "forest"
+      ]
+    },
+    "Troll": {
+      "description": "A gangly, green-skinned giant with rubbery flesh and an endless appetite, found in marshes, forests, and mountain caves. It tears into prey with claws and teeth, and its wounds close quickly unless burned with fire or acid. Trolls hunt alone or in small groups and suit dark woodlands, swamp bridges, and raids on isolated settlements.",
+      "habitats": [
+        "forest",
+        "swamp",
+        "mountain",
+        "hill"
+      ]
+    },
+    "Tyrannosaurus Rex": {
+      "description": "The fearsome king of dinosaurs, a giant predator with crushing jaws that hunts in jungles, plains, and lost valleys. It charges at anything that moves, snatching prey in its mouth and battering with its tail. A natural centerpiece of lost-world adventures, jungle expeditions, and dinosaur islands.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Unicorn": {
+      "description": "A radiant white horse with a spiraled horn, a celestial guardian of enchanted forests and sacred groves. Unicorns heal the wounded, teleport to safety, and fiercely defend their woods against evil. They are rarely seen, appearing to the worthy or protecting holy places, and suit fey forests, quests for purity, and hunts by poachers.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Vampire": {
+      "description": "A powerful undead aristocrat who feeds on the blood of the living, ruling from a gloomy castle, crypt, or manor. It charms victims, commands bats, rats, and wolves, regenerates, turns into mist to escape, and fears sunlight and running water. Vampires dominate towns, keep spawn and thralls as servants, and fit gothic horror campaigns.",
+      "habitats": [
+        "urban",
+        "mountain"
+      ]
+    },
+    "Vampire Spawn": {
+      "description": "A lesser undead servant created when a vampire drains a victim, bound to obey its master. Spawn are savage and hungry, attacking with claws and fangs, climbing walls, and regenerating, but they share their master's weakness to sunlight. They guard vampire lairs, hunt the streets at night, and appear in small groups.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Veteran": {
+      "description": "A seasoned soldier who has survived many battles, now working as a mercenary, guard captain, or sergeant. Veterans fight with skilled swordsmanship and crossbows, often leading groups of guards or soldiers. They appear in barracks, city gates, caravans, castles, and battlefields, as both allies and enemies.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Violet Fungus": {
+      "description": "A purple-tinged, stalked fungus that grows in damp caves, dungeons, and Underdark fungus forests, looking like a harmless mushroom until something wanders close. It then lashes out with several rootlike tendrils whose touch rots living flesh. Usually found clustered among ordinary fungi or shriekers, it fits fungal caverns, flooded cellars, and dank underground passages.",
+      "habitats": [
+        "underdark"
+      ]
+    },
+    "Vrock": {
+      "description": "A vulture-like demon with a hunched, feathered body and grasping talons, native to the Abyss. It tears foes with its beak and claws, releases toxic spores, and screams to stun enemies. Vrocks fly in squabbling flocks, appearing in demonic invasions, cults that summon them, and ruined fiendish temples.",
+      "habitats": [
+        "planar"
+      ]
+    },
+    "Vulture": {
+      "description": "A large, bald-headed scavenging bird that circles over deserts, dry plains, badlands, and battlefields, waiting for creatures to weaken and die. Vultures gather in squabbling groups, picking at the wounded and dying and rarely attacking healthy prey. They suit desert crossings, the aftermath of battles, and roadside gallows as an ominous sign that death is near.",
+      "habitats": [
+        "desert",
+        "grassland",
+        "hill"
+      ]
+    },
+    "Warhorse": {
+      "description": "A strong, heavy horse bred and trained for battle, carrying knights, cavalry, and mounted mercenaries. Warhorses do not panic amid clashing steel and can charge to knock enemies down and trample them under iron-shod hooves. They appear with knightly retinues, road patrols, cavalry charges, and mounted raiders on roads, tourney fields, and battlefields.",
+      "habitats": [
+        "grassland",
+        "urban"
+      ]
+    },
+    "Warhorse Skeleton": {
+      "description": "The animated bones of a warhorse, raised by necromancy to serve as a tireless mount for undead knights or skeletal cavalry. It charges without fear, fatigue, or hesitation and simply follows its rider's commands. Fitting for haunted battlefields, death knight retinues, cursed castle stables, and ghostly cavalry thundering down dark roads at night.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Water Elemental": {
+      "description": "A living wave of water from the Elemental Plane of Water, often summoned by spellcasters or found in stormy seas, lakes, and flooded ruins. It crashes over enemies, engulfing and drowning them, and can flow through tiny gaps. Fits naval battles, flooded dungeons, and summoned guardians of water temples.",
+      "habitats": [
+        "underwater",
+        "coastal",
+        "planar"
+      ]
+    },
+    "Weasel": {
+      "description": "A small, slender, quick-moving mammal that hunts mice, voles, and birds in fields, hedgerows, woodlands, and around farmsteads and henhouses. It is far more nuisance than threat to adventurers, though it bites sharply when cornered. Weasels serve mainly as familiars, wild shape forms, scouting animals, or bits of life in countryside and woodland scenes.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Werebear": {
+      "description": "A person cursed with lycanthropy who can become a great bear or a bear-humanoid hybrid, usually a reclusive guardian of the wilds. Werebears tend to be kind and protective, living alone in remote forests and mountains, and fight fiercely to protect nature and innocents. Suits wilderness encounters, protective allies, or misunderstood guardians.",
+      "habitats": [
+        "forest",
+        "mountain",
+        "arctic"
+      ]
+    },
+    "Wereboar": {
+      "description": "A person cursed with lycanthropy who can turn into a savage boar or a tusked boar-humanoid hybrid. Wereboars are short-tempered and brutal, charging foes with their tusks and refusing to fall even when badly hurt. They live in small family clans on rural fringes and in forests, raiding farms, attacking travelers, and spreading their curse.",
+      "habitats": [
+        "forest",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Wererat": {
+      "description": "A person cursed with lycanthropy who can become a rat or a ratlike humanoid hybrid, typically a sneaky thief, smuggler, or assassin. Wererats form secretive gangs in city sewers, slums, and docks, commanding rat swarms and spreading their curse to new recruits. Perfect for urban crime plots, sewer expeditions, and hidden thieves' guilds.",
+      "habitats": [
+        "urban"
+      ]
+    },
+    "Weretiger": {
+      "description": "A person cursed with lycanthropy who becomes a tiger or tiger-humanoid hybrid, often proud and solitary. Weretigers live on the edges of civilization in jungles and grasslands, hunting alone or with a mate. They suit jungle expeditions, exotic courts, and lonely hunters in the wilderness.",
+      "habitats": [
+        "forest",
+        "grassland"
+      ]
+    },
+    "Werewolf": {
+      "description": "A person cursed with lycanthropy who transforms into a wolf or a savage wolf-humanoid hybrid, often under the full moon. Werewolves hunt in packs with true wolves, prey on isolated villages and travelers, and spread their curse through their bites. Classic for dark forests, moonlit moors, isolated hamlets, and gothic horror stories where a neighbor hides a beast.",
+      "habitats": [
+        "forest",
+        "hill",
+        "urban"
+      ]
+    },
+    "White Dragon Wyrmling": {
+      "description": "A newly hatched chromatic dragon with frosty white scales, living in icy caves and glacial lairs. Driven by hunger and instinct, it attacks prey with bites and freezing breath, and can burrow through snow and swim in icy water. Fits frozen tundras, snowy mountains, and dragon egg hunts.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Wight": {
+      "description": "An undead warrior driven by hatred of the living, often a fallen soldier or wicked noble in life. Wights drain life with their touch, raise slain foes as zombies, and lead lesser undead. They lurk in barrows, crypts, battlefields, and ruined fortresses, especially at night.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Will-o'-Wisp": {
+      "description": "A floating ball of eerie light that lures travelers into danger in swamps, bogs, and haunted forests. It feeds on the dying, shocks its prey, and can turn invisible. Often found near quicksand or other hazards, it suits marsh travel, foggy nights, and ghost stories.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Winter Wolf": {
+      "description": "A huge, white-furred wolf with a freezing breath, roaming frozen tundra, glaciers, and snowy mountains. Winter wolves are cunning and cruel, speak their own language, and hunt in packs, using snow camouflage to ambush prey before blasting it with frost. They sometimes serve frost giants and suit arctic expeditions, blizzard ambushes, and frozen fortress guardians.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Wolf": {
+      "description": "A wild canine that hunts in packs across forests, plains, hills, and snowy wilderness. Wolves use teamwork and keen senses of smell and hearing to surround and bring down prey, and in hard winters they harass travelers, herds, and isolated farms. Suitable for wilderness travel, forest roads, night camps, and as companions to druids, werewolves, or goblins.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "hill",
+        "arctic"
+      ]
+    },
+    "Worg": {
+      "description": "A large, intelligent, and malevolent wolf that speaks and allies with goblins, hobgoblins, and orcs, often serving them as a mount. Worgs hunt in packs, raiding villages, livestock, and travelers with cunning and cruelty. Fitting for goblin raids, forest ambushes, hill-country war bands, and wilderness journeys where howls echo at night.",
+      "habitats": [
+        "forest",
+        "hill",
+        "grassland"
+      ]
+    },
+    "Wraith": {
+      "description": "A powerful undead spirit consumed by malice, appearing as a shadowy figure in tattered robes. It drains life with its touch and raises the slain as specters, leading them as an army. Wraiths haunt ruins, tombs, and battlefields, and serve as leaders of lesser undead.",
+      "habitats": [
+        "any"
+      ]
+    },
+    "Wyvern": {
+      "description": "A two-legged dragon relative with leathery wings and a venomous tail stinger, nesting on cliffs and mountain peaks. It swoops down on prey, biting and stinging with deadly poison. Wyverns hunt alone or in pairs and can be trained as mounts, fitting mountain passes and aerial ambushes.",
+      "habitats": [
+        "mountain",
+        "hill",
+        "forest"
+      ]
+    },
+    "Xorn": {
+      "description": "A strange elemental from the Plane of Earth with a wide mouth on top and three arms, able to pass through stone like water. It hungers for gems and precious metals and can sense them from afar. Xorns are found in mines, caves, and deep tunnels, and may bargain or attack for treasure.",
+      "habitats": [
+        "underdark",
+        "planar"
+      ]
+    },
+    "Young Black Dragon": {
+      "description": "A youthful black dragon with acidic breath and a skull-like horned face, laired in murky swamps, flooded caves, and sunken ruins. It is cruel and territorial, lurking beneath dark water to ambush prey before spraying acid. It hoards treasure, bullies lizardfolk and other local creatures into service, and fits swamp adventures and lost jungle temples.",
+      "habitats": [
+        "swamp",
+        "forest"
+      ]
+    },
+    "Young Blue Dragon": {
+      "description": "A young blue dragon with a single great horn and lightning breath, laired in caverns beneath desert dunes and rocky mesas. It is vain and territorial, burrowing under the sand to ambush caravans and bursting out in a crackle of lightning. It demands tribute from nomads and oasis towns, fitting desert adventures and caravan raids.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Young Brass Dragon": {
+      "description": "A young metallic dragon with gleaming brass scales, chatty, curious, and fond of company, laired in sandy desert caves and sunbaked canyons. It breathes either fire or a sleep-inducing gas and much prefers long conversations to combat, though it defends its lair fiercely. Fits desert travel, negotiation scenes, lost-traveler rescues, and talkative guardians.",
+      "habitats": [
+        "desert"
+      ]
+    },
+    "Young Bronze Dragon": {
+      "description": "A young metallic dragon with bronze scales living in coastal caves and seaside cliffs, fascinated by ships, sailors, and warfare. It breathes lightning or a repelling gas, swims well, and often aids sailors against pirates and sea monsters. Fits coastal adventures, naval battles, shipwreck investigations, and seafaring quests where a powerful ally watches the waves.",
+      "habitats": [
+        "coastal",
+        "underwater"
+      ]
+    },
+    "Young Copper Dragon": {
+      "description": "A young metallic dragon with coppery scales living in rocky hills, canyons, and dry highlands, known for its love of jokes, riddles, and pranks. It breathes acid or a slowing gas and climbs cliffs with ease. It plays tricks on visitors rather than killing them, fitting canyon travel, trickster encounters, and mountain treasure hunts.",
+      "habitats": [
+        "hill",
+        "mountain",
+        "desert"
+      ]
+    },
+    "Young Gold Dragon": {
+      "description": "A young gold dragon, noble and wise, laired near remote lakes, waterfalls, or ancient ruins in quiet wilderness. It breathes fire or a weakening gas, swims well, and opposes evil wherever it finds it. Gold dragons often disguise themselves as animals or travelers to watch over good folk, fitting quests, alliances, and mysterious patrons.",
+      "habitats": [
+        "forest",
+        "grassland",
+        "coastal"
+      ]
+    },
+    "Young Green Dragon": {
+      "description": "A young green dragon laired in deep, ancient forests, using poison breath, lies, and manipulation to rule the woodland creatures around it. It is cunning and deceptive, enjoying intrigue and toying with intruders before attacking. Fits forest adventures, conflicts with elves or druids, corrupted woods, and bargains with a scheming draconic tyrant.",
+      "habitats": [
+        "forest"
+      ]
+    },
+    "Young Red Dragon": {
+      "description": "A young red dragon laired in volcanic mountains and smoky caverns, greedy, arrogant, and quick to anger. It breathes roaring fire, climbs sheer cliffs, and swoops down on livestock and travelers. It hoards treasure, demands tribute, and terrorizes nearby villages, fitting mountain lairs, fiery dungeons, and classic dragon-slaying quests.",
+      "habitats": [
+        "mountain"
+      ]
+    },
+    "Young Silver Dragon": {
+      "description": "A young silver dragon laired on snowy mountain peaks and among the clouds, friendly toward humanoids and often disguised to live among them. It breathes freezing cold or a paralyzing gas and fights to protect the innocent. Fits mountain adventures, cloud castles, alpine villages, and disguised allies or mentors who reveal themselves at a key moment.",
+      "habitats": [
+        "mountain",
+        "arctic"
+      ]
+    },
+    "Young White Dragon": {
+      "description": "A young white dragon laired in icy caves and glaciers, savage and bestial compared to its kin. It breathes freezing cold, burrows through snow, swims in frigid water, and moves easily across ice to hunt seals, elk, and travelers. Fits arctic adventures, frozen lairs, frostbitten mountain passes, and raids on isolated northern settlements.",
+      "habitats": [
+        "arctic",
+        "mountain"
+      ]
+    },
+    "Zombie": {
+      "description": "A shambling corpse animated by necromancy, mindless and slow but tireless, obeying its creator's simple orders. Zombies are tough to put down, often staggering back up after blows that should finish them, and they attack with heavy, clumsy slams. Fits graveyards, plague villages, necromancer lairs, sunken ships, and slow-moving undead hordes.",
+      "habitats": [
+        "any"
+      ]
+    }
+  }
+}

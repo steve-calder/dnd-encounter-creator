@@ -18,6 +18,24 @@ class Catalog::SearchDocumentTest < ActiveSupport::TestCase
     TEXT
   end
 
+  test "curated description and habitats follow the header" do
+    attrs = Catalog::Normalizer.call(raw_monster("Giant Shark"), description: descriptions_fixture.for("Giant Shark"))
+
+    assert_match <<~TEXT.chomp, Catalog::SearchDocument.call(attrs)
+      Giant Shark. Huge beast, Unaligned.
+      An enormous open-ocean predator that rams ships and drags swimmers under.
+      Habitats: Underwater, Coastal.
+      Movement: Swim 50 ft.
+    TEXT
+  end
+
+  test "curated description survives long trait lists" do
+    attrs = Catalog::Normalizer.call(raw_monster("Giant Shark"), description: descriptions_fixture.for("Giant Shark"))
+    attrs[:traits] = 30.times.map { |i| { "name" => "Trait #{i}", "desc" => "word " * 100 } }
+
+    assert_match "Habitats: Underwater, Coastal.", Catalog::SearchDocument.call(attrs)
+  end
+
   test "non-attack actions keep a short description" do
     document = document_for("Knight")
 

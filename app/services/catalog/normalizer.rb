@@ -4,8 +4,8 @@ module Catalog
   # Turns one verbatim upstream record into Monster attributes. Pure: no I/O.
   module Normalizer
     # Bump when parsing changes so re-import updates records whose source is unchanged.
-    # 2: adds search_document.
-    VERSION = 2
+    # 2: adds search_document. 3: adds curated description and habitats.
+    VERSION = 3
 
     ABILITY_KEYS = { "str" => "STR", "dex" => "DEX", "con" => "CON", "int" => "INT", "wis" => "WIS", "cha" => "CHA" }.freeze
 
@@ -32,7 +32,8 @@ module Catalog
 
     module_function
 
-    def call(raw)
+    # description: the creature's Catalog::Descriptions::Entry, or nil.
+    def call(raw, description: nil)
       props = raw.fetch("properties", {})
       cr = challenge_rating(props)
       xp, xp_source = experience(props, cr)
@@ -58,8 +59,10 @@ module Catalog
         **ENTRY_LISTS.transform_values { |key| entries(props[key]) },
         spells: spells(props["data-Spells"]),
         lore: lore(raw["description"]),
+        description: description&.description,
+        habitats: description&.habitats || [],
         source: raw,
-        content_hash: content_hash(raw)
+        content_hash: content_hash(raw, description)
       }
       attrs.merge(search_document: SearchDocument.call(attrs))
     end
@@ -116,8 +119,11 @@ module Catalog
       text.presence
     end
 
-    def content_hash(raw)
-      Digest::SHA256.hexdigest("#{VERSION}:#{JSON.generate(canonical(raw))}")
+    # Covers the curated entry too, so editing a description updates the record
+    # (and, through its search document, its embedding) on the next import.
+    def content_hash(raw, description)
+      input = { "source" => raw, "description" => description&.to_h&.transform_keys(&:to_s) }
+      Digest::SHA256.hexdigest("#{VERSION}:#{JSON.generate(canonical(input))}")
     end
 
     def canonical(value)

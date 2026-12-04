@@ -128,8 +128,9 @@ advertises the hostname `mongodb`, which your machine can't resolve.
 
 ## Vector search
 
-Each monster has a short search document (name, type, movement, senses,
-traits, actions, and lore) that is embedded with a local Ollama model. Rails
+Each monster has a short search document (name, type, curated description and
+habitats from `db/data/monster_descriptions.json`, movement, senses, traits,
+actions, and lore) that is embedded with a local Ollama model. Rails
 owns the two search indexes on the `monsters` collection:
 
 - `monsters_vector_index`: `embedding`, a vector of `EMBEDDING_DIMENSIONS`

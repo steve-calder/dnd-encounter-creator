@@ -1,0 +1,32 @@
+{
+  "creatures": {
+    "Acolyte": {
+      "description": "A junior member of a temple who tends shrines and assists senior clergy.",
+      "habitats": [ "urban" ]
+    },
+    "Adult Black Dragon": {
+      "description": "A cruel dragon that lairs in drowned ruins and fetid swamps.",
+      "habitats": [ "swamp" ]
+    },
+    "Ape": {
+      "description": "A powerful, social primate that lives in troops in warm forests.",
+      "habitats": [ "forest" ]
+    },
+    "Draconic Spirit": {
+      "description": "A spirit in dragon form, summoned by spell to fight for its caster.",
+      "habitats": [ "any" ]
+    },
+    "Giant Shark": {
+      "description": "An enormous open-ocean predator that rams ships and drags swimmers under.",
+      "habitats": [ "underwater", "coastal" ]
+    },
+    "Knight": {
+      "description": "A sworn warrior in heavy armor who serves a lord, an order, or a cause.",
+      "habitats": [ "urban", "grassland" ]
+    },
+    "Reef Shark": {
+      "description": "A sleek shark that hunts warm shallows and reefs in small groups.",
+      "habitats": [ "underwater", "coastal" ]
+    }
+  }
+}

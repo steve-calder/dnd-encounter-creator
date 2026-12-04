@@ -43,7 +43,11 @@ class Monster
   field :reactions, type: Array, default: []
   field :legendary_actions, type: Array, default: []
   field :spells, type: Hash
-  field :lore, type: String
+  field :lore, type: String # prose from the source record, when it has any (47 of 379)
+
+  # Curated in db/data/monster_descriptions.json (Catalog::Descriptions).
+  field :description, type: String
+  field :habitats, type: Array, default: []
 
   field :eligible, type: Mongoid::Boolean, default: false
   field :ineligibility_reasons, type: Array, default: []

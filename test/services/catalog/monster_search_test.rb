@@ -10,7 +10,7 @@ class Catalog::MonsterSearchTest < ActiveSupport::TestCase
 
   setup do
     ensure_search_indexes!
-    Catalog::Importer.new(dataset: Catalog::Dataset.load(srd_fixture_path)).call
+    Catalog::Importer.new(dataset: Catalog::Dataset.load(srd_fixture_path), descriptions: descriptions_fixture).call
     @vectors = embed_catalog_with_fixed_vectors!
     @client = SearchIndexHelper::StubQueryClient.new("shark" => @vectors[SHARK], "spirit" => @vectors[SPIRIT])
   end
@@ -70,7 +70,7 @@ class Catalog::MonsterSearchTest < ActiveSupport::TestCase
 
     assert_equal(
       { id: SHARK, name: "Giant Shark", book: "Free Basic Rules (2014)", size_type: "Huge beast", challenge_rating: "5",
-        xp: 1_800, movement: "Swim 50 ft.", traits: [ "Blood Frenzy", "Water Breathing" ] },
+        xp: 1_800, movement: "Swim 50 ft.", habitats: [ "underwater", "coastal" ], traits: [ "Blood Frenzy", "Water Breathing" ] },
       shark.to_h.except(:score)
     )
     assert_kind_of Float, shark.score
