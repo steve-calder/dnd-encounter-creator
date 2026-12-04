@@ -9,8 +9,8 @@ similarity queries over embeddings.
 - Bundler
 - Docker with Docker Compose
 - [Ollama](https://ollama.com) running locally, with the embedding model pulled:
-  `ollama pull embeddinggemma`. It's needed for embeddings and vector search, not
-  for the tests.
+  `ollama pull embeddinggemma`. It's needed for embeddings, vector search, and
+  encounter generation, not for the tests.
 
 ## Getting started
 
@@ -43,8 +43,44 @@ similarity queries over embeddings.
    bin/rails catalog:embed
    ```
 
-4. Open <http://localhost:3000> to browse the catalog. The health check is at
-   <http://localhost:3000/up>.
+4. Open <http://localhost:3000> to generate encounters (see
+   [Encounter generator](#encounter-generator)), or <http://localhost:3000/monsters>
+   to browse the catalog. The health check is at <http://localhost:3000/up>.
+
+## Encounter generator
+
+The home page takes the party's character levels (one per character, such as
+`5, 5, 5`), a scene description, optional terrains, and a difficulty (Low,
+Moderate, or High). It computes the 2024 XP budget, searches the catalog with
+the scene text, and shows
+a recommended lineup plus up to two alternatives, each with quantities, XP
+totals against the budget, and stat blocks. Every lineup is validated before it
+is shown. Lineups are picked by fixed rules (see the design doc's generation
+flow), so the same request always gives the same result, and every request is
+in its URL.
+
+Terrain is optional. Check the terrains that fit the scene (for a ship at sea,
+Underwater and Coastal) to keep off-terrain creatures out, such as an Underdark
+Roper matching "tentacles". Creatures tagged as found anywhere always qualify.
+With nothing checked, every terrain is searched.
+
+Generation needs MongoDB with the catalog imported and embedded, the search
+indexes built, and Ollama running. If Ollama is down or an index isn't ready,
+the page shows an error and keeps your input.
+
+The same flow runs from the command line:
+
+```sh
+bin/rails encounters:generate LEVELS="5 5 5" DIFFICULTY=moderate \
+  SCENE="Sea creatures attack the party's boat in rough seas." TERRAIN="underwater coastal"
+```
+
+It takes environment variables rather than rake arguments because rake splits
+arguments on commas. `TERRAIN` is optional.
+
+**After upgrading** to a version that adds a search filter (such as terrain),
+run `bin/rails catalog:search_indexes` once. It rebuilds the vector index in a
+few seconds; until then, generation reports that search isn't ready.
 
 ## Monster catalog
 
@@ -135,7 +171,7 @@ owns the two search indexes on the `monsters` collection:
 
 - `monsters_vector_index`: `embedding`, a vector of `EMBEDDING_DIMENSIONS`
   numbers compared by cosine similarity, filterable by `eligible`, `xp`,
-  `challenge_rating`, and `embedding_model`
+  `challenge_rating`, `embedding_model`, and `habitats`
 - `monsters_text_index`: full-text search over `name` and `search_document`,
   used as the keyword baseline
 

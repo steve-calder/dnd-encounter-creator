@@ -23,7 +23,8 @@ module Catalog
           { "type" => "filter", "path" => "eligible" },
           { "type" => "filter", "path" => "xp" },
           { "type" => "filter", "path" => "challenge_rating" },
-          { "type" => "filter", "path" => "embedding_model" }
+          { "type" => "filter", "path" => "embedding_model" },
+          { "type" => "filter", "path" => "habitats" }
         ] } },
         TEXT_INDEX => { type: "search", definition: { "mappings" => { "dynamic" => false, "fields" => {
           "name" => { "type" => "string" },

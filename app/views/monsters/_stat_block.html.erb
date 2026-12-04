@@ -1,7 +1,9 @@
-<%# Full stat block for one Monster. Source text is always escaped (no html_safe/raw). %>
-<article class="stat-block" aria-labelledby="<%= dom_id(monster, :name) %>">
+<%# Full stat block for one Monster. Source text is always escaped (no html_safe/raw).
+    Optional dom_prefix keeps element IDs unique when a page shows the same monster twice. %>
+<% name_id = dom_id(monster, [ local_assigns[:dom_prefix], :name ].compact.join("_")) %>
+<article class="stat-block" aria-labelledby="<%= name_id %>">
   <header>
-    <h1 id="<%= dom_id(monster, :name) %>"><%= monster.name %></h1>
+    <h1 id="<%= name_id %>"><%= monster.name %></h1>
     <p class="stat-subtitle"><%= [ [ monster.size, monster.creature_type ].compact.join(" "), monster.alignment ].compact_blank.join(", ") %></p>
   </header>
 

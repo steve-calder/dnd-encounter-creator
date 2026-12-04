@@ -1,0 +1,46 @@
+<% label = index.zero? ? "Recommended" : "Alternative" %>
+<section class="lineup <%= "lineup-recommended" if index.zero? %>" id="lineup-<%= index + 1 %>" aria-labelledby="lineup-<%= index + 1 %>-heading">
+  <h3 id="lineup-<%= index + 1 %>-heading"><%= label %>: <%= lineup.lead.name %> lineup</h3>
+
+  <div class="table-wrap">
+    <table class="catalog lineup-table">
+      <thead>
+        <tr>
+          <th scope="col">Creature</th>
+          <th scope="col" class="num">Qty</th>
+          <th scope="col">Source</th>
+          <th scope="col" class="num">XP each</th>
+          <th scope="col" class="num">Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% lineup.entries.each do |entry| %>
+          <tr>
+            <td>
+              <%= link_to entry.monster.name, monster_path(entry.monster) %>
+              <% if entry.lead? %><span class="badge badge-lead">Lead</span><% end %>
+            </td>
+            <td class="num"><%= entry.quantity %></td>
+            <td><%= entry.monster.book %></td>
+            <td class="num"><%= number_with_delimiter(entry.monster.xp) %></td>
+            <td class="num"><%= number_with_delimiter(entry.subtotal) %></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="lineup-total">
+    Total <strong><%= number_with_delimiter(lineup.total_xp) %></strong> / <%= number_with_delimiter(lineup.budget) %> XP
+  </p>
+  <% if lineup.shortfall? %>
+    <p class="shortfall"><%= number_with_delimiter(lineup.unused_xp) %> XP of the budget unused.</p>
+  <% end %>
+
+  <details class="lineup-stat-blocks" <%= "open" if index.zero? %>>
+    <summary>Stat blocks (<%= lineup.monsters.size %>)</summary>
+    <% lineup.monsters.each do |monster| %>
+      <%= render "monsters/stat_block", monster: monster, dom_prefix: "lineup_#{index + 1}" %>
+    <% end %>
+  </details>
+</section>
