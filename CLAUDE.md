@@ -40,6 +40,7 @@ bin/rails catalog:search_indexes    # create/update vector + text search indexes
 bin/rails catalog:embed             # embed new/changed records (needs Ollama)
 bin/rails catalog:compare_search    # vector vs. keyword rankings for sample scenes
 bin/rails encounters:generate LEVELS="5 5 5" DIFFICULTY=moderate SCENE="..."  # CLI generation
+bin/rails encounters:compare_pickers  # rules vs. model lineups for sample scenes (needs the generation model)
 ```
 
 Before calling a task done, run `bin/rubocop` and `bin/rails test`. Prefer `bin/ci`

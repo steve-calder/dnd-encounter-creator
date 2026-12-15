@@ -36,6 +36,8 @@
 .lineup h3 { margin: 4px 0 12px; }
 .lineup-total { margin: 12px 0 4px; font-variant-numeric: tabular-nums; }
 .shortfall { margin: 0 0 8px; color: var(--muted); }
+.lineup-explanation { margin: 4px 0 12px; font-style: italic; }
+.notice-fallback { margin: 8px 0 16px; padding: 8px 12px; border-left: 3px solid var(--border); color: var(--muted); }
 .badge-lead { background: var(--accent); color: var(--surface); margin-left: 6px; }
 
 .lineup-stat-blocks summary, .candidates summary { cursor: pointer; font-weight: 600; margin: 8px 0; }

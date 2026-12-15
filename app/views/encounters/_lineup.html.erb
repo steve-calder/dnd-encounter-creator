@@ -1,6 +1,9 @@
 <% label = index.zero? ? "Recommended" : "Alternative" %>
 <section class="lineup <%= "lineup-recommended" if index.zero? %>" id="lineup-<%= index + 1 %>" aria-labelledby="lineup-<%= index + 1 %>-heading">
   <h3 id="lineup-<%= index + 1 %>-heading"><%= label %>: <%= lineup.lead.name %> lineup</h3>
+  <% if lineup.explanation.present? %>
+    <p class="lineup-explanation"><%= lineup.explanation %></p>
+  <% end %>
 
   <div class="table-wrap">
     <table class="catalog lineup-table">

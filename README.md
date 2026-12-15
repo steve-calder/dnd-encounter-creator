@@ -11,6 +11,9 @@ similarity queries over embeddings.
 - [Ollama](https://ollama.com) running locally, with the embedding model pulled:
   `ollama pull embeddinggemma`. It's needed for embeddings, vector search, and
   encounter generation, not for the tests.
+- Optional: the generation model that picks lineups, `ollama pull gemma4:26b`
+  (about 17 GB; it needs a machine with roughly 32 GB of memory or more).
+  Without it, generation falls back to the rule-based picker and says so.
 
 ## Getting started
 
@@ -55,9 +58,16 @@ Moderate, or High). It computes the 2024 XP budget, searches the catalog with
 the scene text, and shows
 a recommended lineup plus up to two alternatives, each with quantities, XP
 totals against the budget, and stat blocks. Every lineup is validated before it
-is shown. Lineups are picked by fixed rules (see the design doc's generation
-flow), so the same request always gives the same result, and every request is
-in its URL.
+is shown, and every request is in its URL.
+
+Lineups are picked by a local language model (`GENERATION_MODEL`, default
+`gemma4:26b`). It chooses from the search results, leaves out creatures that
+don't fit the scene, and explains each lineup's thematic fit. This takes
+roughly 5 to 20 seconds. If the model isn't installed, can't produce a valid
+lineup, or takes longer than `GENERATION_DEADLINE` seconds, the page falls back
+to the rule-based picker (see the design doc's generation flow) and says so.
+Rule-based lineups are the same on every run; model lineups usually are, but
+aren't guaranteed to be.
 
 Terrain is optional. Check the terrains that fit the scene (for a ship at sea,
 Underwater and Coastal) to keep off-terrain creatures out, such as an Underdark
@@ -77,6 +87,13 @@ bin/rails encounters:generate LEVELS="5 5 5" DIFFICULTY=moderate \
 
 It takes environment variables rather than rake arguments because rake splits
 arguments on commas. `TERRAIN` is optional.
+
+To see what the model adds, run both pickers on a fixed set of scenes and
+compare their lineups, the model's explanations, and the candidates it rejected:
+
+```sh
+bin/rails encounters:compare_pickers
+```
 
 **After upgrading** to a version that adds a search filter (such as terrain),
 run `bin/rails catalog:search_indexes` once. It rebuilds the vector index in a
@@ -145,6 +162,11 @@ project root (it is gitignored) or export them in your shell.
 | `OLLAMA_URL`     | `http://localhost:11434`            | Rails (embedding model service)     |
 | `EMBEDDING_MODEL` | `embeddinggemma`                   | Rails (catalog and query embeddings) |
 | `EMBEDDING_DIMENSIONS` | `768`                         | Rails (vector size; see below)      |
+| `GENERATION_MODEL` | `gemma4:26b`                      | Rails (model that picks lineups)    |
+| `GENERATION_SEED` | `42`                               | Rails (model sampling seed)         |
+| `GENERATION_MAX_TURNS` | `8`                           | Rails (model turns per request)     |
+| `GENERATION_DEADLINE` | `60`                           | Rails (seconds before falling back to rules) |
+| `GENERATION_REPAIR_ROUNDS` | `2`                       | Rails (fix-up rounds for invalid lineups) |
 
 Docker Compose reads `.env` automatically; Rails does not, so export the
 variables in your shell too if you change them. The username and password take

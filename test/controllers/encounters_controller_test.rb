@@ -110,6 +110,46 @@ class EncountersControllerTest < ActionDispatch::IntegrationTest
     assert_select "details.candidates li", count: 3
   end
 
+  # Model picker with rules fallback
+
+  def model_picker(&model)
+    Encounters::FallbackPicker.new(model: model, logger: Logger.new(IO::NULL))
+  end
+
+  test "model lineups show their explanation, with no fallback note and no rules lineups added" do
+    proposal = Encounters::ModelPicker::Proposal.new(lead_id: "srd-2014--giant-shark",
+      entries: [ { "id" => "srd-2014--giant-shark", "quantity" => 1, "role" => "lead" } ],
+      explanation: "A lone giant shark circles the boat, drawn by the storm.")
+    stub_search(candidates(*SEA), picker: model_picker { Encounters::ModelPicker::Outcome.new(proposals: [ proposal ], rejected: [], dropped: []) })
+    generate
+
+    assert_response :success
+    assert_select ".lineup", count: 1
+    assert_select "#lineup-1 h3", "Recommended: Giant Shark lineup"
+    assert_select "#lineup-1 .lineup-explanation", "A lone giant shark circles the boat, drawn by the storm."
+    assert_select ".notice-fallback", count: 0
+  end
+
+  test "deadline fallback: rules lineups with a note saying why" do
+    stub_search(candidates(*SEA), picker: model_picker { raise Ollama::Timeout, "too slow" })
+    generate
+
+    assert_response :success
+    assert_select ".notice-fallback", "Picked by rules: the model didn't respond in time."
+    assert_select ".lineup", count: 2
+    assert_select ".lineup-explanation", count: 0
+  end
+
+  test "generation model unavailable: rules lineups instead of an error, input kept" do
+    stub_search(candidates(*SEA), picker: model_picker { raise Ollama::Error, "model \"gemma4:26b\" not found" })
+    generate
+
+    assert_response :success
+    assert_select ".notice-fallback", "Picked by rules: the generation model couldn't be reached."
+    assert_select ".lineup", count: 2
+    assert_select "textarea[name=scene]", text: SCENE
+  end
+
   test "a low-spend lineup says how much budget is unused" do
     stub_search(candidates(*SEA))
     generate

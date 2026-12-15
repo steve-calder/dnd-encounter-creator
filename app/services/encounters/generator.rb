@@ -7,6 +7,10 @@ module Encounters
   # Ollama::Error and Catalog::SearchUnavailable propagate; callers turn them
   # into recoverable errors. Search and picker are injected so tests (and the v2
   # model picker) can replace them.
+  #
+  # A picker returns proposals (each with lead_id, entries, source, and
+  # explanation), either as a list or as an object with #proposals and
+  # #fallback_reason when it fell back from the model to the rules.
   class Generator
     SEARCH_LIMIT = Catalog::MonsterSearch::MAX_LIMIT
     # A shown lineup spending less than this share of the budget says how much is unused.
@@ -17,7 +21,8 @@ module Encounters
       def subtotal = monster.xp * quantity
     end
 
-    Lineup = Data.define(:lead, :entries, :evaluation) do
+    Lineup = Data.define(:lead, :entries, :evaluation, :source, :explanation) do
+      def model? = source == "model"
       def total_xp = evaluation.total_xp
       def budget = evaluation.budget
       def unused_xp = evaluation.remaining_xp
@@ -26,7 +31,9 @@ module Encounters
       def monsters = entries.map(&:monster)
     end
 
-    Result = Data.define(:budget, :candidates, :lineups)
+    Result = Data.define(:budget, :candidates, :lineups, :fallback_reason) do
+      def fell_back? = fallback_reason.present?
+    end
 
     DEFAULT_SEARCH = lambda do |query:, max_xp:, habitats:|
       Catalog::MonsterSearch.vector(query: query, max_xp: max_xp, habitats: habitats, limit: SEARCH_LIMIT)
@@ -37,7 +44,7 @@ module Encounters
 
       # The generator controllers and tasks use; tests may replace it.
       def default
-        @default ||= new
+        @default ||= new(picker: FallbackPicker.new)
       end
     end
 
@@ -52,12 +59,15 @@ module Encounters
 
       budget = XpBudget.for(levels: request.party_levels, difficulty: request.difficulty)
       candidates = @search.call(query: request.scene_text, max_xp: budget, habitats: request.terrains)
-      proposals = @picker.call(candidates: candidates, budget: budget, party_size: request.party_size)
+      picks = @picker.call(request: request, candidates: candidates, budget: budget)
+      proposals = picks.respond_to?(:proposals) ? picks.proposals : picks
+      fallback_reason = picks.respond_to?(:fallback_reason) ? picks.fallback_reason : nil
 
       valid = proposals.filter_map { |proposal| evaluate(proposal, budget, request.party_size) }
       records = Monster.in(_id: valid.flat_map { |proposal, _| proposal.entries.map { |entry| entry["id"] } }.uniq).index_by(&:id)
 
-      Result.new(budget: budget, candidates: candidates, lineups: valid.map { |proposal, evaluation| lineup(proposal, evaluation, records) })
+      lineups = valid.map { |proposal, evaluation| lineup(proposal, evaluation, records) }
+      Result.new(budget: budget, candidates: candidates, lineups: lineups, fallback_reason: fallback_reason)
     end
 
     private
@@ -73,7 +83,8 @@ module Encounters
         entries = proposal.entries.map do |entry|
           LineupEntry.new(monster: records.fetch(entry["id"]), quantity: entry["quantity"], role: entry["role"])
         end
-        Lineup.new(lead: entries.find(&:lead?)&.monster, entries: entries, evaluation: evaluation)
+        Lineup.new(lead: entries.find(&:lead?)&.monster, entries: entries, evaluation: evaluation,
+          source: proposal.source, explanation: proposal.explanation)
       end
   end
 end

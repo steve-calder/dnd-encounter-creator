@@ -13,6 +13,7 @@ namespace :encounters do
     puts "Budget: #{delimited.(result.budget)} XP (#{generation.difficulty_key.to_s.capitalize}, levels #{generation.party_levels.join(", ")})"
     puts "Scene: #{generation.scene_text}"
     puts "Terrain: #{generation.terrains.map(&:capitalize).join(", ")} (plus creatures found anywhere)" if generation.terrains.any?
+    puts "Picked by rules: #{Encounters::FallbackPicker.reason_message(result.fallback_reason)}." if result.fell_back?
     if result.lineups.empty?
       more_terrain = generation.terrains.any? ? ", or more terrains (or none)" : ""
       puts "\nNo lineup fits this scene within #{delimited.(result.budget)} XP. Try a broader scene or a higher difficulty#{more_terrain}."
@@ -20,6 +21,7 @@ namespace :encounters do
 
     result.lineups.each_with_index do |lineup, index|
       puts "\n#{index.zero? ? "Recommended" : "Alternative"}: #{lineup.lead.name} lineup"
+      puts "  #{lineup.explanation}" if lineup.explanation.present?
       lineup.entries.each do |entry|
         puts format("  %2d x %-30s %-26s %6s XP each  %7s XP%s", entry.quantity, entry.monster.name, entry.monster.book,
           delimited.(entry.monster.xp), delimited.(entry.subtotal), entry.lead? ? "  (lead)" : "")
@@ -31,5 +33,12 @@ namespace :encounters do
     abort "Generation failed: couldn't reach the embedding model. #{e.message} Start Ollama and try again."
   rescue Catalog::SearchUnavailable => e
     abort "Generation failed: #{e.message}"
+  end
+
+  desc "Run the rules picker and the model picker on fixed scenes and print both (needs Ollama and the generation model)"
+  task compare_pickers: :environment do
+    Encounters::PickerComparison.new.run
+  rescue Ollama::Error, Catalog::SearchUnavailable => e
+    abort "Comparison failed: #{e.message}"
   end
 end

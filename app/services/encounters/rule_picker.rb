@@ -10,7 +10,7 @@ module Encounters
   # filled one copy at a time, in turn, while the total stays within the budget
   # and the creature count within the shared cap (LineupEvaluation.creature_cap).
   #
-  #   Encounters::RulePicker.call(candidates: results, budget: 2250, party_size: 3)
+  #   Encounters::RulePicker.call(request: generation, candidates: results, budget: 2250)
   #   # => [ Proposal(lead_id: "srd-2014--killer-whale", entries: [ { "id" => ..., "quantity" => 1, "role" => "lead" }, ... ]), ... ]
   module RulePicker
     LEAD_SHARE = 0.25
@@ -21,13 +21,17 @@ module Encounters
     MAX_ALTERNATIVES = 2
 
     Proposal = Data.define(:lead_id, :entries, :total_xp, :spend) do
+      def source = "rules"
+      def explanation = nil
       def signature = entries.map { |entry| [ entry["id"], entry["quantity"] ] }.sort
     end
 
     module_function
 
+    # request: the validated generation request; only its party size is used.
     # candidates: ranked best first; each responds to id, name, and xp.
-    def call(candidates:, budget:, party_size:)
+    def call(request:, candidates:, budget:)
+      party_size = request.party_size
       pool = usable(candidates, budget)
       return [] if pool.empty?
 

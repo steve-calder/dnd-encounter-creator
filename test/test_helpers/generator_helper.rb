@@ -9,8 +9,9 @@ module GeneratorHelper
   end
 
   # results: candidates to return, in rank order (or a Proc taking query:, max_xp:, habitats:).
+  # picker: the picker to use (the rules picker by default, so no model runs).
   # Returns the list of searches made, as [query, max_xp, habitats] triples.
-  def stub_search(results = [], raises: nil)
+  def stub_search(results = [], raises: nil, picker: Encounters::RulePicker)
     searches = []
     search = lambda do |query:, max_xp:, habitats:|
       searches << [ query, max_xp, habitats ]
@@ -18,7 +19,7 @@ module GeneratorHelper
 
       results.respond_to?(:call) ? results.call(query: query, max_xp: max_xp, habitats: habitats) : results
     end
-    Encounters::Generator.default = Encounters::Generator.new(search: search)
+    Encounters::Generator.default = Encounters::Generator.new(search: search, picker: picker)
     searches
   end
 

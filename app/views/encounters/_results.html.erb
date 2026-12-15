@@ -9,6 +9,10 @@
     <% end %>
   </p>
 
+  <% if result.fell_back? %>
+    <p class="notice-fallback" role="status">Picked by rules: <%= Encounters::FallbackPicker.reason_message(result.fallback_reason) %>.</p>
+  <% end %>
+
   <% if result.lineups.empty? %>
     <div class="notice-empty" role="status">
       <p>No lineup fits this scene within <%= number_with_delimiter(result.budget) %> XP.</p>

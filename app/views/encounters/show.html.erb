@@ -47,7 +47,8 @@
     <%= render "encounters/field_errors", messages: @generation.errors[:difficulty] %>
   </fieldset>
 
-  <%= form.submit "Generate encounter", name: nil %>
+  <%# Model generation can take tens of seconds; Turbo swaps the label and disables the button while it runs. %>
+  <%= form.submit "Generate encounter", name: nil, data: { turbo_submits_with: "Generating..." } %>
 <% end %>
 
 <% if @error %>

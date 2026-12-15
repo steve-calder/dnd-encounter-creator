@@ -16,7 +16,8 @@ class Encounters::RulePickerTest < ActiveSupport::TestCase
   end
 
   def pick(candidates, budget: 2_250, party_size: 3)
-    Encounters::RulePicker.call(candidates: candidates, budget: budget, party_size: party_size)
+    request = Encounters::Request.new(levels: ([ 5 ] * party_size).join(" "), scene: "A scene.")
+    Encounters::RulePicker.call(request: request, candidates: candidates, budget: budget)
   end
 
   def lineup(proposal)

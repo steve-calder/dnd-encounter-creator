@@ -54,6 +54,38 @@ class Encounters::GeneratorTest < ActiveSupport::TestCase
     assert_match "dropped an invalid lineup led by srd-2014--giant-shark: over_budget", log.string
   end
 
+  test "rules lineups are marked as rules, with no explanation and no fallback" do
+    result = generator(candidates("srd-2014--giant-shark", "srd-2014--reef-shark")).call(@request)
+
+    assert_equal [ "rules" ], result.lineups.map(&:source).uniq
+    assert result.lineups.none?(&:model?)
+    assert_nil result.lineups.first.explanation
+    assert_nil result.fallback_reason
+    assert_not result.fell_back?
+  end
+
+  test "carries a model proposal's source and explanation, and a picker's fallback reason" do
+    model_proposal = Data.define(:lead_id, :entries, :source, :explanation)
+      .new(lead_id: "srd-2014--knight", entries: [ { "id" => "srd-2014--knight", "quantity" => 1, "role" => "lead" } ],
+        source: "model", explanation: "A lone knight bars the gangplank.")
+    picks = Data.define(:proposals, :fallback_reason)
+
+    lineup = generator([], picker: ->(**) { [ model_proposal ] }).call(@request).lineups.sole
+    assert lineup.model?
+    assert_equal "A lone knight bars the gangplank.", lineup.explanation
+
+    result = generator([], picker: ->(**) { picks.new(proposals: [ model_proposal ], fallback_reason: "deadline") }).call(@request)
+    assert_equal "deadline", result.fallback_reason
+    assert result.fell_back?
+  end
+
+  test "the picker receives the request" do
+    received = nil
+    generator([], picker: ->(request:, **) { received = request; [] }).call(@request)
+
+    assert_same @request, received
+  end
+
   test "no candidates give no lineups" do
     assert_empty generator([]).call(@request).lineups
   end

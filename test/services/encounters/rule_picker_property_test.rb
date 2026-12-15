@@ -20,7 +20,8 @@ class Encounters::RulePickerPropertyTest < ActiveSupport::TestCase
       (1..20).each do |level|
         Encounters::XpBudget::DIFFICULTIES.each do |difficulty|
           budget = Encounters::XpBudget.for(levels: [ level ] * party_size, difficulty: difficulty)
-          proposals = Encounters::RulePicker.call(candidates: @candidates, budget: budget, party_size: party_size)
+          request = Encounters::Request.new(levels: ([ level ] * party_size).join(" "), scene: "A scene.", difficulty: difficulty.to_s)
+          proposals = Encounters::RulePicker.call(request: request, candidates: @candidates, budget: budget)
 
           proposals.each do |proposal|
             context = "party #{party_size}x#{level} #{difficulty} (#{budget} XP), lead #{proposal.lead_id}"
